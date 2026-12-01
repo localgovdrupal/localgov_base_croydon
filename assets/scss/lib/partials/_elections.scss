@@ -71,6 +71,14 @@
   font-size: var(--font-size-large, 1.125rem);
 }
 
+// at the module's stacked mobile breakpoint each row has its own keyline, so drop the table's
+// bottom border to stop it doubling up under the last row
+@media (width <= 37.5rem) {
+  table.table-election-areas {
+    border-bottom: none;
+  }
+}
+
 .table-election-areas a {
   font-weight: bold;
   color: var(--color-blue);
