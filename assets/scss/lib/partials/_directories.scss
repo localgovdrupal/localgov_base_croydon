@@ -626,6 +626,11 @@ li.facet-item.facets-reset input[type="checkbox"]:checked + label:before {
   }
 }
 
+// no show / hide filters toggle when the directory has no facets to filter by (e.g. search only)
+.block-facets-form:not(:has(.facets-widget)) .facet-filter-control {
+  display: none;
+}
+
 .facet-inactive.block-facet-blocklocalgov-directories-facets,
 .block-localgov-directories-channel-search-block { // tighten position of the show hide when facets are not shown
   margin-top: 0 !important;
