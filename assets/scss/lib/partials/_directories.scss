@@ -147,6 +147,11 @@
       @include rem(line-height, 24);
     }
 
+    h3 a,
+    h3 a:visited {
+      color: $carbon; // neutral body copy colour rather than the purple teaser default
+    }
+
     .field--type-text-with-summary {
       font-size: $font-size-lg;
 
