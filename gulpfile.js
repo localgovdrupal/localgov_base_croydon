@@ -117,7 +117,7 @@ function watchStyle() {
 function serve() {
   return (
     gulp
-      .watch(['./assets/js/*.js', './assets/css/*.css', './**/*.twig'])
+      .watch(['./assets/css/*.css', './**/*.twig'])
       .on('change', browserSync.reload)
   );
 }
