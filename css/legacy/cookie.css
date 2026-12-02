@@ -1,0 +1,80 @@
+/**
+ * @file
+ * Legacy cookie styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.cookies-notice {
+  background: #DBDFE3;
+}
+.cookies-notice p, .cookies-notice .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .cookies-notice .localgov-subsites-summary > div,
+.cookies-notice .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .cookies-notice .localgov-subsites-summary > div, .cookies-notice .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .cookies-notice dd, .cookies-notice .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .cookies-notice dt {
+  color: #121212;
+}
+
+.eu-cookie-compliance-content .inline {
+  display: inline-block !important;
+  margin-right: 1.5625rem !important;
+  float: left;
+  width: auto !important;
+}
+.eu-cookie-compliance-content .form-group {
+  width: 100%;
+  display: inline-block;
+}
+.eu-cookie-compliance-content legend {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.eu-cookie-compliance-content .custom-input span {
+  font-weight: 700;
+}
+.eu-cookie-compliance-content .custom-input .radiomark:after, .eu-cookie-compliance-content .custom-input .eu-cookie-compliance-categories--on input:after, .eu-cookie-compliance-categories--on .eu-cookie-compliance-content .custom-input input:after,
+.eu-cookie-compliance-content .custom-input .eu-cookie-compliance-categories--off input:after,
+.eu-cookie-compliance-categories--off .eu-cookie-compliance-content .custom-input input:after,
+.eu-cookie-compliance-content .custom-input input:hover ~ .radiomark:after {
+  background: #77BB55;
+}
+
+.cookie-usage {
+  font-size: 1.063rem;
+  font-weight: 700;
+}
+.cookie-usage.collapsed:before {
+  content: "\f078" !important;
+}
+.cookie-usage:before {
+  font-size: 1.125rem;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  content: "\f054";
+  color: #77BB55;
+  text-decoration: underline;
+  text-decoration: none;
+  margin-right: 0.3rem;
+  display: inline-block;
+}
+
+main .cookie-usage {
+  font-weight: 700 !important;
+}
+
+.eu-cookie-compliance-categories--on,
+.eu-cookie-compliance-categories--off {
+  position: relative;
+  height: 3rem;
+  display: inline-block;
+  margin: 1rem 1rem 1rem 0;
+}
+.eu-cookie-compliance-categories--on input:checked,
+.eu-cookie-compliance-categories--off input:checked {
+  background-color: #77BB55;
+}
+.eu-cookie-compliance-categories--on label,
+.eu-cookie-compliance-categories--off label {
+  margin-left: 3rem;
+  margin-top: 0.4rem;
+  font-weight: bold;
+}

@@ -1,0 +1,17 @@
+/**
+ * @file
+ * Legacy service-status styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.fade:not(.show) {
+  opacity: 1;
+}
+
+.service-status .nav-link .service-status-title {
+  color: #0059A4;
+}
+.service-status .nav-link:hover .service-status-title, .service-status .nav-link:focus .service-status-title {
+  color: #121212;
+}

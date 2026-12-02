@@ -1,0 +1,19 @@
+/**
+ * @file
+ * Legacy pullquote styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.pull-quote {
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+}
+.pull-quote.bg-purple-tint {
+  border-left: 0.3125rem solid #880088;
+}
+.pull-quote.bg-light {
+  border-left: 0.3125rem solid #880088;
+}

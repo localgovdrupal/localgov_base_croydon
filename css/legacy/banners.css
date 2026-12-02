@@ -1,0 +1,191 @@
+/**
+ * @file
+ * Legacy banners styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.banner--primary img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  max-height: 200px;
+  max-height: 12.5rem;
+  min-height: 300px;
+  min-height: 18.75rem;
+}
+.banner--primary .field--name-localgov-title {
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-size: 2.375rem !important;
+}
+@media (min-width: 992px) {
+  .banner--primary .field--name-localgov-title {
+    font-size: 2.875rem !important;
+  }
+}
+.banner--primary .field--name-localgov-title h1 {
+  color: var(--banner-content-text-color) !important;
+}
+
+@media (min-width: 768px) {
+  .block-localgov-subsite-banner .banner--primary img {
+    height: 400px;
+    height: 25rem;
+    min-height: 400px;
+    min-height: 25rem;
+    max-height: 400px;
+    max-height: 25rem;
+  }
+}
+.block-localgov-subsite-banner .banner--primary .banner__content {
+  display: flex;
+  flex-direction: column;
+  background-color: #880088;
+  color: #FFFFFF;
+  max-width: var(--width-container);
+  margin: calc(var(--banner-content-margin) * -1) auto 0;
+  padding: 20px 40px;
+  padding: 1.25rem 2.5rem;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .banner__overview-link {
+  align-self: flex-start;
+  color: #F0E6ec;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: underline;
+  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .banner__overview-link:hover, .block-localgov-subsite-banner .banner--primary .banner__content .banner__overview-link:focus {
+  background: transparent;
+  box-shadow: none;
+  color: #F0E6ec;
+  text-decoration: underline;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .banner__overview-link:focus-visible {
+  outline: 0.125rem solid #FFFFFF;
+  outline-offset: 0.125rem;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-title {
+  background: none;
+  padding: 0;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-title h1 {
+  color: #FFFFFF !important;
+  margin-bottom: 0;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text {
+  background: none;
+  font-size: 1.1875rem;
+  color: #FFFFFF;
+  padding: 0;
+  margin-top: 12px;
+  margin-top: 0.75rem;
+}
+.block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text p, .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text .localgov-subsites-summary > div,
+.block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text .localgov-subsites-summary > div, .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text dd, .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text dt {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: #FFFFFF;
+}
+
+.banner-full-tint {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.banner-full {
+  margin-bottom: 0;
+  height: 280px;
+  height: 17.5rem;
+}
+.banner-full h1 {
+  color: #FFFFFF;
+  padding-right: 0;
+}
+.banner-full .btn, .banner-full .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .banner-full .call-out-box__link,
+.banner-full .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .banner-full .call-out-box__link, .banner-full .address-actions .js-reset-address, .address-actions .banner-full .js-reset-address, .banner-full .address-actions .address-searchbutton, .address-actions .banner-full .address-searchbutton, .banner-full .button, .banner-full .block-localgov-directories-channel-search-block form .form-submit, .block-localgov-directories-channel-search-block form .banner-full .form-submit, .banner-full .eu-cookie-compliance-save-preferences-button {
+  font-size: 1.375rem;
+  max-width: 48px;
+  max-width: 3rem;
+}
+.banner-full .btn span, .banner-full .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link span, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .banner-full .call-out-box__link span,
+.banner-full .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link span,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .banner-full .call-out-box__link span, .banner-full .address-actions .js-reset-address span, .address-actions .banner-full .js-reset-address span, .banner-full .address-actions .address-searchbutton span, .address-actions .banner-full .address-searchbutton span, .banner-full .button span, .banner-full .block-localgov-directories-channel-search-block form .form-submit span, .block-localgov-directories-channel-search-block form .banner-full .form-submit span, .banner-full .eu-cookie-compliance-save-preferences-button span {
+  height: 30px;
+  height: 1.875rem;
+  line-height: 30px;
+  line-height: 1.875rem;
+}
+.banner-full .btn span:before, .banner-full .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link span:before, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .banner-full .call-out-box__link span:before,
+.banner-full .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link span:before,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .banner-full .call-out-box__link span:before, .banner-full .address-actions .js-reset-address span:before, .address-actions .banner-full .js-reset-address span:before, .banner-full .address-actions .address-searchbutton span:before, .address-actions .banner-full .address-searchbutton span:before, .banner-full .button span:before, .banner-full .block-localgov-directories-channel-search-block form .form-submit span:before, .block-localgov-directories-channel-search-block form .banner-full .form-submit span:before, .banner-full .eu-cookie-compliance-save-preferences-button span:before {
+  margin-left: -3px;
+  margin-left: -0.1875rem;
+}
+.banner-full .form-control, .banner-full .form-text,
+.banner-full .form-textarea, .banner-full .block-localgov-directories-channel-search-block form .form-text, .block-localgov-directories-channel-search-block form .banner-full .form-text,
+.banner-full .block-localgov-directories-channel-search-block form select,
+.block-localgov-directories-channel-search-block form .banner-full select {
+  border: 0 !important;
+  font-size: 1.1875rem;
+}
+.banner-full img {
+  display: flex;
+  width: 15%;
+  height: auto;
+  min-width: 90px;
+  min-width: 5.625rem;
+  max-width: 150px;
+  max-width: 9.375rem;
+}
+
+@media (min-width: 768px) {
+  .banner-full h1 {
+    font-size: 3.375rem;
+  }
+  .banner-full .form-control, .banner-full .form-text,
+  .banner-full .form-textarea, .banner-full .block-localgov-directories-channel-search-block form .form-text, .block-localgov-directories-channel-search-block form .banner-full .form-text,
+  .banner-full .block-localgov-directories-channel-search-block form select,
+  .block-localgov-directories-channel-search-block form .banner-full select {
+    font-size: 1.375rem;
+    height: 51px;
+    height: 3.1875rem;
+  }
+  .banner-full .btn, .banner-full .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .banner-full .call-out-box__link,
+  .banner-full .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link,
+  .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .banner-full .call-out-box__link, .banner-full .address-actions .js-reset-address, .address-actions .banner-full .js-reset-address, .banner-full .address-actions .address-searchbutton, .address-actions .banner-full .address-searchbutton, .banner-full .button, .banner-full .block-localgov-directories-channel-search-block form .form-submit, .block-localgov-directories-channel-search-block form .banner-full .form-submit, .banner-full .eu-cookie-compliance-save-preferences-button {
+    font-size: 1.375rem;
+    max-width: 200px;
+    max-width: 12.5rem;
+  }
+  .banner-full .btn span, .banner-full .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link span, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .banner-full .call-out-box__link span,
+  .banner-full .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link span,
+  .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .banner-full .call-out-box__link span, .banner-full .address-actions .js-reset-address span, .address-actions .banner-full .js-reset-address span, .banner-full .address-actions .address-searchbutton span, .address-actions .banner-full .address-searchbutton span, .banner-full .button span, .banner-full .block-localgov-directories-channel-search-block form .form-submit span, .block-localgov-directories-channel-search-block form .banner-full .form-submit span, .banner-full .eu-cookie-compliance-save-preferences-button span {
+    height: 37px;
+    height: 2.3125rem;
+    line-height: 37px;
+    line-height: 2.3125rem;
+  }
+}
+@media (min-width: 992px) {
+  .banner-full {
+    height: 19.6vh;
+    min-height: 195px;
+    min-height: 12.1875rem;
+  }
+  .banner-full .btn, .banner-full .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .banner-full .call-out-box__link,
+  .banner-full .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link,
+  .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .banner-full .call-out-box__link, .banner-full .address-actions .js-reset-address, .address-actions .banner-full .js-reset-address, .banner-full .address-actions .address-searchbutton, .address-actions .banner-full .address-searchbutton, .banner-full .button, .banner-full .block-localgov-directories-channel-search-block form .form-submit, .block-localgov-directories-channel-search-block form .banner-full .form-submit, .banner-full .eu-cookie-compliance-save-preferences-button {
+    font-size: 1.5rem;
+  }
+  .banner-full .form-control, .banner-full .form-text,
+  .banner-full .form-textarea, .banner-full .block-localgov-directories-channel-search-block form .form-text, .block-localgov-directories-channel-search-block form .banner-full .form-text,
+  .banner-full .block-localgov-directories-channel-search-block form select,
+  .block-localgov-directories-channel-search-block form .banner-full select {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,113 @@
+/**
+ * @file
+ * Legacy contact styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.lgd-contact {
+  background: #EDEDED;
+  border-left: 0.25rem solid #880088;
+  margin-top: 20px;
+  margin-top: 1.25rem;
+  padding: 20px;
+  padding: 1.25rem;
+}
+.lgd-contact__headings [class*=subheading] {
+  color: #121212;
+  font-size: 1.375rem;
+}
+.lgd-contact__content a {
+  font-size: 1.1875rem;
+}
+.lgd-contact__content a:before {
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 400;
+  font-size: 1.1875rem;
+  color: #121212;
+  display: inline-block;
+  width: 1.25rem;
+  text-align: center;
+  vertical-align: middle;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+.lgd-contact__content.external-link:after {
+  display: none;
+}
+.lgd-contact__content .field--name-localgov-contact-url a:before {
+  content: "\f0c1";
+}
+.lgd-contact__content .field--name-localgov-contact-other-url a:before {
+  content: "\f0c1";
+}
+.lgd-contact__content .field--name-localgov-contact-email a:before {
+  content: "\f0e0";
+}
+.lgd-contact__content .field--name-localgov-contact-phone a:before {
+  content: "\f095";
+}
+.lgd-contact__content .field--name-localgov-contact-mobile a:before {
+  content: "\f10b";
+}
+.lgd-contact__content .field--name-localgov-contact-out-of-hours a:before {
+  content: "\f186";
+}
+.lgd-contact__content .field--name-localgov-contact-minicom a:before {
+  content: "\f11c";
+}
+.lgd-contact__content .field--name-localgov-contact-facebook a:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f39e";
+}
+.lgd-contact__content .field--name-localgov-contact-twitter a:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\e61b";
+}
+.lgd-contact__content .field--name-localgov-contact-instagram a:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f16d";
+}
+.lgd-contact__content .field--name-localgov-contact-other-social a:before {
+  content: "\f14d";
+}
+.lgd-contact__content .field--name-localgov-contact-address {
+  margin-top: 0 !important;
+}
+.lgd-contact__content .field--name-localgov-contact-address p, .lgd-contact__content .field--name-localgov-contact-address .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .lgd-contact__content .field--name-localgov-contact-address .localgov-subsites-summary > div,
+.lgd-contact__content .field--name-localgov-contact-address .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .lgd-contact__content .field--name-localgov-contact-address .localgov-subsites-summary > div, .lgd-contact__content .field--name-localgov-contact-address .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .lgd-contact__content .field--name-localgov-contact-address dd, .lgd-contact__content .field--name-localgov-contact-address .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .lgd-contact__content .field--name-localgov-contact-address dt {
+  display: flex;
+}
+.lgd-contact__content .field--name-localgov-contact-address p:before, .lgd-contact__content .field--name-localgov-contact-address .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div:before, .page-node-type-localgov-subsites-overview .lgd-contact__content .field--name-localgov-contact-address .localgov-subsites-summary > div:before,
+.lgd-contact__content .field--name-localgov-contact-address .page-node-type-localgov-subsites-page .localgov-subsites-summary > div:before,
+.page-node-type-localgov-subsites-page .lgd-contact__content .field--name-localgov-contact-address .localgov-subsites-summary > div:before, .lgd-contact__content .field--name-localgov-contact-address .node--view-mode-cds-definition-list dl dd:before, .node--view-mode-cds-definition-list dl .lgd-contact__content .field--name-localgov-contact-address dd:before, .lgd-contact__content .field--name-localgov-contact-address .node--view-mode-cds-definition-list dl dt:before, .node--view-mode-cds-definition-list dl .lgd-contact__content .field--name-localgov-contact-address dt:before {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f3c5";
+  font-weight: 900;
+  font-size: 1.1875rem;
+  color: #121212;
+  display: inline-block;
+  width: 1.25rem;
+  text-align: center;
+  vertical-align: middle;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+.lgd-contact__group {
+  border-color: #dee2e6;
+}
+.lgd-contact__group .field--name-localgov-contact-office-hours > .field__label {
+  display: none;
+}
+.lgd-contact__group .field--name-localgov-contact-office-hours .office-hours {
+  font-size: 1.1875rem;
+}
+@media (min-width: 576px) {
+  .lgd-contact__group .field--name-localgov-contact-office-hours .office-hours__item {
+    display: flex;
+  }
+  .lgd-contact__group .field--name-localgov-contact-office-hours .office-hours__item-label, .lgd-contact__group .field--name-localgov-contact-office-hours .office-hours__item-slots {
+    width: 50%;
+  }
+}

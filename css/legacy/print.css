@@ -1,0 +1,96 @@
+/**
+ * @file
+ * Legacy print styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.print__logo {
+  display: none;
+}
+
+@media print {
+  .print__logo {
+    display: block;
+    margin-top: 2rem;
+    width: 182px;
+    width: 11.375rem;
+  }
+  .branding__logo {
+    display: none;
+  }
+  * {
+    overflow: visible !important;
+  }
+  .main {
+    width: auto;
+    border: 0;
+    margin: 0 5%;
+    padding: 0;
+    float: none !important;
+  }
+  body,
+  .app-body {
+    height: auto !important;
+    background-color: #FFFFFF !important;
+  }
+  .lgd-header {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .btn, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link,
+  .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link, .eu-cookie-compliance-save-preferences-button, .block-localgov-directories-channel-search-block form .form-submit, .button, .address-actions .address-searchbutton, .address-actions .js-reset-address,
+  .region-banner,
+  .jumbotron,
+  .eu-cookie-compliance-banner,
+  .webpage-toolbar-container,
+  .cta-link,
+  .cta-link::before,
+  .cr-user-icons,
+  .field--name-localgov-newsroom-teaser-image,
+  .paragraph--type--localgov-subscribe-panel,
+  .lgd-footer__post-footer .lgd-row__one-half,
+  .block-localgov-alert-banner,
+  #block-localgov-base-croydon-feedbackform--2 {
+    display: none !important;
+  }
+  .lgd-footer h2,
+  .lgd-footer p,
+  .lgd-footer .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-overview .lgd-footer .localgov-subsites-summary > div,
+  .lgd-footer .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-page .lgd-footer .localgov-subsites-summary > div,
+  .lgd-footer .node--view-mode-cds-definition-list dl dt,
+  .node--view-mode-cds-definition-list dl .lgd-footer dt,
+  .lgd-footer .node--view-mode-cds-definition-list dl dd,
+  .node--view-mode-cds-definition-list dl .lgd-footer dd,
+  .lgd-footer a {
+    color: #000000 !important;
+  }
+  .lgd-footer .iconlist {
+    color: #000000 !important;
+  }
+  .lgd-footer .iconlist i {
+    display: none !important;
+  }
+  .lgd-footer .socials {
+    display: none !important;
+  }
+  .lgd-guide-nav {
+    display: none !important;
+  }
+  .external-link:after {
+    display: none !important;
+  }
+  .step-summary-container,
+  .summaries-control {
+    display: none !important;
+  }
+  .step__summary {
+    display: inline-block !important;
+  }
+  .step-list .step:last-child .step__summary {
+    display: inline-block !important;
+    margin-bottom: 4rem !important;
+  }
+}

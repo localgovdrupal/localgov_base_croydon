@@ -1,0 +1,10 @@
+/**
+ * @file
+ * Legacy grid styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.lgd-row > [class*=lgd-row__] {
+  max-width: none;
+}

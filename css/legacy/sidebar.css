@@ -1,0 +1,36 @@
+/**
+ * @file
+ * Legacy sidebar styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.sidebar nav,
+.sidebar section,
+.sidebar aside {
+  margin-bottom: 3rem;
+}
+.sidebar h2 {
+  font-size: 1.625rem;
+  margin-bottom: 1.5rem;
+}
+.sidebar h3 {
+  font-size: 1.5rem;
+}
+.sidebar h4 {
+  font-size: 1.375rem;
+}
+.sidebar h5 {
+  font-size: 1.25rem;
+}
+.sidebar p, .sidebar .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .sidebar .localgov-subsites-summary > div,
+.sidebar .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .sidebar .localgov-subsites-summary > div, .sidebar .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .sidebar dt, .sidebar .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .sidebar dd,
+.sidebar ul,
+.sidebar ol {
+  font-size: 1.063rem;
+  margin-bottom: 1rem;
+}
+.sidebar .list-unstyled a {
+  font-weight: normal;
+}

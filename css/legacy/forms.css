@@ -1,0 +1,903 @@
+/**
+ * @file
+ * Legacy forms styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.form-control::-moz-placeholder, .form-text::-moz-placeholder, .form-textarea::-moz-placeholder, .block-localgov-directories-channel-search-block form .form-text::-moz-placeholder, .block-localgov-directories-channel-search-block form select::-moz-placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #444444;
+  opacity: 1; /* Firefox */
+}
+.form-control::placeholder, .form-text::placeholder,
+.form-textarea::placeholder, .block-localgov-directories-channel-search-block form .form-text::placeholder,
+.block-localgov-directories-channel-search-block form select::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #444444;
+  opacity: 1; /* Firefox */
+}
+
+.form-control:input-placeholder, .form-text:input-placeholder,
+.form-textarea:input-placeholder, .block-localgov-directories-channel-search-block form .form-text:input-placeholder,
+.block-localgov-directories-channel-search-block form select:input-placeholder { /* Internet Explorer 10-11 */
+  color: #444444;
+}
+
+.form-control::input-placeholder, .form-text::input-placeholder,
+.form-textarea::input-placeholder, .block-localgov-directories-channel-search-block form .form-text::input-placeholder,
+.block-localgov-directories-channel-search-block form select::input-placeholder { /* Microsoft Edge */
+  color: #444444;
+}
+
+.form-control:focus, .form-text:focus,
+.form-textarea:focus, .block-localgov-directories-channel-search-block form .form-text:focus,
+.block-localgov-directories-channel-search-block form select:focus {
+  outline: 0.1875rem solid #FFBB00;
+  outline-offset: unset;
+  transition: none;
+}
+
+.form-text:focus,
+.form-textarea:focus {
+  box-shadow: inset 0 0 0 0.188rem #121212;
+}
+
+.form-item input[type=file] {
+  background: none;
+  border: 0 !important;
+  padding: 0;
+  width: auto;
+  height: auto;
+}
+.form-item input[type=file]:hover, .form-item input[type=file]:focus {
+  color: #121212;
+  background: none;
+  font-weight: normal;
+}
+
+#file-upload-button {
+  padding: 3rem;
+}
+
+.button {
+  height: 50px;
+  height: 3.125rem;
+  margin: 15px 15px 15px 0px;
+  margin: 0.9375rem 0.9375rem 0.9375rem 0rem;
+  border: 0 !important;
+  padding: 0 0.9375rem !important;
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-size: 1.375rem;
+}
+.button.button-action {
+  border-radius: 0;
+  padding-top: 0.75rem !important;
+}
+.webform-submission-form fieldset,
+.webform-submission-form .fieldgroup {
+  border: 0;
+  padding: 0;
+}
+
+.js-form-type-localgov-forms-dob .container-inline-localgov-forms-date,
+.form-item-localgov-forms-date {
+  display: flex;
+  flex-flow: column nowrap;
+}
+.js-form-type-localgov-forms-dob .container-inline-localgov-forms-date .container-inline,
+.form-item-localgov-forms-date .container-inline {
+  display: flex;
+  flex-wrap: nowrap;
+  margin-right: -0.938rem;
+  margin-left: -0.938rem;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline-localgov-forms-date .container-inline,
+  .form-item-localgov-forms-date .container-inline {
+    max-width: 33.333%;
+  }
+}
+.js-form-type-localgov-forms-dob .container-inline .localgov-forms-date input,
+.form-item .localgov-forms-date input {
+  padding: 6px;
+  padding: 0.375rem;
+}
+.js-form-type-localgov-forms-dob .container-inline legend,
+.form-item legend {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  border: 0;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline legend,
+  .form-item legend {
+    font-size: 1.875rem;
+  }
+}
+.js-form-type-localgov-forms-dob .container-inline label,
+.form-item label {
+  font-size: 1.375rem;
+  margin-bottom: 1rem;
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline label,
+  .form-item label {
+    font-size: 1.5rem;
+  }
+}
+.js-form-type-localgov-forms-dob .container-inline.radios--wrapper,
+.form-item.radios--wrapper {
+  margin-top: 1rem;
+}
+.js-form-type-localgov-forms-dob .container-inline.radios--wrapper legend,
+.form-item.radios--wrapper legend {
+  font-size: 1.375rem;
+  margin-bottom: 1rem;
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline.radios--wrapper legend,
+  .form-item.radios--wrapper legend {
+    font-size: 1.5rem;
+  }
+}
+.js-form-type-localgov-forms-dob .container-inline.js-form-type-select select,
+.form-item.js-form-type-select select {
+  margin-bottom: 2.75rem;
+}
+.js-form-type-localgov-forms-dob .container-inline.js-form-type-select [id*=after--description],
+.form-item.js-form-type-select [id*=after--description] {
+  padding-top: 0;
+}
+.js-form-type-localgov-forms-dob .container-inline .description,
+.form-item .description {
+  border: 0;
+  padding: 0 0 1rem;
+  background: none;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.js-form-type-localgov-forms-dob .container-inline .description .webform-element-description,
+.form-item .description .webform-element-description {
+  display: block;
+  width: 100%;
+  font-size: 1.063rem;
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: #343a40;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline .description .webform-element-description,
+  .form-item .description .webform-element-description {
+    font-size: 1.25rem;
+  }
+}
+.js-form-type-localgov-forms-dob .container-inline [id*=wrapper--description],
+.js-form-type-localgov-forms-dob .container-inline [id*=after--description],
+.form-item [id*=wrapper--description],
+.form-item [id*=after--description] {
+  padding: 1rem 0;
+}
+.js-form-type-localgov-forms-dob .container-inline input,
+.js-form-type-localgov-forms-dob .container-inline textarea,
+.js-form-type-localgov-forms-dob .container-inline select,
+.form-item input,
+.form-item textarea,
+.form-item select {
+  font-size: 1.063rem;
+  display: block;
+  width: 100%;
+  padding: 0.375rem 0.75rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #343a40;
+  background-color: #FFFFFF;
+  background-clip: padding-box;
+  border: 0.125rem solid #121212 !important;
+  border-radius: 0;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline input,
+  .js-form-type-localgov-forms-dob .container-inline textarea,
+  .js-form-type-localgov-forms-dob .container-inline select,
+  .form-item input,
+  .form-item textarea,
+  .form-item select {
+    font-size: 1.25rem;
+  }
+}
+.js-form-type-localgov-forms-dob .container-inline input,
+.js-form-type-localgov-forms-dob .container-inline select,
+.form-item input,
+.form-item select {
+  height: calc(2.875rem + 2px);
+}
+
+.webform-type-radios .description {
+  display: block;
+  width: 100%;
+  font-size: 1.063rem;
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: #343a40;
+}
+@media (min-width: 768px) {
+  .webform-type-radios .description {
+    font-size: 1.25rem;
+  }
+}
+
+.conditional {
+  width: 100%;
+  padding-top: 1.5rem;
+  padding-left: 1.5rem;
+  border-left: 0.3125rem solid #880088;
+}
+
+.page .form-control, .page .block-localgov-directories-channel-search-block form .form-text, .block-localgov-directories-channel-search-block form .page .form-text,
+.page .block-localgov-directories-channel-search-block form select,
+.block-localgov-directories-channel-search-block form .page select, .page .form-text,
+.page .form-textarea {
+  margin-bottom: 1rem;
+  font-size: 1.125rem;
+}
+
+legend {
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.form-group > label {
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+label span {
+  display: block;
+  width: 100%;
+  font-size: 1.125rem;
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  color: #343a40;
+}
+
+.form-check-label {
+  margin-bottom: 0.5rem;
+}
+
+.radio input {
+  margin-right: 0.75rem;
+}
+.radio.disabled label {
+  color: #6c757d;
+}
+
+.js-webform-radios label,
+.js-form-type-checkbox label,
+.form-type-webform-terms-of-service label {
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 1.063rem;
+}
+@media (min-width: 768px) {
+  .js-webform-radios label,
+  .js-form-type-checkbox label,
+  .form-type-webform-terms-of-service label {
+    font-size: 1.25rem;
+  }
+}
+
+.facet-item input[type=checkbox] + label::after,
+.form-item-webform-terms-of-service input[type=checkbox] + label::after,
+.form-checkboxes input[type=checkbox] + label::after,
+.js-form-type-checkbox input[type=checkbox] + label::after {
+  color: #77BB55;
+}
+
+.form-checkboxes input[type=checkbox] + label::before,
+.form-checkboxes input[type=checkbox]:focus + label:before,
+.facet-item input[type=checkbox] + label::before,
+.form-item-webform-terms-of-service input[type=checkbox] + label::before,
+.js-form-type-checkbox input[type=checkbox] + label::before,
+.js-form-type-checkbox input[type=checkbox]:focus + label:before {
+  border-color: #121212;
+}
+
+.js-form-type-checkbox input[type=checkbox] + label {
+  margin-left: 0 !important;
+}
+
+.valid-feedback,
+.invalid-feedback {
+  font-weight: 700;
+}
+
+.was-validated .form-control:valid,
+.was-validated .block-localgov-directories-channel-search-block form select:valid,
+.block-localgov-directories-channel-search-block form .was-validated select:valid, .was-validated .form-text:valid,
+.was-validated .form-textarea:valid,
+.form-control.is-valid,
+.block-localgov-directories-channel-search-block form .is-valid.form-text,
+.block-localgov-directories-channel-search-block form select.is-valid,
+.is-valid.form-text,
+.is-valid.form-textarea {
+  background: url("../../assets/img/svg/check-success.svg");
+  background-repeat: no-repeat;
+  background-position: 98%;
+  background-size: 1.4375rem 1.4375rem;
+}
+
+.was-validated .form-control:invalid,
+.was-validated .block-localgov-directories-channel-search-block form select:invalid,
+.block-localgov-directories-channel-search-block form .was-validated select:invalid, .was-validated .form-text:invalid,
+.was-validated .form-textarea:invalid,
+.form-control.is-invalid,
+.block-localgov-directories-channel-search-block form .is-invalid.form-text,
+.block-localgov-directories-channel-search-block form select.is-invalid,
+.is-invalid.form-text,
+.is-invalid.form-textarea {
+  background: url("../../assets/img/svg/warning-danger.svg");
+  background-repeat: no-repeat;
+  background-position: 98%;
+  background-size: 1.4375rem 1.4375rem;
+}
+
+.custom-input {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  font-size: 1.063rem !important;
+  font-weight: normal !important;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  padding-left: 50px;
+  padding-left: 3.125rem;
+  min-height: 40px;
+  min-height: 2.5rem;
+}
+.custom-input input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+.custom-input label {
+  display: flex;
+}
+.custom-input span {
+  margin: 0 !important;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #FFFFFF;
+  border: 0.125rem solid #121212 !important;
+  margin: 0 !important;
+  width: 40px;
+  width: 2.5rem;
+  height: 40px;
+  height: 2.5rem;
+}
+
+.custom-input:hover input ~ .checkmark {
+  background-color: #FFFFFF;
+  border: 0.125rem solid #FFBB00 !important;
+}
+
+.custom-input input:checked ~ .checkmark {
+  background-color: #FFFFFF;
+}
+
+.custom-input input:focus + .checkmark,
+.custom-input input:focus + .radiomark,
+.custom-input .eu-cookie-compliance-categories--on input:focus + input,
+.eu-cookie-compliance-categories--on .custom-input input:focus + input,
+.custom-input .eu-cookie-compliance-categories--off input:focus + input,
+.eu-cookie-compliance-categories--off .custom-input input:focus + input {
+  outline: 0.188rem solid #FFBB00 !important;
+  z-index: 999;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.custom-input input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.custom-input .checkmark:after {
+  border: 0.125rem solid #77BB55;
+  border-width: 0 0.313rem 0.313rem 0;
+  transform: rotate(45deg);
+  left: 13px;
+  left: 0.8125rem;
+  top: 6px;
+  top: 0.375rem;
+  width: 12px;
+  width: 0.75rem;
+  height: 20px;
+  height: 1.25rem;
+}
+
+/* Create a custom radio button */
+.radiomark, .eu-cookie-compliance-categories--on input,
+.eu-cookie-compliance-categories--off input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  border: 0.125rem solid #121212 !important;
+  margin: 0 !important;
+  width: 40px;
+  width: 2.5rem;
+  height: 40px;
+  height: 2.5rem;
+}
+
+/* On mouse-over, add a grey background color */
+.custom-input:hover input ~ .radiomark, .custom-input:hover .eu-cookie-compliance-categories--on input ~ input, .eu-cookie-compliance-categories--on .custom-input:hover input ~ input,
+.custom-input:hover .eu-cookie-compliance-categories--off input ~ input,
+.eu-cookie-compliance-categories--off .custom-input:hover input ~ input {
+  background-color: #FFFFFF;
+  border: 0.125rem solid #FFBB00 !important;
+}
+
+/* When the radio button is checked, add a white background */
+.custom-input input:checked ~ .radiomark, .custom-input .eu-cookie-compliance-categories--on input:checked ~ input, .eu-cookie-compliance-categories--on .custom-input input:checked ~ input,
+.custom-input .eu-cookie-compliance-categories--off input:checked ~ input,
+.eu-cookie-compliance-categories--off .custom-input input:checked ~ input {
+  background-color: #FFFFFF;
+}
+
+/* Create the indicator (the dot/circle - hidden when not checked) */
+.radiomark:after, .eu-cookie-compliance-categories--on input:after,
+.eu-cookie-compliance-categories--off input:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the indicator (dot/circle) when checked */
+.custom-input input:checked ~ .radiomark:after, .custom-input .eu-cookie-compliance-categories--on input:checked ~ input:after, .eu-cookie-compliance-categories--on .custom-input input:checked ~ input:after,
+.custom-input .eu-cookie-compliance-categories--off input:checked ~ input:after,
+.eu-cookie-compliance-categories--off .custom-input input:checked ~ input:after {
+  display: block !important;
+}
+
+/* Style the indicator (dot/circle) */
+.custom-input .radiomark:after, .custom-input .eu-cookie-compliance-categories--on input:after, .eu-cookie-compliance-categories--on .custom-input input:after,
+.custom-input .eu-cookie-compliance-categories--off input:after,
+.eu-cookie-compliance-categories--off .custom-input input:after,
+.custom-input input:hover ~ .radiomark:after {
+  border-radius: 50%;
+  background: #000000;
+  top: 12px;
+  top: 0.75rem;
+  left: 12px;
+  left: 0.75rem;
+  width: 14px;
+  width: 0.875rem;
+  height: 14px;
+  height: 0.875rem;
+}
+
+/* image picker */
+ul.thumbnails.image_picker_selector li .thumbnail.selected, ul.thumbnails.image_picker_selector li .thumbnail.focused {
+  background: #880088;
+  border: 0;
+  cursor: pointer;
+}
+
+/* file upload */
+.js-form-type-managed-file > div {
+  display: inline-block;
+  width: 100%;
+}
+
+/* text area */
+.js-form-item-textarea label {
+  display: inline-block;
+  width: 100%;
+}
+
+/* address actions */
+.address-actions .address-searchbutton {
+  width: auto;
+  border: 0 !important;
+  border-radius: 0;
+  color: #121212;
+  background-color: #77BB55;
+  font-weight: 700;
+  text-decoration: none;
+}
+.address-actions .address-searchbutton:hover, .address-actions .address-searchbutton:focus {
+  color: #FFFFFF;
+  background-color: #006263;
+}
+.address-actions .js-reset-address {
+  border: 0 !important;
+  border-radius: 0;
+}
+.address-actions .js-reset-address:hover, .address-actions .js-reset-address:focus {
+  background-color: #540055;
+}
+
+.link-button, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button {
+  background: none;
+  color: #121212;
+  text-decoration: underline;
+  border: 0;
+  padding: 1rem 0;
+}
+
+.js-form-wrapper summary {
+  margin: 20px 0px;
+  margin: 1.25rem 0rem;
+}
+
+/** Form  validation styling **/
+/* Inline error messages. */
+.form-item .error {
+  border: 0.188rem solid #AE1100 !important;
+}
+
+/* Inline error messages. */
+fieldset.radios--wrapper.required.error,
+fieldset.checkboxes--wrapper.required.error,
+fieldset.checkboxes--wrapper.error,
+fieldset.radios--wrapper.error,
+.form-item--error {
+  border-left: 0.3125rem solid #AE1100;
+  padding-left: 16px;
+  padding-left: 1rem;
+}
+
+/* Form item labels */
+.form-item.form-item--error label,
+fieldset.radios--wrapper.error input[type=radio] + label.option,
+fieldset.checkboxes--wrapper.error input[type=checkbox] + label.option,
+.description {
+  font-size: 1.063rem;
+  color: #121212;
+}
+@media (min-width: 768px) {
+  .form-item.form-item--error label,
+  fieldset.radios--wrapper.error input[type=radio] + label.option,
+  fieldset.checkboxes--wrapper.error input[type=checkbox] + label.option,
+  .description {
+    font-size: 1.25rem;
+  }
+}
+
+.form-item--error-message {
+  color: #AE1100;
+  font-size: 1.063rem;
+  font-weight: 700;
+  display: inline-block;
+  width: 100%;
+  padding: 5px 0px;
+  padding: 0.3125rem 0rem;
+  margin-bottom: 10px;
+  margin-bottom: 0.625rem;
+}
+@media (min-width: 768px) {
+  .form-item--error-message {
+    font-size: 1.25rem;
+  }
+}
+
+fieldset.checkboxes--wrapper.required.error legend,
+fieldset.radios--wrapper.required.error legend {
+  padding-top: 1.3rem;
+}
+
+.address--wrapper .fieldset-wrapper {
+  padding: 0;
+}
+
+.form-managed-file label.option span {
+  display: initial;
+}
+
+/* facet syling */
+.form-checkboxes input[type=checkbox] + label,
+.facet-item input[type=checkbox] + label,
+.form-item-webform-terms-of-service input[type=checkbox] + label {
+  width: 90% !important;
+}
+
+div#facet-group {
+  display: flex;
+}
+
+span.facet-item__value {
+  display: inline-block;
+  width: 90%;
+}
+
+span.facet-item__count {
+  display: contents;
+}
+
+@media (min-width: 768px) {
+  .path-webform .webform-submission-form {
+    flex: 0 0 66.66667%;
+    max-width: 66.66667%;
+  }
+}
+
+/* styling fixes from design review oct 2023 */
+.path-webform .js-form-type-textfield,
+.path-webform .js-form-type-email,
+.path-webform .js-form-type-textarea,
+.path-webform .js-form-type-processed-text,
+.path-webform .js-form-type-checkbox,
+.path-webform .radios--wrapper {
+  margin-bottom: 2.75rem;
+}
+.path-webform .js-webform-type-radios .fieldset-wrapper {
+  padding: 0;
+}
+.path-webform legend {
+  margin-bottom: 0.4rem;
+}
+.path-webform .messages--error {
+  border: 0.313rem solid;
+  border-radius: 0;
+  background: none;
+  color: #121212;
+  border-color: #AE1100;
+  box-shadow: none;
+  padding: 20px;
+  padding: 1.25rem;
+}
+.path-webform .messages--error .messages__list > .messages__item {
+  font-size: 1.375rem;
+}
+@media (min-width: 768px) {
+  .path-webform .messages--error .messages__list > .messages__item {
+    font-size: 1.5rem;
+  }
+}
+.path-webform .messages--error .messages__list > .messages__item .item-list__comma-list {
+  display: block;
+  font-size: 1.125rem;
+}
+.path-webform .messages--error .messages__list > .messages__item .item-list__comma-list li {
+  display: block;
+}
+.path-webform .messages--error .messages__list > .messages__item .item-list__comma-list li:after {
+  display: none;
+}
+.path-webform .messages--error .messages__list > .messages__item ~ .messages__item {
+  font-size: 1.125rem;
+}
+@media (min-width: 768px) {
+  .path-webform .messages--error .messages__list > .messages__item ~ .messages__item {
+    font-size: 1.1875rem;
+  }
+}
+.path-webform .messages--error > div {
+  font-size: 1.375rem;
+}
+@media (min-width: 768px) {
+  .path-webform .messages--error > div {
+    font-size: 1.5rem;
+  }
+}
+.path-webform .messages--error > div ul {
+  display: block;
+  font-size: 1.125rem;
+}
+.path-webform .messages--error > div ul li {
+  display: block;
+}
+.path-webform .messages--error > div ul li:after {
+  display: none;
+}
+.path-webform .messages--error > div ul li a {
+  color: #AE1100;
+  font-weight: 700;
+}
+.path-webform .messages--error > div ul li a:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.localgov-webform-uk-address--wrapper {
+  margin-bottom: 44px;
+  margin-bottom: 2.75rem;
+}
+.localgov-webform-uk-address--wrapper .webform-element-description {
+  font-size: 1.375rem;
+  padding-bottom: 1rem;
+  border-bottom: 0.0625rem solid #dee2e6;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper {
+  padding: 0;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container {
+  margin-top: 1rem;
+  background-color: #f0f3f5;
+  padding: 10px;
+  padding: 0.625rem;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .form-element-actions .button,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .form-element-actions .button {
+  font-size: 1.125rem;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .link-button.manual-address, .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup button.manual-address,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .link-button.manual-address,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container button.manual-address {
+  font-size: 1.1875rem;
+  font-weight: 400;
+  color: #880088;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .link-button.manual-address:focus, .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address:focus, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup button.manual-address:focus, .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .link-button.manual-address:hover, .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address:hover, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-webform-uk-address--wrapper .fieldset-wrapper .centralhub-address-lookup button.manual-address:hover,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .link-button.manual-address:focus,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address:focus,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container button.manual-address:focus,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .link-button.manual-address:hover,
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address:hover,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-webform-uk-address--wrapper .fieldset-wrapper .js-address-entry-container button.manual-address:hover {
+  color: #121212;
+  text-decoration: none;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .form-item-address-lookup-address-lookup-address-search-address-searchstring {
+  margin-bottom: 0;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .form-item-address-lookup-address-lookup-address-search-address-searchstring label {
+  color: #333333;
+}
+.localgov-webform-uk-address--wrapper .fieldset-wrapper .form-item-address-lookup-address-lookup-address-search-address-searchstring .description {
+  display: none;
+}
+
+.webform-type-radios .form-item label,
+.js-form-type-checkbox label {
+  position: relative;
+  padding: 0.5625rem 0.9375rem 0.625rem 3.438rem !important;
+}
+
+.webform-type-radios .form-item,
+.js-form-type-checkbox {
+  padding-left: 0 !important;
+}
+
+.js-form-type-checkbox.form-item--error {
+  padding-left: 1rem !important;
+}
+
+.js-form-type-checkbox.form-item--error input[type=checkbox] + label::before {
+  top: 0 !important;
+  left: 0 !important;
+}
+
+.js-form-type-checkbox.form-item--error input[type=checkbox] + label::after {
+  top: 0.688rem !important;
+  left: 0.563rem !important;
+}
+
+/* Custom Date of Birth Styling */
+.form-item-lgd-date-of-birth .container-inline,
+.form-item-lgd-date-of-birth-desc-after .container-inline {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.form-item-lgd-date-of-birth .container-inline div[class*=-day],
+.form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-day] {
+  margin: 0.5em 0.5em 0 0;
+  flex: 1;
+}
+@media (min-width: 768px) {
+  .form-item-lgd-date-of-birth .container-inline div[class*=-day],
+  .form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-day] {
+    max-width: 6%;
+  }
+}
+.form-item-lgd-date-of-birth .container-inline div[class*=-day] input,
+.form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-day] input {
+  padding: 6px;
+  padding: 0.375rem;
+}
+
+.form-item-lgd-date-of-birth .container-inline div[class*=-month],
+.form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-month] {
+  flex: 2;
+  margin: 0.5em;
+}
+@media (min-width: 768px) {
+  .form-item-lgd-date-of-birth .container-inline div[class*=-month],
+  .form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-month] {
+    max-width: 6%;
+  }
+}
+.form-item-lgd-date-of-birth .container-inline div[class*=-month] input,
+.form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-month] input {
+  padding: 6px;
+  padding: 0.375rem;
+}
+
+.form-item-lgd-date-of-birth .container-inline div[class*=-year],
+.form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-year] {
+  flex: 3;
+  margin: 0.5em;
+}
+@media (min-width: 768px) {
+  .form-item-lgd-date-of-birth .container-inline div[class*=-year],
+  .form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-year] {
+    max-width: 9%;
+  }
+}
+.form-item-lgd-date-of-birth .container-inline div[class*=-year] input,
+.form-item-lgd-date-of-birth-desc-after .container-inline div[class*=-year] input {
+  padding: 6px;
+  padding: 0.375rem;
+}
+
+main.col-sm-8 .webform-type-fieldset legend,
+.webform-type-fieldset legend {
+  margin-bottom: 1rem !important;
+}
+
+.localgov-webform-uk-address--wrapper legend {
+  margin-bottom: 0 !important;
+}
+
+.lgd-header .lgd-region--search input {
+  border: 0.06rem solid #a0a0a0 !important;
+}
+
+/* Custom Localgov Forms Date Styling */
+@media screen and (width >= 64rem) {
+  .localgov-forms-date div[class*=-day],
+  .localgov-forms-date div[class*=-month] {
+    max-width: 6%;
+    margin-right: 1.5rem;
+  }
+}
+.localgov-forms-date.form-item-localgov-forms-date-day,
+.localgov-forms-date.form-item-localgov-forms-date-month,
+.localgov-forms-date.form-item-localgov-forms-date-year,
+.form-item-localgov-forms-date-day,
+.form-item-localgov-forms-date-month,
+.form-item-localgov-forms-date-year {
+  margin-right: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Custom Localgov Forms Date of Birth Styling */
+.js-form-type-localgov-forms-dob .container-inline {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 1.125rem;
+}
+@media (min-width: 768px) {
+  .js-form-type-localgov-forms-dob .container-inline {
+    max-width: 33.333%;
+  }
+}

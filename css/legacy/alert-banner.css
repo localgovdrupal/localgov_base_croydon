@@ -1,0 +1,136 @@
+/**
+ * @file
+ * Legacy alert-banner styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.localgov-alert-banner--major .localgov-alert-banner__title, .localgov-alert-banner--notable-person .localgov-alert-banner__title, .localgov-alert-banner--announcement .localgov-alert-banner__title {
+  color: #FFFFFF !important;
+}
+.localgov-alert-banner__content {
+  width: 100%;
+  padding-left: 40px;
+  padding-left: 2.5rem;
+}
+.localgov-alert-banner__title {
+  display: inherit;
+  width: auto;
+  float: left;
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+}
+.localgov-alert-banner__dismiss button {
+  position: relative;
+  padding: 2px 30px 2px 12px;
+  padding: 0.125rem 1.875rem 0.125rem 0.75rem;
+}
+.localgov-alert-banner__dismiss button:after {
+  position: absolute;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f057";
+  top: 3px;
+  top: 0.1875rem;
+  right: 9px;
+  right: 0.5625rem;
+  margin-left: 3px;
+  margin-left: 0.1875rem;
+}
+.localgov-alert-banner__body {
+  display: revert !important;
+  width: auto;
+}
+.localgov-alert-banner__body a {
+  font-weight: 700;
+}
+.localgov-alert-banner-full {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #121212;
+  border: 0;
+  padding: 40px;
+  padding: 2.5rem;
+}
+.localgov-alert-banner-full h1 {
+  margin: 80px 0px 40px;
+  margin: 5rem 0rem 2.5rem;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered {
+  background: url("../../logo.svg") top left no-repeat;
+  background-color: #121212;
+  background-size: 40%;
+  overflow-x: hidden;
+  position: relative;
+  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
+}
+@media (min-width: 768px) {
+  .localgov-alert-banner-full .localgov-alert-banner-full--centered {
+    background-size: 20%;
+  }
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner__close {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content {
+  padding: 15px;
+  padding: 0.9375rem;
+}
+@media (min-width: 768px) {
+  .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text {
+  padding: 15px 0px;
+  padding: 0.9375rem 0rem;
+}
+@media (min-width: 768px) {
+  .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text {
+    padding: 0px 30px;
+    padding: 0rem 1.875rem;
+  }
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text a {
+  display: inline-block;
+  margin: 15px 0px;
+  margin: 0.9375rem 0rem;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text p, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-subsites-summary > div,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-subsites-summary > div, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text dd, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text dt {
+  padding-left: 0;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text p:before, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div:before, .page-node-type-localgov-subsites-overview .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-subsites-summary > div:before,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .page-node-type-localgov-subsites-page .localgov-subsites-summary > div:before,
+.page-node-type-localgov-subsites-page .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .localgov-subsites-summary > div:before, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .node--view-mode-cds-definition-list dl dd:before, .node--view-mode-cds-definition-list dl .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text dd:before, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text .node--view-mode-cds-definition-list dl dt:before, .node--view-mode-cds-definition-list dl .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text dt:before {
+  display: none;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button {
+  margin: 15px 0px;
+  margin: 0.9375rem 0rem;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:hover, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:focus {
+  color: #FFFFFF;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:after {
+  margin-left: 10px;
+  margin-left: 0.625rem;
+}
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--image {
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--image {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+.localgov-alert-banner-full.localgov-alert-banner--notable-person a:hover, .localgov-alert-banner-full.localgov-alert-banner--notable-person a:focus {
+  color: #121212;
+}

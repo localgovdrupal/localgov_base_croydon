@@ -1,0 +1,30 @@
+/**
+ * @file
+ * Legacy account styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.account-bar p, .account-bar .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .account-bar .localgov-subsites-summary > div,
+.account-bar .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .account-bar .localgov-subsites-summary > div, .account-bar .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .account-bar dd, .account-bar .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .account-bar dt {
+  font-size: 1.063rem;
+  margin-bottom: 0.5rem;
+}
+.account-bar div:last-child {
+  margin-bottom: 0.5rem;
+}
+.account-bar a {
+  color: #121212;
+}
+.account-bar a:hover {
+  color: #121212;
+}
+.account-bar .fa {
+  padding-right: 0.3125rem;
+}
+
+.account-links a {
+  white-space: nowrap;
+  padding-right: 0.3125rem;
+}

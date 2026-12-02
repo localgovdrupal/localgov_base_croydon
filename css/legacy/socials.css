@@ -1,0 +1,93 @@
+/**
+ * @file
+ * Legacy socials styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.socials {
+  list-style-type: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+.socials li {
+  display: inline-block;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+.socials li a {
+  display: block;
+  text-decoration: none;
+  padding: 0;
+  line-height: 0.9;
+  font-weight: 700 !important;
+}
+.socials li a i {
+  display: block;
+  line-height: 0.9;
+  padding: 0;
+  font-size: 35px;
+  font-size: 2.1875rem;
+}
+.socials li a:hover, .socials li a:focus {
+  background: transparent;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 0 0.2rem #FFBB00;
+  border-radius: 3px;
+  border-radius: 0.1875rem;
+}
+.socials-colour .fa-twitter-square {
+  color: #1da1f2;
+}
+.socials-colour .fa-facebook-square {
+  color: #4267b2;
+}
+.socials-colour .fa-flickr {
+  color: #ff0184;
+}
+.socials-colour .fa-youtube-square {
+  color: #ff0000;
+}
+
+.services--feature-block a div {
+  opacity: 0;
+  line-height: 0;
+  margin: 0;
+}
+.services--feature-block a.external-link:after {
+  display: none;
+}
+
+.services--feature-icon.fa-twitter {
+  color: #1da1f2;
+}
+.services--feature-icon.fa-twitter-square {
+  color: #1da1f2;
+}
+.services--feature-icon.fa-facebook {
+  color: #4267b2;
+}
+.services--feature-icon.fa-facebook-square {
+  color: #4267b2;
+}
+.services--feature-icon.fa-instagram {
+  color: #5851DB;
+}
+.services--feature-icon.fa-instagram-square {
+  color: #5851DB;
+}
+.services--feature-icon.fa-flickr {
+  color: #ff0184;
+}
+.services--feature-icon.fa-flickr-square {
+  color: #ff0184;
+}
+.services--feature-icon.fa-youtube {
+  color: #ff0000;
+}
+.services--feature-icon.fa-youtube-square {
+  color: #ff0000;
+}
+.services--feature-icon:hover:before {
+  filter: brightness(120%);
+}

@@ -1,0 +1,199 @@
+/**
+ * @file
+ * Legacy google-search styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.gsc-control-cse {
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif !important;
+  padding: 0 !important;
+}
+.gsc-control-cse .gsc-table-result {
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif !important;
+  border: 0 !important;
+}
+
+#google-cse-results {
+  width: 100%;
+}
+
+.gsc-expansionArea,
+.gsc-promotion {
+  width: 70%;
+  margin-bottom: 2rem !important;
+}
+
+.gs-promotion-text-cell {
+  margin: 0 !important;
+}
+
+.gsc-result {
+  padding: 0 0 2rem 0 !important;
+  margin: 0 !important;
+}
+
+.gsc-result,
+.gsc-result:hover,
+.gsc-result:focus {
+  border: none !important;
+}
+
+.gsc-above-wrapper-area {
+  display: none;
+}
+
+.gsc-result-info {
+  color: #444444 !important;
+  font-size: 1rem !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.gsc-thumbnail {
+  display: none;
+}
+
+.gs-result .gs-title,
+.gs-result .gs-title * {
+  text-decoration: underline !important;
+}
+.gs-result .gs-title:hover, .gs-result .gs-title:focus,
+.gs-result .gs-title *:hover,
+.gs-result .gs-title *:focus {
+  text-decoration: none !important;
+}
+
+a.gs-title {
+  display: inline-block;
+  font-size: 1.5rem !important;
+  font-weight: 700;
+  margin: 0 !important;
+}
+a.gs-title:visited {
+  color: #444444 !important;
+}
+a.gs-title:visited b {
+  color: #121212 !important;
+}
+a.gs-title:link b {
+  font-size: 1.5rem !important;
+  color: #121212 !important;
+  color: #121212 !important;
+  background: #FFBB00 !important;
+  padding: 0.1rem 0.3rem !important;
+}
+
+a.gs-visibleUrl,
+.gs-visibleUrl,
+.gs-visibleUrl-long {
+  color: #0059a4 !important;
+  font-size: 1rem !important;
+  margin: 0 0 0.5rem 0 !important;
+  padding: 0 !important;
+}
+
+.gs-fileFormat {
+  margin: 0 0 0.4rem 0 !important;
+}
+
+span.gs-fileFormat {
+  font-size: 1rem !important;
+  color: #444444 !important;
+  font-weight: 700 !important;
+}
+
+span.gs-fileFormatType {
+  font-size: 1rem !important;
+  display: inline-block !important;
+  color: #444444 !important;
+}
+
+.gs-snippet {
+  color: #121212 !important;
+  font-size: 1.125rem !important;
+  margin: 0 0 0.1rem 0 !important;
+}
+
+.gsc-refinementsArea {
+  background-color: #ffffff !important;
+  margin: -3px 0 2rem 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+}
+
+.gsc-refinementHeader {
+  text-transform: lowercase;
+  font-size: 1.063rem !important;
+  font-weight: normal !important;
+  line-height: 2.5rem !important;
+  padding: 0 0.75rem !important;
+}
+
+.gsc-refinementHeader::first-letter {
+  text-transform: uppercase;
+}
+
+.gsc-refinementsGradient {
+  background: none !important;
+}
+
+.gsc-refinementhInactive {
+  color: #880088 !important;
+  border: none !important;
+  background-color: #eee5ee !important;
+  margin: 0 0.5rem 0.5rem 0 !important;
+  white-space: nowrap !important;
+}
+
+.gsc-tabhActive,
+.gsc-refinementhActive {
+  color: #ffffff !important;
+  border: none !important;
+  background-color: #880088 !important;
+  margin: 0 0.5rem 0.5rem 0 !important;
+  white-space: nowrap !important;
+}
+
+.gsc-cursor-box {
+  padding: 0 !important;
+}
+
+.gsc-cursor-page {
+  border: none !important;
+  background-color: #eee5ee !important;
+  color: #880088 !important;
+  text-decoration: none !important;
+  font-size: 1rem !important;
+  margin-right: 0.5rem !important;
+  display: inline-block !important;
+  text-align: center !important;
+  width: 2rem !important;
+  line-height: 2rem !important;
+}
+
+.gsc-cursor-current-page {
+  border: none !important;
+  background-color: #880088 !important;
+  color: #ffffff !important;
+}
+
+.gcsc-find-more-on-google-root,
+.gcsc-branding,
+.gcsc-find-more-on-google,
+.gcsc-find-more-on-google-branding,
+.gcsc-more-maybe-branding-root {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .gsc-expansionArea,
+  .gsc-promotion {
+    width: 100%;
+  }
+}
+.gs-per-result-labels {
+  display: none;
+}

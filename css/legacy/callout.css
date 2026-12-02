@@ -1,0 +1,68 @@
+/**
+ * @file
+ * Legacy callout styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.callout {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.125rem;
+  padding: 19px;
+  padding: 1.1875rem;
+}
+@media (min-width: 768px) {
+  .callout {
+    font-size: 1.375rem;
+  }
+}
+.callout a {
+  font-weight: 700 !important;
+}
+.callout a:hover, .callout a:focus {
+  background: #FFBB00;
+  color: #121212;
+}
+
+.callout-yellow a:hover,
+.callout-yellow a:focus {
+  background: #121212;
+  color: #FFBB00;
+}
+
+.callout-primary,
+.callout-primary a {
+  background: #880088;
+  color: #FFFFFF;
+}
+
+.callout-success,
+.callout-success a {
+  background: #338800;
+  color: #FFFFFF;
+}
+
+.callout-danger,
+.callout-danger a {
+  background: #AE1100;
+  color: #FFFFFF;
+}
+
+.callout-teal,
+.callout-teal a {
+  background: #006263;
+  color: #FFFFFF;
+}
+
+.callout-carbon,
+.callout-carbon a {
+  background: #121212;
+  color: #FFFFFF;
+}
+
+.callout-yellow,
+.callout-yellow a {
+  background: #FFBB00;
+  color: #121212;
+}

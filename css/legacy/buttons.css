@@ -1,0 +1,191 @@
+/**
+ * @file
+ * Legacy buttons styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.btn, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link, .address-actions .js-reset-address, .address-actions .address-searchbutton, .button, .block-localgov-directories-channel-search-block form .form-submit, .eu-cookie-compliance-save-preferences-button {
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-size: 1.375rem;
+  text-decoration: none;
+  transition: none;
+}
+.btn.icon-search, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .icon-search.call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .icon-search.call-out-box__link, .address-actions .icon-search.js-reset-address, .address-actions .icon-search.address-searchbutton, .icon-search.button, .block-localgov-directories-channel-search-block form .icon-search.form-submit, .icon-search.eu-cookie-compliance-save-preferences-button {
+  width: auto;
+  background: #540055;
+  color: #FFFFFF;
+}
+@media (min-width: 992px) {
+  .btn.icon-search, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .icon-search.call-out-box__link,
+  .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .icon-search.call-out-box__link, .address-actions .icon-search.js-reset-address, .address-actions .icon-search.address-searchbutton, .icon-search.button, .block-localgov-directories-channel-search-block form .icon-search.form-submit, .icon-search.eu-cookie-compliance-save-preferences-button {
+    font-size: 1.063rem;
+  }
+}
+.btn.icon-search:hover, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .icon-search.call-out-box__link:hover,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .icon-search.call-out-box__link:hover, .address-actions .icon-search.js-reset-address:hover, .address-actions .icon-search.address-searchbutton:hover, .icon-search.button:hover, .block-localgov-directories-channel-search-block form .icon-search.form-submit:hover, .icon-search.eu-cookie-compliance-save-preferences-button:hover {
+  background: #77BB55 !important;
+}
+.btn.icon-search:hover .fa, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .icon-search.call-out-box__link:hover .fa,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .icon-search.call-out-box__link:hover .fa, .address-actions .icon-search.js-reset-address:hover .fa, .address-actions .icon-search.address-searchbutton:hover .fa, .icon-search.button:hover .fa, .block-localgov-directories-channel-search-block form .icon-search.form-submit:hover .fa, .icon-search.eu-cookie-compliance-save-preferences-button:hover .fa {
+  color: var(--color-white);
+}
+.btn:focus, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link:focus,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link:focus, .address-actions .js-reset-address:focus, .address-actions .address-searchbutton:focus, .button:focus, .block-localgov-directories-channel-search-block form .form-submit:focus, .eu-cookie-compliance-save-preferences-button:focus {
+  box-shadow: none;
+  outline: 0.1875rem solid #FFBB00;
+}
+
+.btn-start {
+  border: 0 !important;
+  line-height: unset !important;
+}
+.btn-start:after {
+  margin-left: auto !important;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  margin-top: 2px;
+  margin-top: 0.125rem;
+}
+.btn-start.external-link {
+  position: relative;
+}
+.btn-start.external-link:after {
+  width: 1.1rem;
+  height: 1.1rem;
+  font-size: 1rem;
+  text-decoration: none;
+  margin-top: 0;
+  position: absolute;
+  top: 15px;
+  top: 0.9375rem;
+  right: 10px;
+  right: 0.625rem;
+  background-color: #121212;
+}
+.btn-start.external-link:hover:after, .btn-start.external-link:focus:after {
+  background-color: #FFFFFF;
+}
+.btn-start:hover, .btn-start:focus {
+  background: #006263;
+  color: #FFFFFF;
+}
+.btn-start:hover:after {
+  color: #FFFFFF;
+}
+
+.link-button, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #FFFFFF;
+  background-color: #880088;
+  padding: 15px;
+  padding: 0.9375rem;
+  line-height: 22px;
+  line-height: 1.375rem;
+}
+.link-button span, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button span {
+  width: 100%;
+  text-align: left;
+  display: block;
+  width: calc(100% - 0.813rem);
+  width: calc(100% - 0.8125rem);
+  width: calc(100% - 0.8125rem);
+  width: calc(100% - 0.8125rem);
+  padding-right: 5px;
+  padding-right: 0.3125rem;
+}
+.link-button:after, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:after {
+  display: flex;
+  align-items: center;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f054";
+  font-weight: 900;
+  font-size: 1.25rem;
+  margin-top: 2px;
+  margin-top: 0.125rem;
+}
+.link-button:hover, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:hover {
+  color: #121212;
+  text-decoration: none;
+  background: #FFBB00 !important;
+}
+.link-button:focus, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:focus {
+  outline: 0.1875rem solid #FFBB00 !important;
+  outline-offset: -0.1875rem;
+}
+.link-button:focus span, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:focus span, .link-button:focus:after, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:focus:after {
+  color: #121212;
+}
+.link-button:not(:last-child), .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:not(:last-child) {
+  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
+}
+@media (min-width: 576px) {
+  .link-button:not(:last-child), .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:not(:last-child) {
+    margin-bottom: 0;
+  }
+}
+.link-button.manual-address, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address {
+  padding: 0;
+  margin: 1rem 0;
+}
+.link-button.manual-address:after, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button.manual-address:after {
+  display: none;
+}
+
+.path-frontpage .media-with-text--media-top .media-with-text__link {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+  background-color: #880088;
+  outline: 0.0625rem solid #FFFFFF;
+  color: #FFFFFF;
+  justify-content: left;
+  max-width: 100%;
+}
+@media (min-width: 576px) {
+  .path-frontpage .media-with-text--media-top .media-with-text__link {
+    max-width: 60%;
+  }
+}
+.path-frontpage .media-with-text--media-top .media-with-text__link {
+  padding: 15px;
+  padding: 0.9375rem;
+  line-height: 22px;
+  line-height: 1.375rem;
+}
+.path-frontpage .media-with-text--media-top .media-with-text__link:after {
+  display: flex;
+  align-items: center;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f054";
+  font-weight: 900;
+  font-size: 1.25rem;
+  position: absolute;
+  right: 1rem;
+  margin-top: 2px;
+  margin-top: 0.125rem;
+}
+.path-frontpage .media-with-text--media-top .media-with-text__link:hover {
+  color: #121212;
+  text-decoration: none;
+  background: #FFBB00 !important;
+}
+.path-frontpage .media-with-text--media-top .media-with-text__link:focus {
+  outline: 0.1875rem solid #FFBB00 !important;
+  outline-offset: -0.1875rem;
+}
+.path-frontpage .media-with-text--media-top .media-with-text__link:focus span, .path-frontpage .media-with-text--media-top .media-with-text__link:focus:after {
+  color: #121212;
+}

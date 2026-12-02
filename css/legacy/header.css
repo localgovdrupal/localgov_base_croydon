@@ -1,0 +1,240 @@
+/**
+ * @file
+ * Legacy header styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.lgd-header__inner {
+  justify-content: start;
+}
+@media (min-width: 992px) {
+  .lgd-header__inner {
+    justify-content: flex-start !important;
+  }
+}
+.lgd-header__toggles {
+  margin-bottom: 0;
+}
+.lgd-header__toggles .lgd-header__toggle--secondary {
+  font-family: "Fiendstar W01 Bold", "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.lgd-header__toggles .lgd-header__toggle--secondary:hover, .lgd-header__toggles .lgd-header__toggle--secondary:focus {
+  background-color: #FFFFFF;
+  color: #121212;
+  text-decoration: none;
+}
+.lgd-header__toggles .lgd-header__toggle--secondary.lgd-header__toggle--active {
+  outline: 0.1875rem solid #FFBB00 !important;
+  outline-offset: -0.1875rem;
+}
+.lgd-header__toggles .lgd-header__toggle--secondary .lgd-header__toggle-icon:after {
+  font-size: 1rem;
+  font-weight: 900;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f054";
+}
+.lgd-header__toggles .lgd-header__toggle--primary {
+  outline: 0.2rem solid #FFFFFF;
+  padding: 0;
+  border-radius: 0;
+  margin: 0;
+  width: 38px;
+  width: 2.375rem;
+  height: 38px;
+  height: 2.375rem;
+}
+.lgd-header__toggles .lgd-header__toggle--primary .lgd-header__toggle-text {
+  display: none;
+}
+.lgd-header__toggles .lgd-header__toggle--primary .lgd-header__toggle-icon:after {
+  transition: none;
+  transform: none;
+  font-size: 1.125rem;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f0c9";
+  margin-left: 2px;
+  margin-left: 0.125rem;
+}
+.lgd-header__toggles .lgd-header__toggle--primary:hover, .lgd-header__toggles .lgd-header__toggle--primary:focus {
+  outline: 0.2rem solid #FFFFFF !important;
+  outline-offset: 0;
+  padding: 0;
+  border-radius: 0;
+  margin: 0;
+  width: 38px;
+  width: 2.375rem;
+  height: 38px;
+  height: 2.375rem;
+}
+.lgd-header__toggles .lgd-header__toggle--primary.lgd-header__toggle--active .lgd-header__toggle-icon:after {
+  content: "\f00d";
+  font-size: 1.375rem;
+  margin-left: 3px;
+  margin-left: 0.1875rem;
+}
+.lgd-header__nav--active .lgd-region__inner--search {
+  width: 100%;
+}
+.lgd-header__nav--active .lgd-region__inner--search .js-form-type-search {
+  width: 100%;
+}
+.lgd-header__nav--active .lgd-region__inner--search .js-form-type-search .form-search {
+  margin: 10px 0px;
+  margin: 0.625rem 0rem;
+}
+.lgd-header__nav--primary {
+  order: 3;
+  flex: auto;
+  margin-top: 16px;
+  margin-top: 1rem;
+}
+@media (min-width: 992px) {
+  .lgd-header__nav--primary {
+    order: 1;
+    margin-top: 0;
+  }
+}
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu {
+  background-color: #880088;
+}
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:not(:last-child) a {
+  color: #FFFFFF;
+  padding: 0;
+  text-decoration: none;
+}
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:not(:last-child) a:hover, .lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:not(:last-child) a:focus {
+  color: #000000;
+}
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:last-child a {
+  padding: 0;
+  margin-left: 0;
+}
+.lgd-header__nav--secondary {
+  max-height: 75vh;
+  overflow: auto;
+  order: 2;
+}
+@media (min-width: 992px) {
+  .lgd-header__nav--secondary {
+    height: auto;
+  }
+}
+.lgd-header__nav--secondary.lgd-header__nav--active h2.visually-hidden {
+  display: inline;
+  opacity: 1;
+  width: auto;
+  position: relative !important;
+  overflow: visible;
+  font-size: 2rem;
+}
+.lgd-header__nav--secondary.lgd-header__nav--active .menu--localgov-services-menu {
+  list-style-type: none;
+  padding-inline-start: 0;
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+.lgd-header__nav--secondary.lgd-header__nav--active .menu--localgov-services-menu li a {
+  font-weight: 700;
+}
+.lgd-header .lgd-region--search {
+  order: 1;
+  width: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  margin-left: 16px;
+  margin-left: 1rem;
+  margin-right: 16px;
+  margin-right: 1rem;
+}
+@media (min-width: 992px) {
+  .lgd-header .lgd-region--search {
+    display: flex;
+    order: 2;
+    position: initial;
+    top: auto;
+    width: auto;
+    margin-left: auto;
+  }
+}
+.lgd-header .lgd-region--search.lgd-header__nav--active {
+  display: flex;
+}
+.lgd-header .lgd-region--search .form-item {
+  margin-bottom: 0;
+}
+.lgd-header .lgd-region--search .form-actions {
+  margin-top: 0;
+}
+.lgd-header .region-header {
+  display: flex;
+  flex: auto;
+}
+@media (min-width: 992px) {
+  .lgd-header .region-header {
+    display: block;
+    flex: none;
+  }
+}
+.lgd-header .menu--main .menu-item:last-child {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.lgd-header .menu--main .menu-item:last-child a {
+  color: #FFBB00;
+  font-weight: 700;
+  white-space: nowrap;
+  font-size: 1rem;
+  margin: 1rem;
+  padding: 0;
+  position: relative;
+  border: 0;
+}
+.lgd-header .menu--main .menu-item:last-child a:hover, .lgd-header .menu--main .menu-item:last-child a:focus {
+  background: #FFBB00;
+  color: #121212;
+  text-decoration: none;
+  border: 0;
+  box-shadow: none;
+}
+.lgd-header .menu--main .menu-item:last-child a:after {
+  position: absolute;
+  font-size: 1rem;
+  font-weight: 900;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f007";
+  margin: 0;
+  padding: 0;
+  color: #FFFFFF;
+  right: -20px;
+  right: -1.25rem;
+}
+
+.lgd-region__inner--secondary-menu {
+  padding: 1.5rem !important;
+}
+
+.region-secondary-menu {
+  margin-top: 0 !important;
+}
+@media (min-width: 992px) {
+  .region-secondary-menu {
+    margin-top: 1rem !important;
+  }
+}
+.region-secondary-menu .menu-item {
+  margin-bottom: 0 !important;
+  line-height: 1.25rem;
+}
+.region-secondary-menu .menu-item a {
+  font-size: 1.063rem;
+  line-height: 1.75rem;
+  text-decoration: none;
+}

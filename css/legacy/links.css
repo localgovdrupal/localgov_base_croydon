@@ -1,0 +1,214 @@
+/**
+ * @file
+ * Legacy links styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+a {
+  color: #880088;
+  text-decoration: underline;
+  font-weight: 700;
+}
+a:hover, a:focus {
+  background-color: #FFBB00;
+  color: #121212;
+  text-decoration: none;
+  box-shadow: 0 0 0 0.125rem #FFBB00;
+}
+a:hover > img, a:focus > img {
+  outline: 0.1875rem solid #FFBB00 !important;
+  outline-offset: 0;
+}
+
+/* Action Link */
+.action-link-container {
+  font-size: 1.063rem;
+  margin: 30px 0px 40px;
+  margin: 1.875rem 0rem 2.5rem;
+}
+
+.action-link {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 1.375rem;
+}
+.action-link:before {
+  font-family: "Font Awesome 6 Pro";
+  font-size: 1.1875rem;
+  font-weight: 700;
+  display: inline-block;
+  color: #880088;
+  padding-right: 10px;
+  padding-right: 0.625rem;
+}
+.action-link span,
+.action-link i {
+  color: #77BB55;
+  font-size: 0.875rem;
+  margin-right: 5px;
+  margin-right: 0.3125rem;
+}
+.action-link span:hover, .action-link span:focus,
+.action-link i:hover,
+.action-link i:focus {
+  color: #121212;
+}
+
+button.action-link {
+  color: #880088;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+button.action-link:hover, button.action-link:focus {
+  outline: 0.1875rem solid #FFBB00 !important;
+  outline-offset: -0.1875rem;
+}
+button.action-link i {
+  color: #77BB55;
+  font-size: 0.875rem;
+  margin-right: 5px;
+  margin-right: 0.3125rem;
+}
+button.action-link i:hover, button.action-link i:focus {
+  color: #121212;
+}
+button.action-link#services--expand-link:hover, button.action-link#services--expand-link:focus {
+  outline: none !important;
+  background-color: #FFBB00;
+  color: #121212;
+  text-decoration: none;
+  box-shadow: 0 0 0 0.125rem #FFBB00;
+}
+button.action-link#services--expand-link:hover i, button.action-link#services--expand-link:focus i {
+  color: #121212;
+}
+
+.action-link--inline {
+  color: #77BB55;
+}
+.action-link--inline:hover {
+  color: #0059A4;
+}
+
+.action-link--print:before {
+  content: "\f02f";
+}
+
+.action-link--save:before {
+  content: "\f0c7";
+}
+
+.action-link--share:before {
+  content: "\f14d";
+}
+
+.action-link--load:before {
+  content: "\f0c7";
+}
+
+/* Skip Link */
+.skip-link {
+  font-size: 0.9375rem;
+  display: inline-block;
+  line-height: 30px;
+  line-height: 1.875rem;
+  padding-right: 5px;
+  padding-right: 0.3125rem;
+}
+
+.skip-link i {
+  float: left;
+  display: inline-block;
+  font-size: 0.9375rem;
+  color: #343a40;
+  margin: 0 0.5rem 0 0.938rem;
+  line-height: 30px;
+  line-height: 1.875rem;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  clip: rect(0.063rem, 0.063rem, 0.063rem, 0.063rem);
+  overflow: hidden;
+  height: 0.063rem;
+  width: 0.063rem;
+  overflow-wrap: normal;
+}
+
+.visually-hidden.focusable:active, .visually-hidden.focusable:focus {
+  position: static !important;
+  clip: auto;
+  overflow: visible;
+  height: auto;
+  width: auto;
+}
+
+.link-block {
+  padding-left: 0.5rem;
+  flex: 1 auto;
+}
+.link-block span,
+.link-block i {
+  font-size: 1rem;
+  color: #77BB55;
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+}
+.link-block a {
+  line-height: 32px;
+  line-height: 2rem;
+}
+.link-block h2 {
+  font-size: 1.625rem;
+}
+
+.focus-top:before {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f30c";
+  font-weight: 900;
+  display: inline-block;
+  color: #77BB55;
+  padding-left: 5px;
+  padding-left: 0.3125rem;
+}
+
+a#main-content:hover, a#main-content:focus {
+  background: none;
+  box-shadow: none;
+}
+
+.cta-link {
+  position: relative;
+  color: #880088;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  padding-left: 1.25rem !important;
+}
+@media (min-width: 768px) {
+  .cta-link {
+    font-size: 1.375rem;
+  }
+}
+.cta-link a {
+  font-size: 1.1875rem;
+}
+@media (min-width: 768px) {
+  .cta-link a {
+    font-size: 1.375rem;
+  }
+}
+.cta-link:before {
+  font-family: "Font Awesome 6 Pro";
+  position: absolute;
+  left: 0;
+  top: 0.25rem;
+  text-decoration: none;
+  font-size: 1rem;
+  color: #77BB55;
+  content: "\f054";
+  margin-right: 0.5rem;
+}

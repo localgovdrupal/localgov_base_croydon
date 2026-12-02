@@ -1,0 +1,228 @@
+/**
+ * @file
+ * Legacy page-builder styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.paragraph--type--localgov-image {
+  display: block;
+  margin: 0 auto;
+  max-width: 800px;
+  max-width: 50rem;
+}
+.paragraph--type--localgov-image img {
+  width: 100%;
+  height: auto;
+}
+.paragraph--type--localgov-image .caption {
+  position: absolute;
+  z-index: 2;
+  bottom: 30px;
+  bottom: 1.875rem;
+  height: 50px;
+  height: 3.125rem;
+  padding-left: 85px;
+  padding-left: 5.3125rem;
+}
+.paragraph--type--localgov-image .caption:before {
+  content: "\f04b";
+  position: absolute;
+  background: #FF5500;
+  font-size: 1.5rem;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  color: #FFFFFF;
+  left: 15px;
+  left: 0.9375rem;
+  padding: 11px 0px 0px 15px;
+  padding: 0.6875rem 0rem 0rem 0.9375rem;
+  height: 50px;
+  height: 3.125rem;
+  width: 50px;
+  width: 3.125rem;
+  border-radius: 100px;
+  border-radius: 6.25rem;
+}
+.paragraph--type--localgov-image .caption p, .paragraph--type--localgov-image .caption .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .paragraph--type--localgov-image .caption .localgov-subsites-summary > div,
+.paragraph--type--localgov-image .caption .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .paragraph--type--localgov-image .caption .localgov-subsites-summary > div, .paragraph--type--localgov-image .caption .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .paragraph--type--localgov-image .caption dt, .paragraph--type--localgov-image .caption .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .paragraph--type--localgov-image .caption dd {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 1.125rem;
+  line-height: 25px;
+  line-height: 1.5625rem;
+}
+.paragraph--type--localgov-image .caption p:first-child, .paragraph--type--localgov-image .caption .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div:first-child, .page-node-type-localgov-subsites-overview .paragraph--type--localgov-image .caption .localgov-subsites-summary > div:first-child,
+.paragraph--type--localgov-image .caption .page-node-type-localgov-subsites-page .localgov-subsites-summary > div:first-child,
+.page-node-type-localgov-subsites-page .paragraph--type--localgov-image .caption .localgov-subsites-summary > div:first-child, .paragraph--type--localgov-image .caption .node--view-mode-cds-definition-list dl dt:first-child, .node--view-mode-cds-definition-list dl .paragraph--type--localgov-image .caption dt:first-child, .paragraph--type--localgov-image .caption .node--view-mode-cds-definition-list dl dd:first-child, .node--view-mode-cds-definition-list dl .paragraph--type--localgov-image .caption dd:first-child {
+  font-weight: 700;
+  font-size: 25px;
+  font-size: 1.5625rem;
+}
+.paragraph--type--localgov-image:after {
+  display: block;
+  position: relative;
+  width: 100%;
+  content: "";
+  margin-top: -150px;
+  margin-top: -9.375rem;
+  height: 150px;
+  height: 9.375rem;
+}
+
+.fact-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0;
+  width: 100%;
+  background-color: #540055 !important;
+  border-bottom: 0.1875rem solid #f2ba41 !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+  color: #FFFFFF;
+  font-weight: 700;
+  height: 100%;
+  padding: 50px 15px;
+  padding: 3.125rem 0.9375rem;
+}
+.fact-box--has-bg {
+  background-image: none !important;
+  padding: 3.125rem 0.9375rem !important;
+}
+.fact-box__opening, .fact-box__closing {
+  font-weight: 700;
+  font-size: 55px;
+  font-size: 3.4375rem;
+  line-height: 55px;
+  line-height: 3.4375rem;
+}
+.fact-box__fact {
+  width: 100%;
+}
+.fact-box__fact p, .fact-box__fact .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .fact-box__fact .localgov-subsites-summary > div,
+.fact-box__fact .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .fact-box__fact .localgov-subsites-summary > div, .fact-box__fact .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .fact-box__fact dt, .fact-box__fact .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .fact-box__fact dd {
+  font-weight: 700;
+  padding: 0;
+  font-size: 22px;
+  font-size: 1.375rem;
+}
+
+.call-out-box {
+  padding-bottom: 0;
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+.call-out-box img {
+  height: auto;
+  width: 100%;
+}
+.call-out-box .call-out-content {
+  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
+}
+.call-out-box .call-out-content h2 {
+  color: #121212;
+  font-size: 42px;
+  font-size: 2.625rem;
+  line-height: 45px;
+  line-height: 2.8125rem;
+}
+.call-out-box .call-out-content p, .call-out-box .call-out-content .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .call-out-box .call-out-content .localgov-subsites-summary > div,
+.call-out-box .call-out-content .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .call-out-box .call-out-content .localgov-subsites-summary > div, .call-out-box .call-out-content .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .call-out-box .call-out-content dt, .call-out-box .call-out-content .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .call-out-box .call-out-content dd {
+  color: #121212;
+  font-size: 20px;
+  font-size: 1.25rem;
+  line-height: 30px;
+  line-height: 1.875rem;
+}
+
+.box-link {
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+.box-link__link {
+  display: inline-block;
+  font-weight: 700;
+  width: 100%;
+  position: relative;
+  padding-left: 16px;
+  padding-left: 1rem;
+  margin-top: 16px;
+  margin-top: 1rem;
+}
+.box-link__link:hover {
+  box-shadow: none;
+}
+
+.pull-out-quote {
+  background: #EDEDED;
+  border-left: 0.313rem solid #880088;
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+  padding: 20px;
+  padding: 1.25rem;
+}
+.pull-out-quote footer {
+  font-weight: 700;
+  color: #880088;
+  margin: 0;
+}
+
+.responsive-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.paragraph--type--page-section {
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+.subsite-extra .paragraph--type--page-section .layout--twocol.lgd-row, .page-node-type-localgov-subsites-page .paragraph--type--page-section .layout--twocol.lgd-row, .page-node-type-localgov-subsites-overview:not(.path-frontpage) .paragraph--type--page-section .layout--twocol.lgd-row {
+  gap: var(--spacing);
+}
+.paragraph--type--page-section .layout--threecol-33-34-33.lgd-row {
+  gap: var(--spacing);
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .layout__region {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .layout__region--first {
+  padding-right: 0;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .layout__region--second {
+  padding-left: 0;
+  padding-right: 0;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .layout__region--third {
+  padding-left: 0;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .media-with-text {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .media-with-text__media picture,
+.paragraph--type--page-section .layout--threecol-33-34-33 .media-with-text__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/2;
+  -o-object-fit: cover;
+     object-fit: cover;
+  padding-right: 0;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .media-with-text__body {
+  flex: 1;
+  padding-inline: 0;
+}
+.paragraph--type--page-section .layout--threecol-33-34-33 .media-with-text__body h3 {
+  margin-top: 0;
+}

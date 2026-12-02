@@ -1,0 +1,28 @@
+/**
+ * @file
+ * Legacy modal styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.modal-title {
+  margin-top: 0 !important;
+}
+
+.modal-header {
+  border-bottom: 0;
+}
+.modal-header .close {
+  padding: 0;
+  margin: 0;
+}
+
+.modal-footer {
+  border-top: 0;
+  justify-content: flex-start;
+}
+
+.modal-close-text {
+  font-size: 1.188rem;
+  padding-right: 0.3rem;
+}

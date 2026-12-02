@@ -1,0 +1,78 @@
+/**
+ * @file
+ * Legacy tables styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.table, table {
+  margin-bottom: 2rem;
+}
+.table tr, table tr {
+  border-bottom: 1px solid #444444;
+}
+.table tr th:first-child, table tr th:first-child {
+  padding-left: 0;
+}
+.table tr td, table tr td {
+  font-size: 1.063rem;
+  padding: 0.75rem;
+  vertical-align: middle;
+  border: 0;
+}
+.table tr td:first-child, table tr td:first-child {
+  padding-left: 0;
+}
+.table .thead-light tr th, table .thead-light tr th {
+  color: #121212;
+  background-color: #FFFFFF;
+  border-top: 0;
+  border-bottom: 0.063rem solid #121212;
+  font-size: 1.25rem;
+}
+.table .table-price tr th:first-child, table .table-price tr th:first-child {
+  padding-left: 0;
+}
+.table .table-price tr th:last-child, table .table-price tr th:last-child {
+  min-width: 12.5rem;
+  text-align: right;
+  padding-right: 0;
+}
+.table .table-price tr td:first-child, table .table-price tr td:first-child {
+  padding-left: 0;
+}
+.table .table-price tr td:last-child, table .table-price tr td:last-child {
+  padding-right: 0;
+  min-width: 12.5rem;
+  text-align: right;
+}
+
+.table thead th,
+table thead th {
+  color: #121212;
+  background-color: #FFFFFF;
+  border-top: 0;
+  font-size: 1.25rem;
+  vertical-align: bottom;
+  border-bottom: 1px solid #444444;
+}
+
+/* Table captions */
+caption {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  color: #121212;
+  text-align: left;
+  caption-side: bottom;
+}
+
+/* Multiple table bodys */
+.table tbody + tbody,
+table tbody + tbody {
+  border-top: 0;
+}
+
+table,
+.table {
+  border: 0;
+}

@@ -1,0 +1,13 @@
+/**
+ * @file
+ * Legacy moderngov styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.moderngov-breadcrumb {
+  width: 100%;
+  margin-bottom: 3rem;
+  padding: 0.75rem;
+  border-bottom: 0.0625rem solid #EDEDED;
+}

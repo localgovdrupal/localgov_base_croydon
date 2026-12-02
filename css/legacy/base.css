@@ -1,0 +1,342 @@
+/**
+ * @file
+ * Legacy base styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  -webkit-text-size-adjust: none;
+     -moz-text-size-adjust: none;
+          text-size-adjust: none;
+  widows: 2;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+}
+body .dialog-off-canvas-main-canvas {
+  display: flex;
+  flex-direction: column;
+  flex: auto;
+}
+
+header,
+footer {
+  flex: none;
+}
+
+.text-monospace {
+  font-size: 1rem;
+  background: #EDEDED;
+  color: #343a40;
+  padding: 1rem;
+}
+
+.site-max {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1170px;
+  max-width: 73.125rem;
+}
+
+main {
+  flex: auto;
+}
+main .lgd-container {
+  margin-top: 3rem;
+  margin-bottom: 0;
+}
+
+main form {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+main p,
+main .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-overview main .localgov-subsites-summary > div,
+main .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page main .localgov-subsites-summary > div,
+main .node--view-mode-cds-definition-list dl dd,
+.node--view-mode-cds-definition-list dl main dd,
+main .node--view-mode-cds-definition-list dl dt,
+.node--view-mode-cds-definition-list dl main dt,
+main ul,
+main ol,
+.sidebar p,
+.sidebar .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-overview .sidebar .localgov-subsites-summary > div,
+.sidebar .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .sidebar .localgov-subsites-summary > div,
+.sidebar .node--view-mode-cds-definition-list dl dd,
+.node--view-mode-cds-definition-list dl .sidebar dd,
+.sidebar .node--view-mode-cds-definition-list dl dt,
+.node--view-mode-cds-definition-list dl .sidebar dt,
+.sidebar ul,
+.sidebar ol {
+  width: 100%;
+  padding-right: 1.5rem;
+}
+
+h1 {
+  font-size: 2.375rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.625rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.375rem;
+}
+
+h6 {
+  font-size: 1.25rem;
+}
+
+@media (min-width: 992px) {
+  h1 {
+    font-size: 2.875rem;
+  }
+  h2 {
+    font-size: 2.125rem;
+  }
+  h3 {
+    font-size: 1.75rem;
+  }
+}
+.main-content.col-sm-8 h2,
+.block-system-main-block h2 {
+  margin-top: 0;
+}
+.main-content.col-sm-8 * + h2,
+.main-content.col-sm-8 h3,
+.main-content.col-sm-8 h4,
+.main-content.col-sm-8 h5,
+.main-content.col-sm-8 h6,
+.block-system-main-block * + h2,
+.block-system-main-block h3,
+.block-system-main-block h4,
+.block-system-main-block h5,
+.block-system-main-block h6 {
+  margin-top: 3rem;
+}
+.main-content.col-sm-8 * + h2.link-block__title,
+.main-content.col-sm-8 h3.link-block__title,
+.main-content.col-sm-8 h4.link-block__title,
+.main-content.col-sm-8 h5.link-block__title,
+.main-content.col-sm-8 h6.link-block__title,
+.block-system-main-block * + h2.link-block__title,
+.block-system-main-block h3.link-block__title,
+.block-system-main-block h4.link-block__title,
+.block-system-main-block h5.link-block__title,
+.block-system-main-block h6.link-block__title {
+  margin-top: revert;
+}
+.main-content.col-sm-8 .lgd-teaser__content h3,
+.block-system-main-block .lgd-teaser__content h3 {
+  margin-top: 0;
+}
+.main-content.col-sm-8 h2,
+.main-content.col-sm-8 h3,
+.main-content.col-sm-8 h4,
+.main-content.col-sm-8 h5,
+.main-content.col-sm-8 h6,
+.block-system-main-block h2,
+.block-system-main-block h3,
+.block-system-main-block h4,
+.block-system-main-block h5,
+.block-system-main-block h6 {
+  display: inline-block;
+}
+.main-content.col-sm-8 h2 + *,
+.main-content.col-sm-8 h3 + *,
+.main-content.col-sm-8 h4 + *,
+.main-content.col-sm-8 h5 + *,
+.main-content.col-sm-8 h6 + *,
+.block-system-main-block h2 + *,
+.block-system-main-block h3 + *,
+.block-system-main-block h4 + *,
+.block-system-main-block h5 + *,
+.block-system-main-block h6 + * {
+  margin-top: 0;
+}
+
+section {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+section.tight {
+  margin-bottom: 2rem;
+  padding-bottom: 0.5rem;
+}
+
+section.tight .form-group:last-child {
+  margin-bottom: 0 !important;
+}
+
+section section,
+.form-group {
+  margin-bottom: 2.5rem;
+  padding-bottom: 0;
+}
+
+section section:last-child,
+form .form-group:last-child {
+  margin-bottom: 0;
+}
+
+.account-bar,
+.cookiealert-container {
+  padding-top: 1rem;
+}
+
+.sidebar nav,
+.sidebar section,
+.sidebar aside {
+  margin-bottom: 3rem;
+}
+
+*:focus {
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.custom-file-input:focus ~ .custom-file-label,
+button:focus,
+.show-outline {
+  outline: 0.1875rem solid #FFBB00 !important;
+  outline-offset: -0.1875rem;
+}
+
+b,
+strong {
+  font-weight: 700;
+}
+
+hr {
+  margin-top: 1.25rem;
+  border-top: 0.0625rem solid #DBDFE3;
+}
+
+.key-under {
+  border-bottom: 0.0625rem solid #dee2e6;
+}
+
+.rotate-180 {
+  display: inline-block;
+  transform: rotate(180deg);
+}
+
+mark {
+  background: none;
+  color: #338800;
+}
+
+main .fa,
+main li .fa,
+.sidebar li .fa,
+main i,
+main li i,
+main .btn i,
+.btn i,
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link i,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link i,
+.address-actions .js-reset-address i,
+.address-actions .address-searchbutton i,
+.button i,
+.block-localgov-directories-channel-search-block form .form-submit i,
+.eu-cookie-compliance-save-preferences-button i {
+  padding-right: 0.5rem;
+}
+
+main i {
+  font-size: 1.25rem;
+}
+
+.new-tag {
+  font-size: 0.9375rem;
+  line-height: 0.875rem;
+}
+.new-tag span {
+  font-weight: 700;
+  background: #880088;
+  padding: 0 0.1875rem;
+  margin-right: 0.1875rem;
+  font-size: 0.875rem;
+  color: #FFFFFF;
+}
+.new-tag a {
+  text-decoration: underline;
+}
+
+.skip-main {
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+  background: #880088;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 0.9375rem;
+  color: #FFFFFF;
+  height: 30px;
+  height: 1.875rem;
+  line-height: 30px;
+  line-height: 1.875rem;
+  top: -30px;
+  top: -1.875rem;
+}
+.skip-main:hover {
+  color: #FFFFFF;
+}
+.skip-main:focus, .skip-main:active {
+  top: 0;
+  position: relative;
+}
+
+.flex-reveal {
+  display: flex !important;
+  opacity: 1 !important;
+}
+
+.reveal {
+  display: block;
+  min-width: 67px;
+  min-width: 4.1875rem;
+}
+.reveal span.in {
+  display: none;
+}
+.reveal span.out {
+  display: block;
+}
+.reveal.collapsed span.in {
+  display: block !important;
+}
+.reveal.collapsed span.out {
+  display: none !important;
+}

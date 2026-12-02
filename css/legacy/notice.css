@@ -1,0 +1,40 @@
+/**
+ * @file
+ * Legacy notice styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.notice p, .notice .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .notice .localgov-subsites-summary > div,
+.notice .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .notice .localgov-subsites-summary > div, .notice .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .notice dt, .notice .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .notice dd {
+  font-size: 0.9375rem;
+  color: #121212;
+  line-height: 15px;
+  line-height: 0.9375rem;
+}
+.notice a {
+  font-size: 0.9375rem;
+}
+.notice span,
+.notice p,
+.notice .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-overview .notice .localgov-subsites-summary > div,
+.notice .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .notice .localgov-subsites-summary > div,
+.notice .node--view-mode-cds-definition-list dl dt,
+.node--view-mode-cds-definition-list dl .notice dt,
+.notice .node--view-mode-cds-definition-list dl dd,
+.node--view-mode-cds-definition-list dl .notice dd {
+  display: inline;
+}
+.notice span {
+  background: #880088;
+  color: #FFFFFF;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 0px 4px;
+  padding: 0rem 0.25rem;
+  margin-right: 3px;
+  margin-right: 0.1875rem;
+}

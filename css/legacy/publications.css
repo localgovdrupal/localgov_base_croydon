@@ -1,0 +1,123 @@
+/**
+ * @file
+ * Legacy publications styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.page-node-type-localgov-publication-cover-page .lgd-page-title-block,
+.page-node-type-localgov-publication-page .lgd-page-title-block {
+  border-bottom: 0.0625rem solid #dee2e6;
+}
+.page-node-type-localgov-publication-cover-page .lgd-page-title-block__publication-title,
+.page-node-type-localgov-publication-page .lgd-page-title-block__publication-title {
+  color: var(--color-teal);
+  padding-bottom: 0.5rem;
+}
+.page-node-type-localgov-publication-cover-page .lgd-page-title-block__publication-subtitle,
+.page-node-type-localgov-publication-page .lgd-page-title-block__publication-subtitle {
+  font-size: 1.125rem;
+}
+.page-node-type-localgov-publication-cover-page .lgd-page-title-block .lgd-page-title-block__print a,
+.page-node-type-localgov-publication-page .lgd-page-title-block .lgd-page-title-block__print a {
+  color: #880088;
+}
+.page-node-type-localgov-publication-cover-page .lgd-page-title-block .lgd-page-title-block__print a:hover, .page-node-type-localgov-publication-cover-page .lgd-page-title-block .lgd-page-title-block__print a:focus,
+.page-node-type-localgov-publication-page .lgd-page-title-block .lgd-page-title-block__print a:hover,
+.page-node-type-localgov-publication-page .lgd-page-title-block .lgd-page-title-block__print a:focus {
+  color: #121212;
+}
+.page-node-type-localgov-publication-cover-page .lgd-page-title-block .lgd-page-title-block__print i,
+.page-node-type-localgov-publication-page .lgd-page-title-block .lgd-page-title-block__print i {
+  color: inherit;
+  font-size: 1rem;
+}
+.page-node-type-localgov-publication-cover-page .sidebar,
+.page-node-type-localgov-publication-page .sidebar {
+  margin-bottom: 48px;
+  margin-bottom: 3rem;
+}
+@media (min-width: 768px) {
+  .page-node-type-localgov-publication-cover-page .sidebar,
+  .page-node-type-localgov-publication-page .sidebar {
+    margin-bottom: 0;
+  }
+}
+.page-node-type-localgov-publication-cover-page .sidebar .lgd-region__inner > *,
+.page-node-type-localgov-publication-page .sidebar .lgd-region__inner > * {
+  padding: 0 0 1rem;
+}
+.page-node-type-localgov-publication-cover-page .block-page-title-block,
+.page-node-type-localgov-publication-page .block-page-title-block {
+  margin-bottom: var(--vertical-rhythm-spacing);
+  border-bottom: var(--page-title-border);
+}
+.page-node-type-localgov-publication-cover-page .field--name-localgov-published-date,
+.page-node-type-localgov-publication-page .field--name-localgov-published-date {
+  margin-bottom: var(--vertical-rhythm-spacing);
+}
+.page-node-type-localgov-publication-cover-page .field--name-localgov-publication a, .page-node-type-localgov-publication-cover-page .field--name-field-media-document a,
+.page-node-type-localgov-publication-page .field--name-localgov-publication a,
+.page-node-type-localgov-publication-page .field--name-field-media-document a {
+  color: #121212;
+  font-size: var(--font-size-larger);
+  font-weight: 700;
+}
+.page-node-type-localgov-publication-cover-page .field--name-field-information-box .field__label,
+.page-node-type-localgov-publication-page .field--name-field-information-box .field__label {
+  display: none;
+}
+.page-node-type-localgov-publication-cover-page .field--name-field-information-box .field__item,
+.page-node-type-localgov-publication-page .field--name-field-information-box .field__item {
+  float: left;
+}
+.page-node-type-localgov-publication-cover-page .publication-document,
+.page-node-type-localgov-publication-page .publication-document {
+  border-bottom: 0.0625rem solid #121212;
+}
+.page-node-type-localgov-publication-cover-page .lgd-row__two-thirds,
+.page-node-type-localgov-publication-page .lgd-row__two-thirds {
+  border-left: var(--page-title-border);
+}
+.page-node-type-localgov-publication-cover-page .block-localgov-publications-toc-block,
+.page-node-type-localgov-publication-cover-page .block-publication-navigation,
+.page-node-type-localgov-publication-page .block-localgov-publications-toc-block,
+.page-node-type-localgov-publication-page .block-publication-navigation {
+  border-bottom: 0.1875rem solid #880088;
+}
+.page-node-type-localgov-publication-cover-page .block-localgov-publications-toc-block ul,
+.page-node-type-localgov-publication-cover-page .block-publication-navigation ul,
+.page-node-type-localgov-publication-page .block-localgov-publications-toc-block ul,
+.page-node-type-localgov-publication-page .block-publication-navigation ul {
+  list-style: none;
+  padding: 0;
+}
+.page-node-type-localgov-publication-cover-page .block-localgov-publications-toc-block ul li,
+.page-node-type-localgov-publication-cover-page .block-publication-navigation ul li,
+.page-node-type-localgov-publication-page .block-localgov-publications-toc-block ul li,
+.page-node-type-localgov-publication-page .block-publication-navigation ul li {
+  position: relative;
+  margin-bottom: 0.625rem;
+}
+.page-node-type-localgov-publication-cover-page .block-localgov-publications-toc-block ul li::before,
+.page-node-type-localgov-publication-cover-page .block-publication-navigation ul li::before,
+.page-node-type-localgov-publication-page .block-localgov-publications-toc-block ul li::before,
+.page-node-type-localgov-publication-page .block-publication-navigation ul li::before {
+  content: "-";
+  position: absolute;
+  left: 0;
+}
+.page-node-type-localgov-publication-cover-page .block-localgov-publications-toc-block ul li a,
+.page-node-type-localgov-publication-cover-page .block-publication-navigation ul li a,
+.page-node-type-localgov-publication-page .block-localgov-publications-toc-block ul li a,
+.page-node-type-localgov-publication-page .block-publication-navigation ul li a {
+  font-size: var(--font-size-larger);
+  margin-left: 0.625rem;
+  text-decoration: underline;
+}
+.page-node-type-localgov-publication-cover-page .block-localgov-publications-toc-block ul li ul,
+.page-node-type-localgov-publication-cover-page .block-publication-navigation ul li ul,
+.page-node-type-localgov-publication-page .block-localgov-publications-toc-block ul li ul,
+.page-node-type-localgov-publication-page .block-publication-navigation ul li ul {
+  padding-left: 1.5rem;
+}

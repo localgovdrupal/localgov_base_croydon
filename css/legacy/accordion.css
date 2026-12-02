@@ -1,0 +1,117 @@
+/**
+ * @file
+ * Legacy accordion styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.accordionWrapper h3,
+.accordionWrapper h4,
+.accordionWrapper h5 {
+  margin-bottom: 0;
+}
+
+.accordionItemHeading {
+  cursor: pointer;
+  padding: 0.5rem 0.9375rem;
+  background: #f3f2f1;
+  color: #FFFFFF;
+}
+.accordionItemHeading a,
+.accordionItemHeading a:hover,
+.accordionItemHeading a:visited,
+.accordionItemHeading a:visited:hover,
+.accordionItemHeading a:visited .fa,
+.accordionItemHeading a:visited:hover .fa {
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+}
+.accordionItemHeading a .fa {
+  font-size: 1.125rem;
+  color: #FFFFFF;
+  padding-left: 0;
+  padding-right: 0.625rem;
+}
+
+.accordionItem {
+  overflow: hidden;
+  margin-bottom: 0.625rem !important;
+}
+
+.close .accordionItemContent {
+  float: left;
+  display: none;
+}
+
+.open .accordionItemContent,
+.open .accordionItemContent:focus-within {
+  display: block;
+}
+
+.open .accordionItemHeading {
+  margin: 0;
+  background-color: #FFFFFF;
+  color: #FFFFFF;
+}
+
+/* Component added accordions */
+.accordion-pane {
+  border-bottom: 0.0625rem solid #DBDFE3;
+}
+.accordion-pane__title h1,
+.accordion-pane__title h2,
+.accordion-pane__title h3,
+.accordion-pane__title h4,
+.accordion-pane__title h5 {
+  padding: 0;
+}
+.accordion-pane__title button {
+  background: none;
+  color: #121212;
+  border: 0;
+  padding: 0.5rem 0 1.5rem;
+}
+.accordion-pane__title button:hover, .accordion-pane__title button:focus {
+  background: #f3f2f1;
+  text-decoration: none;
+}
+.accordion-pane__title button[aria-expanded=true] .accordion-icon:before {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f139";
+  font-weight: 500;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 1.25rem;
+  padding-right: 1rem;
+  padding-top: 1.5rem;
+  color: #880088;
+}
+.accordion-pane__title button[aria-expanded=true] .accordion-icon:after {
+  content: "Hide";
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-size: 1.1875rem;
+  color: #880088;
+}
+.accordion-pane__title button span {
+  pointer-events: none;
+}
+.accordion-pane .accordion-icon {
+  display: block;
+}
+.accordion-pane .accordion-icon:before {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f13a";
+  font-weight: 500;
+  display: inline-block;
+  text-decoration: none;
+  font-size: 1.25rem;
+  padding-right: 1rem;
+  padding-top: 1.5rem;
+  color: #880088;
+}
+.accordion-pane .accordion-icon:after {
+  content: "Show";
+  font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+  font-size: 1.1875rem;
+  color: #880088;
+}

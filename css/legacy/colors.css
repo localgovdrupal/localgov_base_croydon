@@ -1,0 +1,35 @@
+/**
+ * @file
+ * Legacy colors styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+/* /// CUSTOM CLASSES USING THEME COLOURS /// */
+.success {
+  color: #338800;
+}
+
+.danger {
+  color: #AE1100;
+}
+
+.purple {
+  color: #880088 !important;
+}
+
+.bg-primary,
+.bg-success,
+.bg-info,
+.bg-danger,
+.bg-dark,
+.bg-graphite,
+.bg-blue,
+.bg-indigo,
+.bg-purple,
+.bg-red,
+.bg-gray-dark,
+.bg-teal,
+.bg-carbon {
+  color: #FFFFFF;
+}

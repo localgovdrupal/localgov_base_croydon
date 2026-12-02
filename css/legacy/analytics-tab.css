@@ -1,0 +1,54 @@
+/**
+ * @file
+ * Legacy analytics-tab styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.analytics-tab {
+  padding-inline: var(--spacing-padding-horizontal);
+}
+.analytics-tab .fieldset-wrapper > div {
+  display: flex;
+}
+.analytics-tab .view-content {
+  padding: 0 16% 0 0;
+  margin: 2rem 0;
+}
+.analytics-tab .view-header {
+  background: #EDEDED;
+  margin: 3rem 0 5rem;
+}
+.analytics-tab fieldset {
+  border: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.analytics-tab fieldset legend {
+  display: inline-block;
+  padding: 20px 0px 0px;
+  padding: 1.25rem 0rem 0rem;
+}
+.analytics-tab fieldset label {
+  font-size: 1.1875rem;
+  display: inline-block;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+.analytics-tab fieldset input {
+  display: inline-block;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0;
+  width: 16px;
+  width: 1rem;
+  height: 16px;
+  height: 1rem;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+.analytics-tab input[type=submit] {
+  margin-top: 0;
+  margin-left: 16px;
+  margin-left: 1rem;
+}

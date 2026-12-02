@@ -1,0 +1,92 @@
+/**
+ * @file
+ * Legacy map-overlay styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.ol-overlay-container.ol-selectable {
+  width: 50px;
+  width: 3.125rem;
+  height: 50px;
+  height: 3.125rem;
+}
+.ol-overlay-container .popup {
+  background-color: #FFFFFF;
+  position: absolute;
+  top: -12.938rem;
+  left: -8.125rem;
+  z-index: 99;
+  box-shadow: 0 0.188rem 0.875rem rgba(0, 0, 0, 0.4);
+  width: 260px;
+  width: 16.25rem;
+  height: 160px;
+  height: 10rem;
+  padding: 16px;
+  padding: 1rem;
+}
+.ol-overlay-container .popup h2 {
+  margin-bottom: 0;
+}
+.ol-overlay-container .popup h2 a {
+  font-size: 1.125rem;
+  line-height: 24px;
+  line-height: 1.5rem;
+}
+.ol-overlay-container .popup p, .ol-overlay-container .popup .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .ol-overlay-container .popup .localgov-subsites-summary > div,
+.ol-overlay-container .popup .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .ol-overlay-container .popup .localgov-subsites-summary > div, .ol-overlay-container .popup .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .ol-overlay-container .popup dt, .ol-overlay-container .popup .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .ol-overlay-container .popup dd,
+.ol-overlay-container .popup li {
+  font-size: 0.9375rem;
+  line-height: 26px;
+  line-height: 1.625rem;
+}
+.ol-overlay-container .popup p, .ol-overlay-container .popup .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .ol-overlay-container .popup .localgov-subsites-summary > div,
+.ol-overlay-container .popup .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .ol-overlay-container .popup .localgov-subsites-summary > div, .ol-overlay-container .popup .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .ol-overlay-container .popup dt, .ol-overlay-container .popup .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .ol-overlay-container .popup dd,
+.ol-overlay-container .popup ul {
+  margin: 0;
+}
+.ol-overlay-container .popup .fas {
+  margin-right: 20px;
+  margin-right: 1.25rem;
+}
+.ol-overlay-container .popup ul {
+  padding-left: 0;
+  list-style: none;
+}
+.ol-overlay-container .popup:after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  border-left: 0.6875rem solid transparent;
+  border-right: 0.6875rem solid transparent;
+  border-top: 0.6875rem solid #FFFFFF;
+  bottom: -0.6875rem;
+  position: absolute;
+  left: 7.438rem;
+  z-index: 199;
+}
+.ol-overlay-container .marker {
+  background-color: transparent;
+  background-image: url("../../assets/img/map-marker.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 0.125rem 0;
+  background-origin: border-box;
+  cursor: pointer;
+  outline: none;
+  border: 0;
+  width: 20px;
+  width: 1.25rem;
+  height: 30px;
+  height: 1.875rem;
+}
+.ol-overlay-container .marker.selected, .ol-overlay-container .marker:hover {
+  background-position: -1.125rem 0;
+}
+
+.ol-control {
+  z-index: 999;
+}

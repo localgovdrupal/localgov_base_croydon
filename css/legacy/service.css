@@ -1,0 +1,395 @@
+/**
+ * @file
+ * Legacy service styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.servicehub--status {
+  overflow: auto;
+}
+.servicehub--status .fa-info-circle {
+  position: absolute;
+  left: 0;
+  vertical-align: middle;
+  font-size: 35px;
+  font-size: 2.1875rem;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+.servicehub--status h2 {
+  margin: 25px 0px;
+  margin: 1.5625rem 0rem;
+}
+.servicehub--status h3 {
+  display: inline-block;
+  margin-top: 5px;
+  margin-top: 0.3125rem;
+  margin-bottom: 10px;
+  margin-bottom: 0.625rem;
+}
+.servicehub--status p, .servicehub--status .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .servicehub--status .localgov-subsites-summary > div,
+.servicehub--status .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .servicehub--status .localgov-subsites-summary > div, .servicehub--status .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .servicehub--status dt, .servicehub--status .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .servicehub--status dd {
+  font-weight: 700;
+  display: inline;
+}
+.servicehub--status span {
+  position: relative;
+  display: inline-block;
+  padding-left: 50px;
+  padding-left: 3.125rem;
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+
+.servicehub--link-section {
+  overflow: auto;
+  width: 100%;
+  padding: 30px 0px;
+  padding: 1.875rem 0rem;
+}
+.servicehub--link-section h2 {
+  line-height: 1;
+  font-size: 1.375rem;
+  margin-top: 15px;
+  margin-top: 0.9375rem;
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+@media (min-width: 992px) {
+  .servicehub--link-section h2 {
+    font-size: 1.625rem;
+  }
+}
+
+.servicehub--more {
+  border-bottom: #EDEDED;
+  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
+}
+.servicehub--more h2,
+.servicehub--more h3 {
+  line-height: 1;
+  font-size: 1.375rem;
+  margin-top: 0px;
+  margin-top: 0rem;
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+@media (min-width: 992px) {
+  .servicehub--more h2,
+  .servicehub--more h3 {
+    font-size: 1.625rem;
+  }
+}
+
+.servicehub--more [class*=col-] {
+  padding-top: 0px;
+  padding-top: 0rem;
+  padding-bottom: 0px;
+  padding-bottom: 0rem;
+}
+
+/* Servicehub Contact */
+.servicehub--contact {
+  overflow: auto;
+}
+.servicehub--contact .contact-container {
+  background: #EDEDED;
+  border-left: 0.313rem solid #880088;
+  padding: 20px 30px 15px;
+  padding: 1.25rem 1.875rem 0.9375rem;
+  margin-bottom: 25px;
+  margin-bottom: 1.5625rem;
+}
+.servicehub--contact .contact-container h2 {
+  margin: 0;
+  line-height: 1;
+  padding-bottom: 15px;
+  padding-bottom: 0.9375rem;
+}
+.servicehub--contact .contact-container ul {
+  font-weight: 700;
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+.servicehub--contact .contact-container ul span {
+  display: inline-block;
+  text-align: center;
+  width: 20px;
+  width: 1.25rem;
+  padding-right: 10px;
+  padding-right: 0.625rem;
+}
+.servicehub--contact .contact-container ul .fa {
+  font-size: 0.9375rem;
+}
+.servicehub--contact .contact-container i {
+  font-size: 1.125rem;
+  margin-right: 5px;
+  margin-right: 0.3125rem;
+}
+.servicehub--contact .contact-container p, .servicehub--contact .contact-container .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .servicehub--contact .contact-container .localgov-subsites-summary > div,
+.servicehub--contact .contact-container .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .servicehub--contact .contact-container .localgov-subsites-summary > div, .servicehub--contact .contact-container .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .servicehub--contact .contact-container dt, .servicehub--contact .contact-container .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .servicehub--contact .contact-container dd {
+  font-size: 1.063rem;
+}
+.servicehub--contact .sidebar {
+  margin-top: 10px;
+  margin-top: 0.625rem;
+}
+.servicehub--contact .contact-top {
+  padding-bottom: 20px;
+  padding-bottom: 1.25rem;
+}
+.servicehub--contact .contact-top .column-2 {
+  padding-right: 30px;
+  padding-right: 1.875rem;
+}
+.servicehub--contact .contact-top ul {
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+.servicehub--contact .contact-top h3 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.063rem;
+  line-height: 25px;
+  line-height: 1.5625rem;
+}
+.servicehub--contact .opening-times {
+  font-size: 1.063rem;
+  line-height: 22px;
+  line-height: 1.375rem;
+}
+.servicehub--contact .contact-title {
+  font-weight: 700;
+  text-decoration: none;
+}
+.servicehub--contact .contact-address span {
+  display: block;
+  font-size: 1.063rem;
+}
+.servicehub--contact .contact-bottom {
+  border-top: #EDEDED;
+  padding-top: 15px;
+  padding-top: 0.9375rem;
+}
+.servicehub--contact .contact-bottom li {
+  font-size: 1.063rem;
+  display: inline;
+  margin-right: 10px;
+  margin-right: 0.625rem;
+}
+
+.servicehub--contact [class*=col-],
+.contact-top [class*=col-],
+.cta-pull [class*=col-] {
+  padding-top: 0px;
+  padding-top: 0rem;
+  padding-bottom: 0px;
+  padding-bottom: 0rem;
+}
+
+.block-system-main-block .page-node-type-localgov-services-sublanding h3 {
+  margin-top: 0;
+}
+
+.page-node-type-localgov_directory .sidebar,
+.page-node-type-localgov_directories_page .sidebar {
+  margin-top: 0;
+}
+
+.page-node-type-localgov-services-landing main,
+.page-node-type-localgov-services-sublanding main,
+.page-node-type-type-localgov-services-sublanding main,
+.page-node-type-localgov-directory main,
+.page-node-type-localgov-directories-page main {
+  margin-top: 0;
+}
+.page-node-type-localgov-services-landing main section,
+.page-node-type-localgov-services-sublanding main section,
+.page-node-type-type-localgov-services-sublanding main section,
+.page-node-type-localgov-directory main section,
+.page-node-type-localgov-directories-page main section {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.page-node-type-localgov-services-landing .block-system-main-block h2,
+.page-node-type-localgov-services-sublanding .block-system-main-block h2,
+.page-node-type-type-localgov-services-sublanding .block-system-main-block h2,
+.page-node-type-localgov-directory .block-system-main-block h2,
+.page-node-type-localgov-directories-page .block-system-main-block h2 {
+  margin-top: 0 !important;
+  font-size: calc(var(--font-size) * 1.75) !important;
+}
+.page-node-type-localgov-services-landing .block-system-main-block h2 a,
+.page-node-type-localgov-services-sublanding .block-system-main-block h2 a,
+.page-node-type-type-localgov-services-sublanding .block-system-main-block h2 a,
+.page-node-type-localgov-directory .block-system-main-block h2 a,
+.page-node-type-localgov-directories-page .block-system-main-block h2 a {
+  color: #880088;
+  text-decoration: underline;
+}
+.page-node-type-localgov-services-landing .block-system-main-block h2 a:visited,
+.page-node-type-localgov-services-sublanding .block-system-main-block h2 a:visited,
+.page-node-type-type-localgov-services-sublanding .block-system-main-block h2 a:visited,
+.page-node-type-localgov-directory .block-system-main-block h2 a:visited,
+.page-node-type-localgov-directories-page .block-system-main-block h2 a:visited {
+  color: #880088;
+}
+.page-node-type-localgov-services-landing .block-system-main-block h2 a:hover, .page-node-type-localgov-services-landing .block-system-main-block h2 a:focus,
+.page-node-type-localgov-services-sublanding .block-system-main-block h2 a:hover,
+.page-node-type-localgov-services-sublanding .block-system-main-block h2 a:focus,
+.page-node-type-type-localgov-services-sublanding .block-system-main-block h2 a:hover,
+.page-node-type-type-localgov-services-sublanding .block-system-main-block h2 a:focus,
+.page-node-type-localgov-directory .block-system-main-block h2 a:hover,
+.page-node-type-localgov-directory .block-system-main-block h2 a:focus,
+.page-node-type-localgov-directories-page .block-system-main-block h2 a:hover,
+.page-node-type-localgov-directories-page .block-system-main-block h2 a:focus {
+  text-decoration: none;
+  color: #121212;
+}
+
+.servicehub--update {
+  overflow: auto;
+  background-color: rgba(84, 0, 85, 0.1);
+  margin-top: 30px;
+  margin-top: 1.875rem;
+  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
+  padding: 20px;
+  padding: 1.25rem;
+}
+.servicehub--update .servicehub--status .fa-info-circle {
+  top: 5px;
+  top: 0.3125rem;
+}
+.servicehub--update_inner {
+  background: #FFFFFF;
+  padding: 20px 30px 25px;
+  padding: 1.25rem 1.875rem 1.5625rem;
+  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
+}
+.servicehub--update_inner ul li {
+  color: #121212 !important;
+}
+.servicehub--update .action-link,
+.servicehub--update .read-more {
+  color: #FFFFFF;
+}
+.servicehub--update .action-link i,
+.servicehub--update .read-more i {
+  color: #121212;
+}
+.servicehub--update .action-link:hover, .servicehub--update .action-link:focus,
+.servicehub--update .read-more:hover,
+.servicehub--update .read-more:focus {
+  color: #121212;
+}
+.servicehub--update ul {
+  display: table;
+  width: 100%;
+  list-style-type: none;
+}
+.servicehub--update ul:not(:last-child) {
+  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
+}
+.servicehub--update ul h2 {
+  float: left;
+  font-weight: 700;
+  font-size: 25px;
+  font-size: 1.5625rem;
+  margin: 10px 0px;
+  margin: 0.625rem 0rem;
+  padding-right: 20px;
+  padding-right: 1.25rem;
+}
+.servicehub--update ul li {
+  color: #FFFFFF;
+  display: table-cell;
+}
+.servicehub--update ul li:first-child {
+  font-weight: 700;
+  width: 150px;
+  width: 9.375rem;
+}
+.servicehub--update .read-more {
+  font-weight: 700;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.servicehub--update.striped ul li:last-child {
+  text-align: right;
+}
+.servicehub--update.striped ul:not(:last-child) {
+  border-bottom: #EDEDED;
+  padding-bottom: 20px;
+  padding-bottom: 1.25rem;
+}
+
+.service-landing-page .field__item,
+.localgov-services-sublanding .field__item {
+  font-size: 1.1875rem;
+}
+
+.block-localgov-service-cta-block {
+  padding-top: 15px;
+  padding-top: 0.9375rem;
+  padding-bottom: 15px;
+  padding-bottom: 0.9375rem;
+}
+.block-localgov-service-cta-block .service-cta-block__list {
+  padding-right: 0;
+  padding-bottom: 15px;
+  padding-bottom: 0.9375rem;
+}
+@media (min-width: 768px) {
+  .block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item {
+    padding-right: 15px;
+    padding-right: 0.9375rem;
+  }
+  .block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item:nth-child(2n) {
+    padding-right: 0;
+  }
+}
+@media (min-width: 992px) {
+  .block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item:nth-child(2n) {
+    padding-right: 15px;
+    padding-right: 0.9375rem;
+  }
+  .block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item:nth-child(3n) {
+    padding-right: 0;
+  }
+}
+.block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item .service-cta-block__link:hover, .block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item .service-cta-block__link:focus {
+  text-decoration: none;
+}
+.block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item .service-cta-block__link-icon {
+  transition: none;
+  left: 0 !important;
+}
+.block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item a.external-link {
+  position: relative;
+}
+.block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item a.external-link:after {
+  width: 1.1rem;
+  height: 1.1rem;
+  font-size: 1rem;
+  text-decoration: none;
+  margin-top: 0;
+  top: 1.2rem;
+  position: absolute;
+  right: 1rem;
+  background-color: #121212;
+}
+.block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item a.external-link:hover:after, .block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item a.external-link:focus:after {
+  background-color: #FFFFFF;
+}
+.block-localgov-service-cta-block .service-cta-block__list .service-cta-block__list-item a.external-link .service-cta-block__link-icon {
+  display: none;
+}

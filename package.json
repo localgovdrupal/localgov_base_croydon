@@ -1,35 +1,17 @@
 {
   "name": "localgov_base_croydon",
   "version": "1.0.0",
-  "description": "NPM scripts for the localgov_base theme.",
-  "main": "index.js",
+  "description": "CSS linting for the localgov_base_croydon theme. There is no build step.",
+  "private": true,
   "scripts": {
-    "start": "stylelint \"assets/css/**/*.css\" \"css/**/*.css\" --fix",
-    "lint": "stylelint \"assets/scss/**/*.scss\"",
-    "lint:fix": "stylelint \"assets/scss/**/*.scss\" --fix",
-    "build": "NODE_ENV=production npx gulp dev",
-    "dev": "NODE_ENV=development npx gulp dev"
+    "lint": "stylelint \"css/**/*.css\"",
+    "lint:fix": "stylelint \"css/**/*.css\" --fix"
   },
   "author": "Mark Conroy",
   "license": "ISC",
-  "dependencies": {
-    "bootstrap": "4.3.1",
-    "jquery": "^3.5.1",
-    "popper.js": "^1.16.0",
-    "sass": "^1.36.0"
-  },
   "devDependencies": {
-    "autoprefixer": "^10.5.0",
-    "browser-sync": "^3.0.4",
-    "cssnano": "^8.0.1",
-    "gulp": "^5.0.1",
-    "gulp-postcss": "^10.0.0",
-    "gulp-sass": "^5.1.0",
-    "gulp-sass-glob": "^1.1.0",
-    "gulp-sourcemaps": "^2.6.5",
-    "postcss-scss": "^4.0.9",
     "stylelint": "^17.13.0",
-    "stylelint-config-standard-scss": "^17.0.0"
+    "stylelint-config-standard": "^40.0.0"
   },
   "engines": {
     "node": ">=20.18.0"

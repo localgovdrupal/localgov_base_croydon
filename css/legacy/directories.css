@@ -1,0 +1,579 @@
+/**
+ * @file
+ * Legacy directories styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.block-localgov-directories {
+  padding-top: 0 !important;
+}
+.block-localgov-directories-channel-search-block form {
+  background-color: #EDEDED;
+  padding: var(--spacing);
+}
+.block-localgov-directories-channel-search-block form .form-text {
+  font-size: 1.125rem;
+}
+.block-localgov-directories-channel-search-block form label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+.block-localgov-directories-channel-search-block form .form-submit {
+  width: 100%;
+  text-align: left;
+  position: relative;
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.block-localgov-directories-channel-search-block form .form-submit:after {
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  content: "\f002";
+  font-size: 1.375rem;
+  display: block;
+  position: absolute;
+  right: 1rem;
+  color: #FFFFFF;
+  top: 11px;
+  top: 0.6875rem;
+}
+.block-facets-form {
+  padding: 0 !important;
+}
+@media (max-width: 767.98px) {
+  .block-facets-form .facets-form {
+    display: none;
+  }
+}
+.block-facets-form .facets-form a.button {
+  position: absolute;
+  height: auto;
+  right: 0;
+  font-size: 1.063rem;
+  font-weight: 900;
+  color: #0059A4;
+  margin: 0 0 0.625rem;
+  display: inline-block;
+  border-color: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0 !important;
+}
+.block-facets-form .facets-form a.button:hover, .block-facets-form .facets-form a.button:focus {
+  color: #121212;
+  text-decoration: none;
+}
+.block-facets-form .facets-form a.button:before {
+  content: "\f0e2";
+  color: #121212;
+  display: inline-block;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  -webkit-font-smoothing: antialiased;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1.3;
+  text-align: center;
+  margin-right: 5px;
+  margin-right: 0.3125rem;
+}
+.block-facets-form .facets-form .form-submit {
+  background-color: var(--success);
+  font-size: 1.375rem;
+}
+.block-facets-form .facets-form .form-submit:hover, .block-facets-form .facets-form .form-submit:focus {
+  background-color: var(--color-black);
+  text-decoration: none;
+}
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox {
+  background-color: rgba(173, 82, 173, 0.1);
+  padding: var(--spacing) 0;
+}
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox .facet-group__title {
+  padding: 0 0 0 var(--spacing);
+}
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox .facet-filter-checkboxes {
+  background: #FFFFFF;
+  width: auto;
+  padding: var(--spacing) 0 0 var(--spacing);
+  margin: var(--spacing) var(--spacing) 0 var(--spacing);
+}
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox .facet-filter-checkboxes .form-item {
+  margin-bottom: 0;
+}
+
+.view-localgov-directory-channel .lgd-teaser {
+  border-bottom: 0.063rem solid #DBDFE3;
+  display: block;
+  padding-bottom: 25px;
+  padding-bottom: 1.5625rem;
+  margin-bottom: 25px;
+  margin-bottom: 1.5625rem;
+  margin-top: 16px;
+  margin-top: 1rem;
+}
+.view-localgov-directory-channel .lgd-teaser h2 {
+  font-weight: 700;
+  font-size: 1.125rem;
+  margin: 0px 0px 14px 0px;
+  margin: 0rem 0rem 0.875rem 0rem;
+  line-height: 24px;
+  line-height: 1.5rem;
+}
+.view-localgov-directory-channel .lgd-teaser .field--type-text-with-summary {
+  font-size: 1.1875rem;
+  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
+}
+
+/* Directory Listing */
+.page-node-type-directory-item h2 {
+  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
+}
+.page-node-type-directory-item h3 {
+  margin: 35px 0px 14px 0px;
+  margin: 2.1875rem 0rem 0.875rem 0rem;
+}
+
+.contact-list {
+  padding-left: 0;
+  list-style: none;
+  margin: 26px 0px;
+  margin: 1.625rem 0rem;
+}
+.contact-list li {
+  padding-left: 5px;
+  padding-left: 0.3125rem;
+}
+.contact-list span {
+  margin-right: 20px;
+  margin-right: 1.25rem;
+  width: 20px;
+  width: 1.25rem;
+}
+
+.filter-wrapper {
+  background: rgba(84, 0, 85, 0.1);
+  padding: 10px;
+  padding: 0.625rem;
+}
+.filter-wrapper legend {
+  margin-bottom: 9px;
+  margin-bottom: 0.5625rem;
+}
+
+.form-checkboxes > div {
+  position: relative;
+}
+.form-checkboxes input[type=checkbox] {
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: 0;
+  margin-bottom: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.form-checkboxes label {
+  width: 100%;
+  display: inline-block;
+  max-width: 100%;
+  margin-bottom: 5px;
+  margin-bottom: 0.3125rem;
+  padding-left: 30px;
+  padding-left: 1.875rem;
+}
+.form-checkboxes label > span {
+  display: inline-block;
+}
+.form-checkboxes label > span.facet_item__label {
+  width: 80%;
+  text-align: left;
+}
+.form-checkboxes label > span.facet_item__count {
+  width: 20%;
+  text-align: right;
+}
+.form-checkboxes label:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  display: inline-block;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  -webkit-font-smoothing: antialiased;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1.3;
+  text-align: center;
+  border: 0.0625rem solid #EDEDED;
+  top: 3px;
+  top: 0.1875rem;
+  height: 18px;
+  height: 1.125rem;
+  width: 18px;
+  width: 1.125rem;
+  font-size: 15px;
+  font-size: 0.9375rem;
+}
+
+.directories-hide-filters {
+  display: block;
+  background: none;
+}
+
+.page-node-type-directory-listing .directories-search {
+  background-color: #EDEDED;
+}
+.page-node-type-directory-listing .directories-search form {
+  margin-top: 0;
+  display: block;
+}
+.page-node-type-directory-listing .directories-search h2 {
+  display: none;
+}
+.page-node-type-directory-listing .directories-search-form--search-toggle {
+  display: none;
+}
+
+.directory-listing-content .pager ul {
+  list-style-type: none;
+}
+.directory-listing-content .pager ul li {
+  display: inline-block;
+  padding: 10px;
+  padding: 0.625rem;
+}
+.directory-listing-content .pager ul li a {
+  color: #0059A4;
+}
+.directory-listing-content .pager ul li.is-active a {
+  color: #121212;
+  text-decoration: none;
+}
+
+.directory-contact > div {
+  margin-bottom: 10px;
+  margin-bottom: 0.625rem;
+}
+.directory-contact a {
+  position: relative;
+  align-self: flex-start;
+  font-size: 1.1875rem;
+  margin-left: 30px;
+  margin-left: 1.875rem;
+}
+.directory-contact a:before {
+  position: absolute;
+  font-size: 1.1875rem;
+  font-weight: 900;
+  font-family: "Font Awesome 6 Pro";
+  margin: 0;
+  padding: 0;
+  color: #121212;
+  left: -30px;
+  left: -1.875rem;
+}
+.directory-contact .field--label-above a,
+.directory-contact .field--label-hidden a {
+  margin-left: 0;
+}
+.directory-contact .contact-urls a:before {
+  content: "\f0c1";
+}
+.directory-contact .contact-urls a.contact-website:before, .directory-contact .contact-urls a.contact-inspection-report:before {
+  content: "\f0c1";
+}
+.directory-contact .contact-urls a.contact-facebook:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f39e";
+}
+.directory-contact .contact-urls a.contact-twitter:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f099";
+}
+.directory-contact .contact-urls a.contact-youtube:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f431";
+}
+.directory-contact .contact-urls a.contact-instagram:before {
+  font-family: "Font Awesome 6 Brands";
+  content: "\f16d";
+}
+.directory-contact .contact-inspection-report .inspection-report-url:before {
+  content: "\f0c1";
+}
+.directory-contact .contact-phone a:before {
+  content: "\f095";
+}
+.directory-contact .contact-email a:before {
+  content: "\f0e0";
+}
+.directory-contact .contact-instagram a:before {
+  content: "\f16d";
+}
+.directory-contact .contact-youtube a:before {
+  content: "\f431";
+}
+.directory-contact .contact-twitter a:before {
+  content: "\f099";
+}
+.directory-contact .contact-facebook a:before {
+  content: "\f39e";
+}
+.directory-contact .contact-address {
+  margin-left: 30px;
+  margin-left: 1.875rem;
+}
+.directory-contact .contact-address .address {
+  position: relative;
+}
+.directory-contact .contact-address .address br {
+  display: none;
+}
+.directory-contact .contact-address .address:before {
+  position: absolute;
+  font-size: 1.1875rem;
+  font-weight: 900;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f3c5";
+  margin: 0;
+  padding: 0;
+  color: #121212;
+  left: -30px;
+  left: -1.875rem;
+}
+.directory-contact .leaflet-container {
+  margin-bottom: 2rem;
+}
+.directory-contact .leaflet-container a {
+  margin-left: 0;
+}
+
+.leaflet-control-container a {
+  font-size: 11px;
+  font-size: 0.6875rem;
+}
+.leaflet-control-container a.external-link:after {
+  display: none;
+}
+
+.field--name-localgov-directory-opening-times .field__label {
+  margin-bottom: 24px;
+  margin-bottom: 1.5rem;
+}
+
+.field--name-localgov-directory-job-title,
+.field--name-localgov-directory-name {
+  font-size: 19px;
+  font-size: 1.1875rem;
+}
+.field--name-localgov-directory-job-title .field__label,
+.field--name-localgov-directory-name .field__label {
+  font-weight: 700;
+}
+
+.facet-result-item {
+  display: flex;
+}
+
+span.facet-item__count {
+  display: contents;
+}
+
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item p.address:before, .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div.address:before, .page-node-type-localgov-subsites-overview .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .localgov-subsites-summary > div.address:before,
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item .page-node-type-localgov-subsites-page .localgov-subsites-summary > div.address:before,
+.page-node-type-localgov-subsites-page .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .localgov-subsites-summary > div.address:before, .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .node--view-mode-cds-definition-list dl dd.address:before, .node--view-mode-cds-definition-list dl .field.field--name-postal-address.field--type-address.field--label-hidden.field__item dd.address:before, .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .node--view-mode-cds-definition-list dl dt.address:before, .node--view-mode-cds-definition-list dl .field.field--name-postal-address.field--type-address.field--label-hidden.field__item dt.address:before,
+.field.field--name-localgov-directory-phone.field--type-telephone.field--label-hidden.field__item:before,
+.field-content.views-field.views-field-localgov-location-distance:before {
+  font-size: 1.1875rem;
+  font-weight: 900;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f3c5";
+  margin: 0;
+  padding: 0;
+  color: #121212;
+  margin-right: 0.6235rem;
+  display: inline-block;
+  width: 1.2rem;
+}
+
+.field.field--name-localgov-directory-phone.field--type-telephone.field--label-hidden.field__item:before {
+  content: "\f095" !important;
+}
+
+.field-content.views-field.views-field-localgov-location-distance:before {
+  content: "\f018" !important;
+}
+
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item,
+.field-content.views-field.views-field-localgov-location-distance,
+.field.field--name-localgov-directory-phone.field--type-telephone.field--label-hidden.field__item {
+  font-size: 1.1875rem;
+}
+
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item p.address, .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div.address, .page-node-type-localgov-subsites-overview .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .localgov-subsites-summary > div.address,
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item .page-node-type-localgov-subsites-page .localgov-subsites-summary > div.address,
+.page-node-type-localgov-subsites-page .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .localgov-subsites-summary > div.address, .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .node--view-mode-cds-definition-list dl dd.address, .node--view-mode-cds-definition-list dl .field.field--name-postal-address.field--type-address.field--label-hidden.field__item dd.address, .field.field--name-postal-address.field--type-address.field--label-hidden.field__item .node--view-mode-cds-definition-list dl dt.address, .node--view-mode-cds-definition-list dl .field.field--name-postal-address.field--type-address.field--label-hidden.field__item dt.address {
+  padding: 0;
+  margin: 0;
+}
+
+.directory-search-string {
+  color: #77BB55;
+  font-weight: bold;
+}
+
+li.facet-item.facets-reset label div.facet-result-item span.facet-item__count {
+  display: none;
+}
+
+li.facet-item.facets-reset label div.facet-result-item span.facet-item__value {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  font-weight: 900;
+}
+
+.facet-item.facets-reset input[type=checkbox] + label {
+  width: 43% !important;
+  position: relative;
+  float: right;
+  text-decoration: none;
+}
+@media (min-width: 992px) {
+  .facet-item.facets-reset input[type=checkbox] + label {
+    width: 42% !important;
+  }
+}
+
+li.facet-item.facets-reset input[type=checkbox] + label:before {
+  font-size: 1.1875rem;
+  font-weight: 900;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f2f9";
+  padding: 0.313rem 0.625rem 0.625rem 0.825rem;
+  color: #121212;
+  margin: 0 0.625rem 0 0;
+  display: inline-block;
+  width: 1.2rem;
+  border-color: transparent;
+}
+@media (min-width: 992px) {
+  li.facet-item.facets-reset input[type=checkbox] + label:before {
+    padding: 0.313rem 0.625rem 0.625rem 0.825rem;
+  }
+}
+
+li.facet-item.facets-reset input[type=checkbox]:checked + label:before {
+  content: "";
+}
+
+.facets-reset .facet-result-item:hover,
+.facet-filter-visibility:hover {
+  color: var(--color-link-focus);
+  background-color: var(--color-focus);
+  text-decoration: none;
+}
+
+.facet-filter-visibility {
+  font-size: 1.063rem;
+  font-weight: 900;
+  color: #0059A4;
+  margin: 0 0 0.625rem;
+  display: inline-block;
+  border-color: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.facet-filter-visibility:before {
+  display: inline-block;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f070";
+  padding: 0 0.3rem 0 0;
+}
+
+.facet-filter-visibility--hide-filter:before {
+  display: inline-block;
+  font-family: "Font Awesome 6 Pro";
+  content: "\f06e" !important;
+  padding: 0 0.3rem 0 0;
+}
+
+.facet-inactive.block-facet-blocklocalgov-directories-facets,
+.block-localgov-directories-channel-search-block {
+  margin-top: 0 !important;
+  padding: 0 !important;
+}
+
+.node--view-mode-cds-definition-list dl {
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
+}
+.node--view-mode-cds-definition-list dl .definition-list--row {
+  display: table-row;
+  border-bottom: 0.06rem solid #DBDFE3;
+}
+.node--view-mode-cds-definition-list dl .definition-list--row.field--type-datetime > dd {
+  display: inline-block;
+  padding: 0;
+}
+.node--view-mode-cds-definition-list dl dt {
+  width: 100%;
+  font-weight: 700;
+  padding-top: 15px;
+  padding-top: 0.9375rem;
+}
+@media (min-width: 576px) {
+  .node--view-mode-cds-definition-list dl dt {
+    display: table-cell;
+    width: 40%;
+    padding-top: 10px;
+    padding-top: 0.625rem;
+    padding-right: 20px;
+    padding-right: 1.25rem;
+    padding-bottom: 10px;
+    padding-bottom: 0.625rem;
+  }
+}
+.node--view-mode-cds-definition-list dl dd {
+  width: 100%;
+  padding-right: 0;
+}
+@media (min-width: 576px) {
+  .node--view-mode-cds-definition-list dl dd {
+    width: 60%;
+    display: table-cell;
+    padding-top: 10px;
+    padding-top: 0.625rem;
+    padding-right: 20px;
+    padding-right: 1.25rem;
+    padding-bottom: 10px;
+    padding-bottom: 0.625rem;
+  }
+}
+.node--view-mode-cds-definition-list dl .localgov_location_original {
+  display: table-caption;
+  caption-side: bottom;
+}
+.node--view-mode-cds-definition-list dl .localgov_location_original .field__label,
+.node--view-mode-cds-definition-list dl .localgov_location_original .contact-address {
+  display: none;
+}
+.node--view-mode-cds-definition-list dl .localgov_location_original .field__item {
+  display: block;
+  padding: 0;
+  width: 100%;
+}
+.node--view-mode-cds-definition-list dl .localgov_location_copy .field--name-location {
+  display: none;
+}

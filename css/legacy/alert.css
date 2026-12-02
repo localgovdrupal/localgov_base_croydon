@@ -1,0 +1,72 @@
+/**
+ * @file
+ * Legacy alert styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.alert {
+  background-color: #FFFFFF !important;
+  font-weight: 700;
+  font-size: 1.1875rem;
+  position: relative;
+  width: 100%;
+  padding: 0.75rem 1.25rem 0.75rem 2.75rem !important;
+  border: 0.1875rem solid transparent !important;
+}
+.alert:before {
+  position: absolute;
+  left: 1rem;
+}
+.alert-primary {
+  color: #880088;
+  border-color: #880088 !important;
+}
+.alert-warning {
+  color: #FF5500;
+  border-color: #FF5500 !important;
+}
+.alert-warning:before {
+  content: "\f05a";
+}
+.alert-info {
+  color: #121212;
+  border-color: #121212 !important;
+}
+.alert-info:before {
+  content: "\f129";
+  left: 1.3rem;
+}
+.alert-success {
+  color: #338800;
+  border-color: #338800 !important;
+}
+.alert-success:before {
+  content: "\f00c";
+}
+.alert-fail, .alert-danger {
+  color: #AE1100;
+  border-color: #AE1100 !important;
+}
+.alert-fail:before, .alert-danger:before {
+  content: "\f00d";
+}
+.alert a {
+  color: #0059A4;
+  font-weight: 700;
+}
+
+.alert-success:before,
+.alert-info:before,
+.alert-primary:before,
+.alert-danger:before,
+.alert-fail:before,
+.alert-warning:before {
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+}
+
+.alert-primary:before,
+.alert-danger:before {
+  content: "\f071";
+}

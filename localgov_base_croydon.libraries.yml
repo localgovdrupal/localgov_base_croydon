@@ -14,9 +14,68 @@ global:
 base:
   css:
     theme:
-      assets/css/font-face.css: {}
+      css/base/font-face.css: {}
       css/components/base.css: { weight: 200 }
-      assets/css/lib/main.css: {}
+      # Legacy styles converted from the former Sass build. Keep this order:
+      # it matches the original cascade. To be folded into css/components.
+      css/legacy/bootstrap.css: {}
+      css/legacy/account.css: {}
+      css/legacy/accordion.css: {}
+      css/legacy/admin.css: {}
+      css/legacy/alert.css: {}
+      css/legacy/alert-banner.css: {}
+      css/legacy/analytics-tab.css: {}
+      css/legacy/banners.css: {}
+      css/legacy/base.css: {}
+      css/legacy/box-links.css: {}
+      css/legacy/buttons.css: {}
+      css/legacy/contact.css: {}
+      css/legacy/cookie.css: {}
+      css/legacy/colors.css: {}
+      css/legacy/callout.css: {}
+      css/legacy/design-system.css: {}
+      css/legacy/directories.css: {}
+      css/legacy/elections.css: {}
+      css/legacy/feedback.css: {}
+      css/legacy/forms.css: {}
+      css/legacy/footer.css: {}
+      css/legacy/google-search.css: {}
+      css/legacy/grid.css: {}
+      css/legacy/header.css: {}
+      css/legacy/homepage.css: {}
+      css/legacy/iconlist.css: {}
+      css/legacy/links.css: {}
+      css/legacy/main.css: {}
+      css/legacy/map-overlay.css: {}
+      css/legacy/modal.css: {}
+      css/legacy/notice.css: {}
+      css/legacy/maintenance.css: {}
+      css/legacy/moderngov.css: {}
+      css/legacy/page-builder.css: {}
+      css/legacy/page-header.css: {}
+      css/legacy/print.css: {}
+      css/legacy/publications.css: {}
+      css/legacy/pullquote.css: {}
+      css/legacy/remote-video.css: {}
+      css/legacy/service.css: {}
+      css/legacy/service-status.css: {}
+      css/legacy/services.css: {}
+      css/legacy/shame.css: {}
+      css/legacy/sidebar.css: {}
+      css/legacy/socials.css: {}
+      css/legacy/stepbystep.css: {}
+      css/legacy/subsites.css: {}
+      css/legacy/tables.css: {}
+      css/legacy/wysiwyg.css: {}
+      css/legacy/webform-submission-preview.css: {}
+      css/legacy/subsite-extra--color-theme_a.css: {}
+      css/legacy/subsite-extra--color-theme_b.css: {}
+      css/legacy/subsite-extra--color-theme_c.css: {}
+      css/legacy/subsite-extra--color-theme_d.css: {}
+      css/legacy/subsite-extra--color-theme_e.css: {}
+      css/legacy/subsite-extra--color-theme_f.css: {}
+      css/legacy/subsite-extra--color-theme_g.css: {}
+      css/legacy/subsite-extra--color-theme_h.css: {}
       css/components/form-items.css: {}
       css/components/box-links.css: { weight: 200 }
       css/components/menu-main.css: { weight: 200 }

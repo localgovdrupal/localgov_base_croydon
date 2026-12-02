@@ -1,0 +1,19 @@
+/**
+ * @file
+ * Legacy page-header styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.block-localgov-page-header-block p, .block-localgov-page-header-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .block-localgov-page-header-block .localgov-subsites-summary > div,
+.block-localgov-page-header-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .block-localgov-page-header-block .localgov-subsites-summary > div, .block-localgov-page-header-block .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .block-localgov-page-header-block dt, .block-localgov-page-header-block .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .block-localgov-page-header-block dd {
+  font-size: 1.25rem;
+}
+@media (min-width: 992px) {
+  .block-localgov-page-header-block p, .block-localgov-page-header-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .block-localgov-page-header-block .localgov-subsites-summary > div,
+  .block-localgov-page-header-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-page .block-localgov-page-header-block .localgov-subsites-summary > div, .block-localgov-page-header-block .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .block-localgov-page-header-block dt, .block-localgov-page-header-block .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .block-localgov-page-header-block dd {
+    font-size: 1.375rem;
+  }
+}

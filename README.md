@@ -4,51 +4,31 @@ Croydon sub theme using localgov_base.
 
 This is a sub theme for croydon.gov.uk using localgov_base as its base theme.
 
-## Frontend build
+## CSS
 
-SCSS sources live in `assets/scss/`. Compiled CSS is written to `assets/css/`.
+The theme uses plain CSS with custom properties, following the same approach as
+localgov_base. There is no build step: edit the CSS files and clear the Drupal
+cache.
 
-### Requirements
+| Path | Purpose |
+| --- | --- |
+| `css/base/variables.css` | Design tokens (colours, spacing, fonts, component variables) that override localgov_base. For a simple design change, change a token here first. |
+| `css/base/font-face.css` | Croydon web fonts. |
+| `css/components/*.css` | Component styles, named after the matching localgov_base files. |
+| `css/layout/grid.css` | Overrides the localgov_base grid. |
+| `css/legacy/*.css` | Styles converted from the former Sass/Bootstrap 4 build. They are loaded in the `base` library in their original cascade order, which matters. New work does not go here: these files are being tidied and folded into `css/components/`, and `css/legacy/bootstrap.css` is due to be removed. |
 
-- [Node.js](https://nodejs.org/) 18 or newer (Node 22 LTS recommended)
-- [nvm](https://github.com/nvm-sh/nvm) (optional, but recommended)
+### Linting
 
-An `.nvmrc` file is included. From this directory:
-
-```bash
-nvm install
-nvm use
-```
-
-### Setup
+Use Node 22 (an `.nvmrc` file is included), then from this directory:
 
 ```bash
 npm install
+npm run lint
+npm run lint:fix
 ```
 
-### Commands
-
-Compile CSS once (no file watching):
-
-```bash
-npx gulp generate
-```
-
-Watch SCSS and recompile on change, with BrowserSync proxying the local site:
-
-```bash
-npm run dev
-```
-
-Use `npm run dev` or `npx gulp dev` rather than a globally installed `gulp` command. Gulp 5 requires gulp-cli 3+, which the project provides locally.
-
-Lint and fix CSS:
-
-```bash
-npm start
-```
-
-Styles are compiled with [Dart Sass](https://sass-lang.com/dart-sass/) via `gulp-sass` 5. Sass deprecation warnings from Bootstrap 4 are expected and do not indicate a failed build.
+Stylelint ignores `css/legacy/` until those files have been tidied.
 
 ## Scripts
 

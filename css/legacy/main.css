@@ -1,0 +1,191 @@
+/**
+ * @file
+ * Legacy main styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+main.col-sm-8 h1 a,
+main.col-sm-8 h2 a,
+main.col-sm-8 h3 a,
+main.col-sm-8 h4 a,
+main.col-sm-8 h5 a,
+main.col-sm-8 h6 a,
+.block-system-main-block h1 a,
+.block-system-main-block h2 a,
+.block-system-main-block h3 a,
+.block-system-main-block h4 a,
+.block-system-main-block h5 a,
+.block-system-main-block h6 a {
+  color: #121212;
+  text-decoration: none;
+}
+main.col-sm-8 h1 a:visited,
+main.col-sm-8 h2 a:visited,
+main.col-sm-8 h3 a:visited,
+main.col-sm-8 h4 a:visited,
+main.col-sm-8 h5 a:visited,
+main.col-sm-8 h6 a:visited,
+.block-system-main-block h1 a:visited,
+.block-system-main-block h2 a:visited,
+.block-system-main-block h3 a:visited,
+.block-system-main-block h4 a:visited,
+.block-system-main-block h5 a:visited,
+.block-system-main-block h6 a:visited {
+  color: #121212;
+}
+main.col-sm-8 h1 a:visited:hover,
+main.col-sm-8 h2 a:visited:hover,
+main.col-sm-8 h3 a:visited:hover,
+main.col-sm-8 h4 a:visited:hover,
+main.col-sm-8 h5 a:visited:hover,
+main.col-sm-8 h6 a:visited:hover,
+.block-system-main-block h1 a:visited:hover,
+.block-system-main-block h2 a:visited:hover,
+.block-system-main-block h3 a:visited:hover,
+.block-system-main-block h4 a:visited:hover,
+.block-system-main-block h5 a:visited:hover,
+.block-system-main-block h6 a:visited:hover {
+  color: #121212;
+}
+main.col-sm-8 h1,
+main.col-sm-8 h4,
+main.col-sm-8 h5,
+main.col-sm-8 h6,
+.block-system-main-block h1,
+.block-system-main-block h4,
+.block-system-main-block h5,
+.block-system-main-block h6 {
+  margin-bottom: 1rem;
+}
+main.col-sm-8 h2,
+main.col-sm-8 h3,
+.block-system-main-block h2,
+.block-system-main-block h3 {
+  margin-bottom: 1.5rem;
+}
+main.col-sm-8 legend,
+.block-system-main-block legend {
+  margin-bottom: 1.5rem;
+}
+main.col-sm-8 ul .fa,
+main.col-sm-8 ol .fa,
+main.col-sm-8 ul i,
+main.col-sm-8 ol i,
+main.col-sm-8 .sidebar ul .fa,
+.block-system-main-block ul .fa,
+.block-system-main-block ol .fa,
+.block-system-main-block ul i,
+.block-system-main-block ol i,
+.block-system-main-block .sidebar ul .fa {
+  font-size: 85%;
+}
+main.col-sm-8 p, main.col-sm-8 .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview main.col-sm-8 .localgov-subsites-summary > div,
+main.col-sm-8 .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page main.col-sm-8 .localgov-subsites-summary > div, main.col-sm-8 .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl main.col-sm-8 dt, main.col-sm-8 .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl main.col-sm-8 dd,
+main.col-sm-8 ul,
+main.col-sm-8 ol,
+.block-system-main-block p,
+.block-system-main-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-overview .block-system-main-block .localgov-subsites-summary > div,
+.block-system-main-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .block-system-main-block .localgov-subsites-summary > div,
+.block-system-main-block .node--view-mode-cds-definition-list dl dt,
+.node--view-mode-cds-definition-list dl .block-system-main-block dt,
+.block-system-main-block .node--view-mode-cds-definition-list dl dd,
+.node--view-mode-cds-definition-list dl .block-system-main-block dd,
+.block-system-main-block ul,
+.block-system-main-block ol {
+  font-size: 1.125rem;
+}
+@media (min-width: 992px) {
+  main.col-sm-8 p, main.col-sm-8 .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview main.col-sm-8 .localgov-subsites-summary > div,
+  main.col-sm-8 .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-page main.col-sm-8 .localgov-subsites-summary > div, main.col-sm-8 .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl main.col-sm-8 dt, main.col-sm-8 .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl main.col-sm-8 dd,
+  main.col-sm-8 ul,
+  main.col-sm-8 ol,
+  .block-system-main-block p,
+  .block-system-main-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-overview .block-system-main-block .localgov-subsites-summary > div,
+  .block-system-main-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-page .block-system-main-block .localgov-subsites-summary > div,
+  .block-system-main-block .node--view-mode-cds-definition-list dl dt,
+  .node--view-mode-cds-definition-list dl .block-system-main-block dt,
+  .block-system-main-block .node--view-mode-cds-definition-list dl dd,
+  .node--view-mode-cds-definition-list dl .block-system-main-block dd,
+  .block-system-main-block ul,
+  .block-system-main-block ol {
+    font-size: 1.1875rem;
+  }
+}
+main.col-sm-8 p a .fa, main.col-sm-8 .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div a .fa, .page-node-type-localgov-subsites-overview main.col-sm-8 .localgov-subsites-summary > div a .fa,
+main.col-sm-8 .page-node-type-localgov-subsites-page .localgov-subsites-summary > div a .fa,
+.page-node-type-localgov-subsites-page main.col-sm-8 .localgov-subsites-summary > div a .fa,
+main.col-sm-8 a .fa,
+.block-system-main-block p a .fa,
+.block-system-main-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div a .fa,
+.page-node-type-localgov-subsites-overview .block-system-main-block .localgov-subsites-summary > div a .fa,
+.block-system-main-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div a .fa,
+.page-node-type-localgov-subsites-page .block-system-main-block .localgov-subsites-summary > div a .fa,
+.block-system-main-block a .fa {
+  padding-right: 0.3125rem;
+  padding-left: 0.3125rem;
+  color: #121212;
+}
+main.col-sm-8 p .fa, main.col-sm-8 .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div .fa, .page-node-type-localgov-subsites-overview main.col-sm-8 .localgov-subsites-summary > div .fa,
+main.col-sm-8 .page-node-type-localgov-subsites-page .localgov-subsites-summary > div .fa,
+.page-node-type-localgov-subsites-page main.col-sm-8 .localgov-subsites-summary > div .fa, main.col-sm-8 .node--view-mode-cds-definition-list dl dt .fa, .node--view-mode-cds-definition-list dl main.col-sm-8 dt .fa, main.col-sm-8 .node--view-mode-cds-definition-list dl dd .fa, .node--view-mode-cds-definition-list dl main.col-sm-8 dd .fa,
+main.col-sm-8 p i,
+main.col-sm-8 .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div i,
+.page-node-type-localgov-subsites-overview main.col-sm-8 .localgov-subsites-summary > div i,
+main.col-sm-8 .page-node-type-localgov-subsites-page .localgov-subsites-summary > div i,
+.page-node-type-localgov-subsites-page main.col-sm-8 .localgov-subsites-summary > div i,
+main.col-sm-8 .node--view-mode-cds-definition-list dl dt i,
+.node--view-mode-cds-definition-list dl main.col-sm-8 dt i,
+main.col-sm-8 .node--view-mode-cds-definition-list dl dd i,
+.node--view-mode-cds-definition-list dl main.col-sm-8 dd i,
+.block-system-main-block p .fa,
+.block-system-main-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div .fa,
+.page-node-type-localgov-subsites-overview .block-system-main-block .localgov-subsites-summary > div .fa,
+.block-system-main-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div .fa,
+.page-node-type-localgov-subsites-page .block-system-main-block .localgov-subsites-summary > div .fa,
+.block-system-main-block .node--view-mode-cds-definition-list dl dt .fa,
+.node--view-mode-cds-definition-list dl .block-system-main-block dt .fa,
+.block-system-main-block .node--view-mode-cds-definition-list dl dd .fa,
+.node--view-mode-cds-definition-list dl .block-system-main-block dd .fa,
+.block-system-main-block p i,
+.block-system-main-block .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div i,
+.page-node-type-localgov-subsites-overview .block-system-main-block .localgov-subsites-summary > div i,
+.block-system-main-block .page-node-type-localgov-subsites-page .localgov-subsites-summary > div i,
+.page-node-type-localgov-subsites-page .block-system-main-block .localgov-subsites-summary > div i,
+.block-system-main-block .node--view-mode-cds-definition-list dl dt i,
+.node--view-mode-cds-definition-list dl .block-system-main-block dt i,
+.block-system-main-block .node--view-mode-cds-definition-list dl dd i,
+.node--view-mode-cds-definition-list dl .block-system-main-block dd i {
+  font-size: 75%;
+}
+main.col-sm-8 ul,
+main.col-sm-8 ol,
+.block-system-main-block ul,
+.block-system-main-block ol {
+  padding-left: 1.2rem;
+}
+main.col-sm-8 ul li,
+main.col-sm-8 ol li,
+main.col-sm-8 .sidebar ul li,
+main.col-sm-8 .sidebar ol li,
+main.col-sm-8 footer ul li,
+main.col-sm-8 footer ol li,
+.block-system-main-block ul li,
+.block-system-main-block ol li,
+.block-system-main-block .sidebar ul li,
+.block-system-main-block .sidebar ol li,
+.block-system-main-block footer ul li,
+.block-system-main-block footer ol li {
+  margin-bottom: 0.3125rem;
+}
+main.col-sm-8 small,
+.block-system-main-block small {
+  line-height: 1.4rem;
+  display: inline-block;
+}

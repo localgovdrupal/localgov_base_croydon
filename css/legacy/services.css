@@ -1,0 +1,172 @@
+/**
+ * @file
+ * Legacy services styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.services--feature {
+  background: #DBDFE3;
+  margin-bottom: 0;
+}
+
+.services--feature-block {
+  text-align: center;
+  padding-top: 20px;
+  padding-top: 1.25rem;
+  padding-bottom: 20px;
+  padding-bottom: 1.25rem;
+}
+.services--feature-block a {
+  display: block;
+  text-decoration: none;
+  background: transparent;
+  box-shadow: none;
+  font-weight: 400;
+  padding: 5px;
+  padding: 0.3125rem;
+}
+.services--feature-block a .services--feature-title {
+  display: block;
+  color: #121212;
+  font-size: 1.063rem;
+  text-decoration: none;
+  line-height: 24px;
+  line-height: 1.5rem;
+  margin-top: 5px;
+  margin-top: 0.3125rem;
+}
+.services--feature-block a:hover .services--feature-title, .services--feature-block a:focus .services--feature-title {
+  background-color: #FFBB00;
+  color: #121212;
+  text-decoration: none;
+  box-shadow: 0 0 0 0.125rem #FFBB00;
+}
+@media (min-width: 576px) {
+  .services--feature-block.col-sm {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+
+.services--feature-icon {
+  color: #121212;
+  font-size: 26px;
+  font-size: 1.625rem;
+  width: 47px;
+  width: 2.9375rem;
+  height: 47px;
+  height: 2.9375rem;
+  line-height: 47px;
+  line-height: 2.9375rem;
+}
+
+.services--list {
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.services--list-block h2 {
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 10px 0px 20px 0px;
+  margin: 0.625rem 0rem 1.25rem 0rem;
+}
+.services--list-block h2 a {
+  display: inline-block;
+  color: #121212;
+  font-size: 24px;
+  font-size: 1.5rem;
+}
+.services--list-block ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.services--list-block ul li {
+  display: inline-block;
+  margin: 0;
+  padding-right: 10px;
+  padding-right: 0.625rem;
+  line-height: 28px;
+  line-height: 1.75rem;
+}
+.services--list-block ul li:not(:last-child):after {
+  content: ",";
+  color: #0059A4;
+}
+@media (min-width: 576px) {
+  .services--list-block ul li {
+    display: block;
+    width: auto;
+    padding: 0 0 0 1rem;
+    position: relative;
+  }
+  .services--list-block ul li:not(:last-child):after {
+    content: "";
+  }
+}
+@media (min-width: 576px) {
+  .services--list-block ul li:before {
+    content: "\f054";
+    position: absolute;
+    left: 0;
+    top: 0.125rem;
+    font-family: "Font Awesome 6 Pro";
+    font-weight: 900;
+    color: #77BB55;
+    font-size: 0.8125rem;
+    margin-right: 5px;
+    margin-right: 0.3125rem;
+  }
+  .services--list-block ul li:before:hover {
+    text-decoration: none;
+  }
+}
+.services--list-block ul li a {
+  color: #0059A4;
+  font-size: 1.063rem;
+}
+.services--list-block ul li a:hover, .services--list-block ul li a:focus {
+  color: #121212;
+}
+
+.services--business {
+  float: left;
+  width: 100%;
+  background-color: #EDEDED;
+  margin-top: 20px;
+  margin-top: 1.25rem;
+  min-height: 150px;
+  min-height: 9.375rem;
+  padding: 30px;
+  padding: 1.875rem;
+}
+.services--business h3 {
+  margin: 0px 0px 20px 0px;
+  margin: 0rem 0rem 1.25rem 0rem;
+  font-size: 24px;
+  font-size: 1.5rem;
+}
+.services--business a {
+  color: #880088 !important;
+}
+.services--business .column-3:first-child {
+  padding-left: 30px;
+  padding-left: 1.875rem;
+}
+.services--business .business-list {
+  -moz-column-count: 2;
+       column-count: 2;
+}
+@media (min-width: 768px) {
+  .services--business .business-list {
+    -moz-column-count: 3;
+         column-count: 3;
+  }
+}
+
+#services--expand-container {
+  display: none;
+}

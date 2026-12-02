@@ -1,0 +1,37 @@
+/**
+ * @file
+ * Legacy wysiwyg styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+/**
+ * @file
+ * Styling for WYSIWYG added components.
+ */
+.inset-text {
+  display: inline-block;
+  padding: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+}
+
+.inset-text.purple-tint {
+  border-left: 0.3125rem solid #880088;
+  background-color: rgba(136, 0, 136, 0.1);
+}
+
+.contact-details {
+  display: inline-block;
+  padding: 0 1rem;
+  margin-top: 1rem;
+  border-left: 0.125rem solid #880088;
+}
+
+.media-with-text--media-left img {
+  padding-right: 1.5rem;
+}
+
+.media-with-text--media-right img {
+  padding-left: 1.5rem;
+}

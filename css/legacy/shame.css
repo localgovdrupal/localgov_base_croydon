@@ -1,0 +1,96 @@
+/**
+ * @file
+ * Legacy shame styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.img-fluid, .path-frontpage .featured-subsite__img img {
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .img-fluid, .path-frontpage .featured-subsite__img img {
+    max-width: 100%;
+  }
+}
+
+.news-list h4 {
+  line-height: 1.9rem;
+}
+
+.gsc-webResult.gsc-result {
+  border: none !important;
+}
+.gsc-webResult.gsc-result:hover, .gsc-webResult.gsc-result:focus {
+  border: none !important;
+}
+
+iframe.video {
+  width: 100%;
+  height: 21.875rem;
+  border: 0;
+  margin: 2rem 0;
+}
+
+.views-element-container {
+  width: 100%;
+}
+
+.collapsing {
+  transition: none;
+  display: none;
+}
+
+.sliding-popup-bottom,
+.sliding-popup-top {
+  z-index: unset;
+}
+
+main a[href^="mailto:"],
+.layout a {
+  word-break: break-word;
+}
+
+.views-exposed-form button:after {
+  top: 11px;
+  top: 0.6875rem;
+}
+
+.btn, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link, .eu-cookie-compliance-save-preferences-button, .block-localgov-directories-channel-search-block form .form-submit, .button, .address-actions .address-searchbutton, .address-actions .js-reset-address {
+  border-radius: 0;
+}
+
+.btn-primary:not(:disabled, .disabled).active:focus, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link:not(:disabled, .disabled).active:focus,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link:not(:disabled, .disabled).active:focus, .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:not(:disabled, .disabled).active:focus, .eu-cookie-compliance-save-preferences-button:not(:disabled, .disabled).active:focus, .block-localgov-directories-channel-search-block form .form-submit:not(:disabled, .disabled).active:focus, .button.button--primary:not(:disabled, .disabled).active:focus, .button.button-action:not(:disabled, .disabled).active:focus,
+.btn-primary:not(:disabled, .disabled):active:focus,
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link:not(:disabled, .disabled):active:focus,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link:not(:disabled, .disabled):active:focus,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:not(:disabled, .disabled):active:focus,
+.eu-cookie-compliance-save-preferences-button:not(:disabled, .disabled):active:focus,
+.block-localgov-directories-channel-search-block form .form-submit:not(:disabled, .disabled):active:focus,
+.button.button--primary:not(:disabled, .disabled):active:focus,
+.button.button-action:not(:disabled, .disabled):active:focus {
+  box-shadow: none;
+}
+
+.page-node-type-localgov-step-by-step-overview .sidebar {
+  display: none;
+}
+
+.visually-hidden {
+  opacity: 0;
+}
+.visually-hidden.focusable:focus {
+  opacity: 1;
+}
+
+.sliding-popup-top[style] {
+  top: 0 !important;
+}
+
+.node--type-localgov-subsites-page .layout--onecol__flexible .layout__region--content.row, .node--type-localgov-subsites-page .layout--onecol__flexible .localgov-alert-banner-full .localgov-alert-banner-full--centered .layout__region--content.localgov-alert-banner-full--content, .localgov-alert-banner-full .localgov-alert-banner-full--centered .node--type-localgov-subsites-page .layout--onecol__flexible .layout__region--content.localgov-alert-banner-full--content, .node--type-localgov-subsites-page .layout--onecol__flexible .js-form-type-localgov-forms-dob .container-inline-localgov-forms-date .layout__region--content.container-inline, .js-form-type-localgov-forms-dob .container-inline-localgov-forms-date .node--type-localgov-subsites-page .layout--onecol__flexible .layout__region--content.container-inline,
+.node--type-localgov-subsites-page .layout--onecol__flexible .form-item-localgov-forms-date .layout__region--content.container-inline,
+.form-item-localgov-forms-date .node--type-localgov-subsites-page .layout--onecol__flexible .layout__region--content.container-inline {
+  margin-left: 0;
+}

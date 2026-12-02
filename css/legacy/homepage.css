@@ -1,0 +1,280 @@
+/**
+ * @file
+ * Legacy homepage styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.path-frontpage main {
+  margin-top: 1rem;
+}
+.path-frontpage main > section {
+  margin-bottom: 0;
+}
+.path-frontpage .layout--onecol .row, .path-frontpage .layout--onecol .localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content, .localgov-alert-banner-full .localgov-alert-banner-full--centered .path-frontpage .layout--onecol .localgov-alert-banner-full--content, .path-frontpage .layout--onecol .js-form-type-localgov-forms-dob .container-inline-localgov-forms-date .container-inline, .js-form-type-localgov-forms-dob .container-inline-localgov-forms-date .path-frontpage .layout--onecol .container-inline,
+.path-frontpage .layout--onecol .form-item-localgov-forms-date .container-inline,
+.form-item-localgov-forms-date .path-frontpage .layout--onecol .container-inline {
+  margin: 0;
+  padding-bottom: 0;
+}
+.path-frontpage .social-media-subscription-panel__text {
+  font-size: 1.125rem;
+}
+.path-frontpage .services--list-block {
+  display: flex;
+  flex-wrap: wrap;
+}
+.path-frontpage .services--list-block a {
+  word-break: break-word;
+}
+.path-frontpage .services--list-block h2 a {
+  color: #121212;
+  text-decoration: underline;
+}
+.path-frontpage .services--list-block h2 a:hover, .path-frontpage .services--list-block h2 a:focus {
+  color: #121212;
+  text-decoration: none;
+}
+.path-frontpage .services--list-block ul li {
+  display: block;
+  width: auto;
+  padding: 0 0 0 1rem;
+  position: relative;
+  margin-bottom: 8px;
+  margin-bottom: 0.5rem;
+}
+.path-frontpage .services--list-block ul li:not(:last-child):after {
+  content: "";
+}
+.path-frontpage .services--list-block ul li:before {
+  content: "\f054";
+  position: absolute;
+  left: 0;
+  top: 0.125rem;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  color: #77BB55;
+  font-size: 0.8125rem;
+  margin-right: 5px;
+  margin-right: 0.3125rem;
+}
+.path-frontpage .services--list-block ul li:before:hover {
+  text-decoration: none;
+}
+.path-frontpage .services--list-block ul li a {
+  color: #880088;
+  text-decoration: underline;
+  font-weight: normal;
+}
+.path-frontpage .services--list-block ul li a:hover, .path-frontpage .services--list-block ul li a:focus {
+  color: #121212;
+}
+.path-frontpage .news-list {
+  margin-left: 0;
+  margin-right: 0;
+  border-bottom: 0.0625rem solid #DBDFE3;
+  margin-bottom: 40px;
+  margin-bottom: 2.5rem;
+  padding-bottom: 20px;
+  padding-bottom: 1.25rem;
+}
+.path-frontpage .news-list h3,
+.path-frontpage .news-list p,
+.path-frontpage .news-list .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-overview .path-frontpage .news-list .localgov-subsites-summary > div,
+.path-frontpage .news-list .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .path-frontpage .news-list .localgov-subsites-summary > div,
+.path-frontpage .news-list .node--view-mode-cds-definition-list dl dt,
+.node--view-mode-cds-definition-list dl .path-frontpage .news-list dt,
+.path-frontpage .news-list .node--view-mode-cds-definition-list dl dd,
+.node--view-mode-cds-definition-list dl .path-frontpage .news-list dd {
+  width: auto;
+  display: block;
+}
+.path-frontpage .news-list div > a {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 16px;
+  margin-bottom: 1rem;
+}
+@media (min-width: 576px) {
+  .path-frontpage .news-list div > a {
+    width: 30%;
+    float: right;
+    margin-left: 16px;
+    margin-left: 1rem;
+  }
+}
+.path-frontpage .news-list div > a img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 90px;
+  min-width: 5.625rem;
+}
+.path-frontpage .news-list time {
+  font-size: 0.9375rem;
+  margin-bottom: 0;
+}
+.path-frontpage .news-list a {
+  word-break: break-word;
+  display: block;
+  text-decoration: underline;
+}
+.path-frontpage .news-list a:hover, .path-frontpage .news-list a:focus {
+  text-decoration: none;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .media-with-text--featured {
+  border: 0;
+  background-color: none;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .media-with-text--featured h2 {
+  display: none;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .media-with-text--featured a {
+  display: block;
+  outline: none;
+  max-width: 100%;
+  text-decoration: underline;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .media-with-text--featured a:after {
+  display: none;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .media-with-text--featured a:hover, .path-frontpage .paragraph--type--page-section .layout--twocol .media-with-text--featured a:focus {
+  text-decoration: none;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .layout__region--bottom .box-link {
+  border: 0;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .layout__region--bottom .box-link .box-link__title {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.path-frontpage .paragraph--type--page-section .layout--twocol .layout__region--bottom .box-link .box-link__link:before {
+  content: "\f054";
+  position: absolute;
+  left: 0;
+  top: 0.4rem;
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  color: #77BB55;
+  font-size: 0.8125rem;
+  margin-right: 5px;
+  margin-right: 0.3125rem;
+}
+.path-frontpage .services--feature-block {
+  padding: 0;
+  text-align: left;
+}
+.path-frontpage .services--feature-block .services--feature-icon {
+  font-size: 2rem;
+  width: auto;
+  padding-right: 1rem;
+  margin-top: 1rem;
+}
+.path-frontpage .featured-subsite__summary {
+  font-size: 1.125rem;
+}
+@media (min-width: 576px) {
+  .path-frontpage .featured-subsite__summary {
+    font-size: 1.1875rem;
+  }
+}
+.path-frontpage .email-subscription-panel__form .form-inline label {
+  display: block;
+}
+.path-frontpage .email-subscription-panel__form form {
+  margin-bottom: 0;
+}
+.path-frontpage .email-subscription-panel__form label {
+  width: 100%;
+  font-size: 1.25rem;
+  justify-content: left;
+}
+@media (min-width: 768px) {
+  .path-frontpage .email-subscription-panel__form label {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 576px) {
+  .path-frontpage .email-subscription-panel__form input {
+    margin-bottom: 0;
+  }
+}
+.path-frontpage .email-subscription-panel__form .btn, .path-frontpage .email-subscription-panel__form .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link, .page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .path-frontpage .email-subscription-panel__form .call-out-box__link,
+.path-frontpage .email-subscription-panel__form .page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .path-frontpage .email-subscription-panel__form .call-out-box__link, .path-frontpage .email-subscription-panel__form .eu-cookie-compliance-save-preferences-button, .path-frontpage .email-subscription-panel__form .block-localgov-directories-channel-search-block form .form-submit, .block-localgov-directories-channel-search-block form .path-frontpage .email-subscription-panel__form .form-submit, .path-frontpage .email-subscription-panel__form .button, .path-frontpage .email-subscription-panel__form .address-actions .address-searchbutton, .address-actions .path-frontpage .email-subscription-panel__form .address-searchbutton, .path-frontpage .email-subscription-panel__form .address-actions .js-reset-address, .address-actions .path-frontpage .email-subscription-panel__form .js-reset-address {
+  margin: 0;
+  height: 3rem;
+}
+.path-frontpage .email-subscription-panel__form .form-checkboxes label a {
+  word-break: initial;
+}
+.path-frontpage .social-media-subscription-panel__title h2 {
+  margin-top: 1.5rem;
+  border-top: 0.06rem solid #DBDFE3;
+  padding-top: 1.5rem;
+}
+@media (min-width: 768px) {
+  .path-frontpage .social-media-subscription-panel__title h2 {
+    margin-top: 0;
+    border-top: none;
+    padding-top: 0;
+  }
+}
+.path-frontpage .social-media-subscription-panel__links {
+  padding-left: 15px;
+  padding-left: 0.9375rem;
+  padding-right: 15px;
+  padding-right: 0.9375rem;
+}
+.path-frontpage .social-media-subscription-panel__links a:hover {
+  background: none;
+  box-shadow: none;
+}
+.path-frontpage .social-media-subscription-panel__links a:after {
+  display: none;
+}
+.path-frontpage .social-media-subscription-panel__links a .services--feature-icon {
+  width: auto;
+  font-size: 2.5rem;
+  padding-right: 16px;
+  padding-right: 1rem;
+  margin-top: 16px;
+  margin-top: 1rem;
+}
+.path-frontpage .media-with-text--featured {
+  padding-bottom: 0;
+}
+.path-frontpage .media-with-text--media-left .media-with-text__body {
+  align-self: center;
+}
+.path-frontpage .media-with-text--media-top {
+  padding-bottom: 0;
+}
+.path-frontpage .media-with-text--media-top .media-with-text__media {
+  margin-bottom: 0;
+}
+
+.lgd-region--banner .jumbotron {
+  padding: 0;
+}
+.lgd-region--banner .jumbotron.home-1 {
+  background-color: #880088;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+.lgd-region--banner .jumbotron.home-1 .form-control,
+.lgd-region--banner .jumbotron.home-1 .block-localgov-directories-channel-search-block form select,
+.block-localgov-directories-channel-search-block form .lgd-region--banner .jumbotron.home-1 select, .lgd-region--banner .jumbotron.home-1 .form-text,
+.lgd-region--banner .jumbotron.home-1 .form-textarea {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.services-show:hover,
+.services-hide:hover {
+  outline: 0.1875rem solid #FFBB00;
+}

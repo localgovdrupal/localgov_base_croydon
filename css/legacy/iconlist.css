@@ -1,0 +1,19 @@
+/**
+ * @file
+ * Legacy iconlist styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.iconlist {
+  padding-left: 0;
+}
+.iconlist li {
+  display: flex;
+  list-style: none;
+  padding-left: 0;
+}
+.iconlist li .fa,
+.iconlist li i {
+  padding-top: 0.3125rem;
+}

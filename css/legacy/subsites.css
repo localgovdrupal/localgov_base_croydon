@@ -1,0 +1,661 @@
+@charset "UTF-8";
+
+/**
+ * @file
+ * Legacy subsites styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .sidebar--second,
+.page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .sidebar--second {
+  order: 1;
+}
+.page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .lgd-row__two-thirds,
+.page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .lgd-row__two-thirds {
+  order: 2;
+}
+@media screen and (width >= 60rem) {
+  .page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .sidebar--second,
+  .page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .sidebar--second {
+    grid-column: 1/span 4;
+  }
+  .page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .lgd-row__two-thirds,
+  .page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .lgd-row__two-thirds {
+    grid-column: 5/span 8;
+  }
+}
+@media screen and (width >= 60rem) {
+  .page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second):not(:has(.sidebar--second .menu)) > .lgd-row__two-thirds,
+  .page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second):not(:has(.sidebar--second .menu)) > .lgd-row__two-thirds {
+    grid-column: 1/span 8;
+    order: 1;
+  }
+  .page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second):not(:has(.sidebar--second .menu)) > .sidebar--second,
+  .page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second):not(:has(.sidebar--second .menu)) > .sidebar--second {
+    grid-column: 9/span 4;
+    order: 2;
+  }
+}
+@media screen and (width >= 60rem) {
+  .page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:has(.sidebar--first):not(:has(.sidebar--second)) > .sidebar--first,
+  .page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:has(.sidebar--first):not(:has(.sidebar--second)) > .sidebar--first {
+    grid-column: 1/span 4;
+  }
+  .page-node-type-localgov-subsites-overview main .lgd-container > .lgd-row:has(.sidebar--first):not(:has(.sidebar--second)) > .lgd-row__two-thirds,
+  .page-node-type-localgov-subsites-page main .lgd-container > .lgd-row:has(.sidebar--first):not(:has(.sidebar--second)) > .lgd-row__two-thirds {
+    grid-column: 5/span 8;
+  }
+}
+.page-node-type-localgov-subsites-overview main,
+.page-node-type-localgov-subsites-overview .sidebar,
+.page-node-type-localgov-subsites-page main,
+.page-node-type-localgov-subsites-page .sidebar {
+  margin-top: 10px;
+  margin-top: 0.625rem;
+}
+.page-node-type-localgov-subsites-overview main .block-system-main-block .container-fluid,
+.page-node-type-localgov-subsites-overview .sidebar .block-system-main-block .container-fluid,
+.page-node-type-localgov-subsites-page main .block-system-main-block .container-fluid,
+.page-node-type-localgov-subsites-page .sidebar .block-system-main-block .container-fluid {
+  padding-right: 0;
+  padding-left: 0;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation {
+  background-color: #880088 !important;
+  color: #FFFFFF;
+  padding: 0 !important;
+  overflow: auto;
+  margin-bottom: 1.5rem;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3 {
+  color: #FFFFFF;
+  border-left: 0;
+  margin: 0;
+  position: relative;
+  padding: 20px 24px;
+  padding: 1.25rem 1.5rem;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3 a,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3 a,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3 a,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3 a {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3 a:hover, .page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3 a:focus,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3 a:hover,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3 a:focus,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3 a:hover,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3 a:focus,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3 a:hover,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3 a:focus {
+  color: #121212;
+  text-decoration: none;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3:after,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3:after,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3:after,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3:after {
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  color: #FFFFFF;
+  content: "\f078";
+  position: absolute;
+  right: 1rem;
+  margin: auto 0;
+  font-size: 1.25rem;
+}
+@media (min-width: 768px) {
+  .page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3:after,
+  .page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3:after,
+  .page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3:after,
+  .page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3:after {
+    display: none;
+  }
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu h3.menu-shown:after,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu h3.menu-shown:after,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu h3.menu-shown:after,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu h3.menu-shown:after {
+  content: "\f077";
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item {
+  background: #FFFFFF;
+  padding: 0;
+  display: none;
+}
+@media (min-width: 768px) {
+  .page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item,
+  .page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item,
+  .page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item,
+  .page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item {
+    display: grid;
+  }
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item--show,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item--show,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item--show,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item--show {
+  display: grid;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item a,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item a,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item a,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item a {
+  color: #880088;
+  border-left: 0.1875rem solid #EDEDED;
+  padding: 12px 24px;
+  padding: 0.75rem 1.5rem;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item a:hover,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item a:hover,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item a:hover,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item a:hover {
+  color: #121212;
+  text-decoration: none;
+  border-left: 0.1875rem solid #880088;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item .is-active,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item .is-active,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item .is-active,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item .is-active {
+  background-color: #EDEDED;
+  color: #121212;
+  border-left: 0.1875rem solid #880088;
+  text-decoration: none;
+  font-weight: 700;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .menu .menu-item span,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .menu .menu-item span,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .menu .menu-item span,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .menu .menu-item span {
+  display: block;
+  padding: 12px 24px;
+  padding: 0.75rem 1.5rem;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .reveal,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .reveal,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .reveal,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .reveal {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .reveal:hover, .page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .reveal:focus,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .reveal:hover,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .reveal:focus,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .reveal:hover,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .reveal:focus,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .reveal:hover,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .reveal:focus {
+  color: #121212;
+  text-decoration: none;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail {
+  background-color: #EDEDED;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a {
+  color: #121212;
+  font-weight: 700;
+  border-left-color: #880088;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:hover, .page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:focus,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:hover,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:focus,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:hover,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:focus,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:hover,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:focus {
+  color: #121212;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item {
+  background-color: transparent;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a,
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span {
+  position: relative;
+  padding-left: 44px;
+  padding-left: 2.75rem;
+}
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a::before,
+.page-node-type-localgov-subsites-overview main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span::before,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a::before,
+.page-node-type-localgov-subsites-overview .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span::before,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a::before,
+.page-node-type-localgov-subsites-page main .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span::before,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > a::before,
+.page-node-type-localgov-subsites-page .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > span::before {
+  content: "—";
+  position: absolute;
+  left: 1.5rem;
+}
+.page-node-type-localgov-subsites-overview .sidebar,
+.page-node-type-localgov-subsites-page .sidebar {
+  margin-top: 0;
+  padding-right: 15px;
+  padding-right: 0.9375rem;
+  padding-left: var(--spacing-padding-horizontal);
+}
+.page-node-type-localgov-subsites-overview .sidebar nav,
+.page-node-type-localgov-subsites-page .sidebar nav {
+  margin-bottom: 30px;
+  margin-bottom: 1.875rem;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol h2,
+.page-node-type-localgov-subsites-page .layout--twocol h2 {
+  margin-top: 0 !important;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .fact-box p.fact-closing, .page-node-type-localgov-subsites-overview .layout--twocol .fact-box .localgov-subsites-summary > div.fact-closing, .page-node-type-localgov-subsites-overview .layout--twocol .fact-box .node--view-mode-cds-definition-list dl dt.fact-closing, .node--view-mode-cds-definition-list dl .page-node-type-localgov-subsites-overview .layout--twocol .fact-box dt.fact-closing, .page-node-type-localgov-subsites-overview .layout--twocol .fact-box .node--view-mode-cds-definition-list dl dd.fact-closing, .node--view-mode-cds-definition-list dl .page-node-type-localgov-subsites-overview .layout--twocol .fact-box dd.fact-closing,
+.page-node-type-localgov-subsites-page .layout--twocol .fact-box p.fact-closing,
+.page-node-type-localgov-subsites-page .layout--twocol .fact-box .localgov-subsites-summary > div.fact-closing,
+.page-node-type-localgov-subsites-page .layout--twocol .fact-box .node--view-mode-cds-definition-list dl dt.fact-closing,
+.node--view-mode-cds-definition-list dl .page-node-type-localgov-subsites-page .layout--twocol .fact-box dt.fact-closing,
+.page-node-type-localgov-subsites-page .layout--twocol .fact-box .node--view-mode-cds-definition-list dl dd.fact-closing,
+.node--view-mode-cds-definition-list dl .page-node-type-localgov-subsites-page .layout--twocol .fact-box dd.fact-closing {
+  display: none;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box {
+  background-color: rgba(136, 0, 136, 0.1);
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box h3,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box h3 {
+  margin-top: 0;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .author,
+.page-node-type-localgov-subsites-page .layout--twocol .author {
+  color: #121212;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .socials span,
+.page-node-type-localgov-subsites-page .layout--twocol .socials span {
+  width: 100%;
+  display: inline-block;
+  padding-bottom: 1rem;
+}
+@media (min-width: 768px) {
+  .page-node-type-localgov-subsites-overview .layout--twocol .socials span,
+  .page-node-type-localgov-subsites-page .layout--twocol .socials span {
+    width: auto;
+    padding-bottom: 0;
+  }
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .social-btn,
+.page-node-type-localgov-subsites-page .layout--twocol .social-btn {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 0;
+  overflow: hidden;
+  vertical-align: middle;
+  cursor: pointer;
+  border-radius: 50%;
+  margin: 10px;
+  margin: 0.625rem;
+  width: 47px;
+  width: 2.9375rem;
+  height: 47px;
+  height: 2.9375rem;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .social-btn i,
+.page-node-type-localgov-subsites-page .layout--twocol .social-btn i {
+  display: inline-block;
+  width: inherit;
+  color: #FFFFFF;
+  text-align: center;
+  padding-right: 0;
+  font-size: 26px;
+  font-size: 1.625rem;
+  line-height: 48px;
+  line-height: 3rem;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .social-btn.btn-li,
+.page-node-type-localgov-subsites-page .layout--twocol .social-btn.btn-li {
+  background-color: #880088 !important;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .social-btn.btn-fb,
+.page-node-type-localgov-subsites-page .layout--twocol .social-btn.btn-fb {
+  background-color: #4267b2 !important;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .social-btn.btn-tw,
+.page-node-type-localgov-subsites-page .layout--twocol .social-btn.btn-tw {
+  background-color: #1da1f2 !important;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .video-container,
+.page-node-type-localgov-subsites-page .layout--twocol .video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  padding-top: 30px;
+  padding-top: 1.875rem;
+  margin-bottom: 15px;
+  margin-bottom: 0.9375rem;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .video-container iframe,
+.page-node-type-localgov-subsites-overview .layout--twocol .video-container object,
+.page-node-type-localgov-subsites-overview .layout--twocol .video-container embed,
+.page-node-type-localgov-subsites-page .layout--twocol .video-container iframe,
+.page-node-type-localgov-subsites-page .layout--twocol .video-container object,
+.page-node-type-localgov-subsites-page .layout--twocol .video-container embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol #field--field_left_column_of_text > div:first-child,
+.page-node-type-localgov-subsites-overview .layout--twocol #field--field_right_column_of_text > div:first-child,
+.page-node-type-localgov-subsites-page .layout--twocol #field--field_left_column_of_text > div:first-child,
+.page-node-type-localgov-subsites-page .layout--twocol #field--field_right_column_of_text > div:first-child {
+  display: none;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol #field--field_left_column_of_text h2,
+.page-node-type-localgov-subsites-page .layout--twocol #field--field_left_column_of_text h2 {
+  margin-top: 0 !important;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .link-block,
+.page-node-type-localgov-subsites-page .layout--twocol .link-block {
+  position: relative;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .link-block h2,
+.page-node-type-localgov-subsites-page .layout--twocol .link-block h2 {
+  margin-top: 0 !important;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .link-block a,
+.page-node-type-localgov-subsites-page .layout--twocol .link-block a {
+  color: #880088;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .link-block .link-block__title,
+.page-node-type-localgov-subsites-overview .layout--twocol .link-block .link-block__content,
+.page-node-type-localgov-subsites-page .layout--twocol .link-block .link-block__title,
+.page-node-type-localgov-subsites-page .layout--twocol .link-block .link-block__content {
+  padding-left: 5px;
+  padding-left: 0.3125rem;
+}
+.page-node-type-localgov-subsites-overview .layout--twocol .lgd-icon svg,
+.page-node-type-localgov-subsites-page .layout--twocol .lgd-icon svg {
+  max-height: 1rem;
+  fill: #77BB55;
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+}
+.page-node-type-localgov-subsites-overview .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .localgov-subsites-summary > div {
+  border-bottom: 0.0625rem solid #dee2e6;
+  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
+  padding-bottom: 16px;
+  padding-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .collapse.dont-collapse-sm {
+    display: block;
+    height: auto !important;
+    visibility: visible;
+  }
+}
+.page-node-type-localgov-subsites-page .paragraph--type--page-section .layout--twocol .layout__region--first,
+.page-node-type-localgov-subsites-page .paragraph--type--page-section .layout--twocol .layout__region--second {
+  display: block;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.media-with-text--media-top {
+  margin-bottom: 0;
+}
+.media-with-text--media-top img {
+  padding-right: 0 !important;
+}
+.media-with-text--media-top .media-with-text__link {
+  font-size: 1.125rem;
+  padding-right: 20px;
+  padding-right: 1.25rem;
+}
+@media (min-width: 768px) {
+  .media-with-text--media-top .media-with-text__link {
+    font-size: 1.1875rem;
+  }
+}
+.media-with-text--media-top .media-with-text__link.external-link:hover:after, .media-with-text--media-top .media-with-text__link.external-link:focus:after {
+  background-color: #121212;
+}
+
+/* subsite extra styling */
+.subsite-extra .lgd-header {
+  background: #EFF0F4;
+}
+.subsite-extra .lgd-header .branding__logo img {
+  filter: brightness(0);
+}
+.subsite-extra .lgd-header .menu--main .menu-item:last-child a:after {
+  filter: brightness(0);
+}
+.subsite-extra .lgd-header .menu--main > .menu-item a,
+.subsite-extra .lgd-header .lgd-header__toggle span {
+  color: #000000;
+}
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary {
+  outline-color: #121212;
+}
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:hover, .subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:focus, .subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:active {
+  outline-color: #121212 !important;
+}
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:hover .lgd-header__toggle-icon,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:hover .lgd-header__toggle-icon:after, .subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:focus .lgd-header__toggle-icon,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:focus .lgd-header__toggle-icon:after, .subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:active .lgd-header__toggle-icon,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:active .lgd-header__toggle-icon:after {
+  color: #FFFFFF;
+}
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary.lgd-header__toggle--active .lgd-header__toggle-icon,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary.lgd-header__toggle--active .lgd-header__toggle-icon:after {
+  color: #FFFFFF;
+}
+.subsite-extra .js-localgov-alert-banner {
+  display: none;
+}
+.subsite-extra .lgd-region__inner--banner {
+  position: relative;
+}
+@media screen and (width < 73.125rem) {
+  .subsite-extra .subsites-extra--submenu .lgd-container {
+    padding-inline: var(--spacing-padding-horizontal);
+  }
+}
+.subsite-extra .navigation--subsites {
+  padding-bottom: 0;
+}
+.subsite-extra .navigation--subsites h2 {
+  margin: 1.5rem 0;
+}
+.subsite-extra .navigation--subsites a {
+  color: var(--color-white);
+  text-decoration: none;
+}
+.subsite-extra .navigation--subsites .subsite-extra__header-toggle-button {
+  align-items: center;
+  background-color: transparent;
+  border: 0.0625rem solid #FFFFFF;
+  color: #FFFFFF;
+  display: flex;
+  font-weight: 700;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 0.375rem 1rem;
+}
+.subsite-extra .navigation--subsites .subsite-extra__header-toggle-button:after {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f077";
+  display: block;
+}
+.subsite-extra .navigation--subsites .subsite-extra__header-toggle-button.subsite-extra-menu-arrow:after {
+  font-family: "Font Awesome 6 Pro";
+  content: "\f078";
+  display: block;
+}
+@media screen and (width >= 48rem) {
+  .subsite-extra .navigation--subsites .subsite-extra__header-toggle-button {
+    display: none;
+  }
+}
+.subsite-extra .navigation--subsites .subsite-extra__title {
+  margin-bottom: 1rem;
+}
+.subsite-extra .navigation--subsites .subsite-extra__title a:focus {
+  color: #121212;
+}
+.subsite-extra .navigation--subsites .subsite-extra__title a:hover {
+  background: transparent;
+  box-shadow: none;
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-decoration-color: #FFFFFF;
+}
+.subsite-extra .navigation--subsites .subsite-extra__header {
+  display: block;
+}
+@media screen and (width <= 48rem) {
+  .subsite-extra .navigation--subsites .subsite-extra__header {
+    padding-bottom: 1rem;
+  }
+}
+.subsite-extra .navigation--subsites .menu {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media screen and (width <= 48rem) {
+  .subsite-extra .navigation--subsites .menu {
+    flex-direction: column;
+    padding-bottom: 1rem;
+  }
+}
+.subsite-extra .navigation--subsites .menu > .menu-item {
+  line-height: 1.2;
+}
+@media screen and (width <= 48rem) {
+  .subsite-extra .navigation--subsites .menu > .menu-item {
+    margin-bottom: 10px;
+    margin-bottom: 0.625rem;
+  }
+}
+@media screen and (width >= 48rem) {
+  .subsite-extra .navigation--subsites .menu > .menu-item:last-of-type a {
+    border-right: 0.0625rem solid #FFFFFF;
+  }
+}
+.subsite-extra .navigation--subsites .menu > .menu-item a {
+  background-color: transparent;
+  border-left: 0.0625rem solid #FFFFFF;
+  color: #FFFFFF;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  display: block;
+  font-size: 1.25rem;
+  position: relative;
+  height: 100%;
+  text-decoration: none;
+}
+.subsite-extra .navigation--subsites .menu > .menu-item a:hover, .subsite-extra .navigation--subsites .menu > .menu-item a:focus {
+  text-decoration: underline;
+  box-shadow: none;
+}
+.subsite-extra .navigation--subsites .menu > .menu-item.menu-item--active-trail > a {
+  background-color: #FFFFFF;
+  border-left-color: #FFFFFF;
+  color: #880088;
+}
+.subsite-extra .navigation--subsites .menu > .menu-item.menu-item--active-trail > a:focus, .subsite-extra .navigation--subsites .menu > .menu-item.menu-item--active-trail > a:hover {
+  background-color: #FFFFFF;
+  text-decoration: none;
+}
+.subsite-extra .view-cds-subsites-extra-banner .banner--primary .field--name-localgov-image,
+.subsite-extra .block-localgov-subsite-banner .banner--primary .field--name-localgov-image {
+  max-width: var(--width-container);
+  margin-right: auto;
+  margin-left: auto;
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  position: static;
+  overflow: hidden;
+}
+.subsite-extra .view-cds-subsites-extra-banner .banner--primary .field--name-localgov-image img,
+.subsite-extra .block-localgov-subsite-banner .banner--primary .field--name-localgov-image img {
+  border-bottom-left-radius: 1.875rem;
+  width: 100%;
+  min-height: 23.75rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.subsite-extra .view-cds-subsites-extra-banner .banner--primary .banner__content,
+.subsite-extra .block-localgov-subsite-banner .banner--primary .banner__content {
+  position: relative;
+  max-width: 40rem;
+  margin: -2.5rem auto 0;
+  padding: 1.5rem;
+  border-radius: 0.625rem;
+}
+.subsite-extra .view-cds-subsites-extra-banner .banner--primary .banner__content .field--name-localgov-title,
+.subsite-extra .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-title {
+  background: none;
+  padding: 0;
+}
+.subsite-extra .view-cds-subsites-extra-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text,
+.subsite-extra .block-localgov-subsite-banner .banner--primary .banner__content .field--name-localgov-subsites-banner-text {
+  font-size: 1.1875rem;
+  padding: 0;
+}
+.subsite-extra .action-link {
+  padding-bottom: 0.5rem;
+  font-size: var(--font-size-large);
+}
+.subsite-extra .action-link:before {
+  display: inline-block;
+  margin-right: 0.5rem;
+  content: "";
+  vertical-align: middle;
+  -webkit-mask-image: url("../../assets/img/arrow-action-link.svg");
+          mask-image: url("../../assets/img/arrow-action-link.svg");
+  background-color: #338800;
+  width: 36px;
+  width: 2.25rem;
+  height: 36px;
+  height: 2.25rem;
+}

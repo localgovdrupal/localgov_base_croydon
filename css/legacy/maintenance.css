@@ -1,0 +1,40 @@
+/**
+ * @file
+ * Legacy maintenance styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.maintenance-page header {
+  background: #880088;
+}
+.maintenance-page header h1 {
+  display: none !important;
+}
+.maintenance-page header a {
+  display: block;
+  padding: 2rem;
+  margin: 0 auto;
+  max-width: 250px;
+  max-width: 15.625rem;
+}
+.maintenance-page header a:hover {
+  background: none;
+}
+.maintenance-page main {
+  margin: auto;
+}
+.maintenance-page main h1 {
+  text-align: center;
+  padding-top: 30px;
+  padding-top: 1.875rem;
+}
+.maintenance-page main p, .maintenance-page main .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .maintenance-page main .localgov-subsites-summary > div,
+.maintenance-page main .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .maintenance-page main .localgov-subsites-summary > div, .maintenance-page main .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .maintenance-page main dt, .maintenance-page main .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .maintenance-page main dd {
+  display: block;
+  margin: 0 auto;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-align: center;
+}

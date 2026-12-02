@@ -1,0 +1,19 @@
+/**
+ * @file
+ * Legacy admin styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+@media (min-width: 768px) {
+  .purge-other-pages-form > div {
+    display: flex;
+  }
+  .purge-other-pages-form > div label {
+    min-width: 10.625rem;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

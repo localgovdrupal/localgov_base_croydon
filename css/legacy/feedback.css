@@ -1,0 +1,91 @@
+/**
+ * @file
+ * Legacy feedback styles, converted from the former Sass build.
+ *
+ * To be tidied and folded into css/components in a later stage.
+ */
+
+.feedback-trigger-page {
+  color: #FFFFFF;
+}
+.feedback-trigger-page a {
+  color: #FFFFFF;
+}
+.feedback-trigger-page a:hover, .feedback-trigger-page a:focus {
+  color: #121212;
+}
+.feedback-trigger-page p, .feedback-trigger-page .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .feedback-trigger-page .localgov-subsites-summary > div,
+.feedback-trigger-page .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .feedback-trigger-page .localgov-subsites-summary > div, .feedback-trigger-page .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .feedback-trigger-page dt, .feedback-trigger-page .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .feedback-trigger-page dd {
+  margin-bottom: 0.2rem;
+}
+.feedback-trigger-page .fa,
+.feedback-trigger-page .fas {
+  font-size: 1rem;
+  padding-right: 0.5rem;
+}
+.feedback-trigger-page .badge-secondary {
+  display: none;
+}
+
+.feedback-trigger-fixed {
+  position: fixed;
+  z-index: 100;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  color: #FFFFFF;
+}
+.feedback-trigger-fixed a {
+  color: #FFFFFF;
+}
+.feedback-trigger-fixed a:focus, .feedback-trigger-fixed a:hover {
+  color: #121212;
+}
+
+.feedback-form-page {
+  color: #121212;
+}
+.feedback-form-page p, .feedback-form-page .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .feedback-form-page .localgov-subsites-summary > div,
+.feedback-form-page .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+.page-node-type-localgov-subsites-page .feedback-form-page .localgov-subsites-summary > div, .feedback-form-page .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .feedback-form-page dt, .feedback-form-page .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .feedback-form-page dd,
+.feedback-form-page ul,
+.feedback-form-page ol {
+  font-size: 1.125rem;
+}
+@media (min-width: 768px) {
+  .feedback-form-page p, .feedback-form-page .page-node-type-localgov-subsites-overview .localgov-subsites-summary > div, .page-node-type-localgov-subsites-overview .feedback-form-page .localgov-subsites-summary > div,
+  .feedback-form-page .page-node-type-localgov-subsites-page .localgov-subsites-summary > div,
+  .page-node-type-localgov-subsites-page .feedback-form-page .localgov-subsites-summary > div, .feedback-form-page .node--view-mode-cds-definition-list dl dt, .node--view-mode-cds-definition-list dl .feedback-form-page dt, .feedback-form-page .node--view-mode-cds-definition-list dl dd, .node--view-mode-cds-definition-list dl .feedback-form-page dd,
+  .feedback-form-page ul,
+  .feedback-form-page ol {
+    font-size: 1.1875rem;
+  }
+}
+.feedback-form-page .alert {
+  display: none;
+}
+.feedback-form-page .alert-success {
+  display: block;
+}
+.feedback-form-page .form-group.alert {
+  display: block;
+  border: none;
+  padding: 0;
+}
+.feedback-form-page .form-group.alert:before {
+  display: none;
+}
+.feedback-form-page .form-group.alert label {
+  color: #121212;
+}
+.feedback-form-page .help-block {
+  border-left: 0.25rem solid #AE1100;
+  padding: 0.5rem 1rem;
+  color: #AE1100 !important;
+  font-size: 1.1875rem;
+}
+
+.lgd-region--content-bottom .feedback-trigger-page {
+  background-color: #880088;
+}
