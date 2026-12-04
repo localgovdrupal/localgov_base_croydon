@@ -18,6 +18,13 @@
   min-width: 155px;
 }
 
+/* google_cse 5.x no_watermark.css sets "background: unset !important" on
+   .google-cse search inputs, which makes the header search box transparent
+   on the search results page. */
+.lgd-header .lgd-region--search input[type="search"] {
+  background-color: var(--input-bg-color) !important; /* override */
+}
+
 .lgd-header .lgd-region__inner--primary-menu {
   width: 100%;
 }
