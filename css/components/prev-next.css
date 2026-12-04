@@ -1,6 +1,6 @@
 .lgd-prev-next {
   display: block;
-  padding: 20px 0;
+  padding-block: 20px; /* leave the side padding set in base.css */
   margin-bottom: 30px;
 }
 
@@ -12,7 +12,7 @@
 }
 
 .lgd-prev-next__next {
-  border-top: 1px solid var(--color-grey-light);
+  border-top: var(--border); /* key line colour comes from --border-color */
 }
 
 .lgd-prev-next__prev:hover,
