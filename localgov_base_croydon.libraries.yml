@@ -16,10 +16,10 @@ base:
     theme:
       assets/css/font-face.css: {}
       css/components/base.css: { weight: 200 }
-      # Loads where Bootstrap's button styles used to be: keep before main.css.
+      # Load where Bootstrap's button and form styles used to be: keep before main.css.
       css/components/buttons.css: {}
-      assets/css/lib/main.css: {}
       css/components/form-items.css: {}
+      assets/css/lib/main.css: {}
       css/components/box-links.css: { weight: 200 }
       css/components/menu-main.css: { weight: 200 }
       css/components/contact.css: { weight: 200 }

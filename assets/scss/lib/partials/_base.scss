@@ -213,7 +213,6 @@ form .form-group:last-child {
 input:focus,
 textarea:focus,
 select:focus,
-.custom-file-input:focus ~ .custom-file-label,
 button:focus,
 .show-outline {
   @include outline(.1875rem, -.1875rem, $focus);

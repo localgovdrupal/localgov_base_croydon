@@ -151,6 +151,7 @@ body {
   --header-services-button-bg-color-hover: var(--color-accent);
   --header-services-button-color-hover: var(--color-white);
   --header-logo-width: 11.375rem;
+  --header-search-input-border-color: #a0a0a0;
 
   /* Secondary Menu */
   --secondary-menu-bg-color: var(--color-white);
@@ -379,5 +380,6 @@ body {
 
   /* Forms */
   --checkbox-select-focus-color: var(--color-yellow);
-  --checkbox-select-outline-color: #a0a0a0;
+  --checkbox-select-outline-color: var(--color-black);
+  --form-input-text-color: #343a40;
 }

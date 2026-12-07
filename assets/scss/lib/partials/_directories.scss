@@ -37,10 +37,6 @@
         }
       }
 
-      .form-text,
-      select {
-        @extend .form-control;
-      }
     }
   }
 }

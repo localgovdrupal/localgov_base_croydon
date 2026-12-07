@@ -1,176 +1,314 @@
-/* Radio Buttons
-  This radio styling is amended CSS from the gov.uk design system:
-  - https://design-system.service.gov.uk/components/radios/
+/**
+ * @file
+ * Form items.
+ *
+ * localgov_base styles the form elements (including the GOV.UK style
+ * checkboxes, tuned by the --checkbox-* tokens). This file adds Croydon's
+ * look on top:
+ * - text inputs: Drupal's .form-text and .form-textarea, and Bootstrap 4's
+ *   .form-control, which templates and editor content (newsletter sign-ups,
+ *   the design system) still use;
+ * - the larger inputs and labels inside a Drupal .form-item;
+ * - the design system's checkbox and radio markup (.custom-input with a
+ *   .checkmark or .radiomark).
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's form styles used to load, so area-specific overrides there
+ * still apply.
+ */
 
-  We are adding a .form-radios class around each of these here to make sure
-  this only affects radios created by Drupal. If we don't, the position absolute
-  can have very unwanted effects.
-
-  If you need to create custom radios, make sure you have the same class
-  wrapping them.
-*/
-
-.webform-type-radios .form-item {
+/* Text inputs */
+.form-control,
+.form-text,
+.form-textarea,
+.block-localgov-directories-channel-search-block form select,
+.form-item input,
+.form-item select,
+.form-item textarea {
   display: block;
-  position: relative;
-  min-height: 40px;
-  margin-bottom: 10px;
-  padding-left: 40px;
-  clear: left;
+  width: 100%;
+  padding: 0.375rem 0.75rem;
+  font-size: var(--font-size);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--form-input-text-color);
+  border-radius: 0;
+  background-color: var(--color-white);
+  background-clip: padding-box;
 }
 
-.webform-type-radios .form-item input {
-  position: absolute;
-  z-index: 1;
-  top: -2px;
-  left: -2px;
-  width: 44px;
-  height: 44px;
-  margin: 0;
-  opacity: 0;
-  cursor: pointer;
+.form-control,
+.form-text,
+.block-localgov-directories-channel-search-block form select,
+.form-item input,
+.form-item select {
+  height: 3rem;
 }
 
-.webform-type-radios .form-item label {
-  display: inline-block;
+textarea.form-control,
+textarea.form-textarea {
+  height: auto;
+}
+
+/*
+ * The border needs the element in the selector to beat localgov_base's
+ * input[type="text"] (whose padding and font still apply to typed inputs).
+ */
+input.form-control,
+select.form-control,
+textarea.form-control,
+input.form-text,
+textarea.form-textarea,
+.block-localgov-directories-channel-search-block form select {
+  border: var(--border-width) solid var(--color-black);
+}
+
+/* Inside a Drupal form item: larger text and a thicker border */
+.form-item input,
+.form-item select,
+.form-item textarea {
+  font-size: var(--font-size-small);
+  border: 0.125rem solid var(--color-black);
+}
+
+@media (width >= 48rem) {
+  .form-item input,
+  .form-item select,
+  .form-item textarea {
+    font-size: var(--font-size-larger);
+  }
+}
+
+/* The directory search box keeps the thinner border */
+.block-localgov-directories-channel-search-block form .form-text {
+  border-width: var(--border-width);
+}
+
+.form-control::placeholder,
+.form-text::placeholder,
+.form-textarea::placeholder {
+  color: var(--color-grey-strong);
+  opacity: 1;
+}
+
+.form-control:focus,
+.form-text:focus,
+.form-textarea:focus,
+.block-localgov-directories-channel-search-block form select:focus {
+  outline: 0.1875rem solid var(--color-focus);
+  outline-offset: 0;
+}
+
+/* Inline forms (search boxes) */
+.form-inline {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+}
+
+@media (width >= 36rem) {
+  .form-inline label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+  }
+
+  .form-inline .form-group {
+    display: flex;
+    flex: 0 0 auto;
+    flex-flow: row wrap;
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  .form-inline .form-control {
+    display: inline-block;
+    width: auto;
+    vertical-align: middle;
+  }
+}
+
+/*
+ * Labels and legends. "form legend" beats Bootstrap's reboot in main.css;
+ * design system examples put legends straight inside a form.
+ */
+form legend,
+fieldset legend,
+.form-group > label,
+.form-item label,
+.form-item legend {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.form-group > label {
+  margin-bottom: 1rem;
+  font-size: var(--font-size-larger);
+}
+
+.form-item label {
+  margin-bottom: 1rem;
+  font-size: var(--font-size-h5);
+}
+
+.form-item legend {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  border: 0;
+}
+
+@media (width >= 48rem) {
+  .form-item label {
+    font-size: var(--font-size-h4);
+  }
+
+  .form-item legend {
+    font-size: 1.875rem;
+  }
+}
+
+/* Hint text inside a label */
+label span {
+  display: block;
+  width: 100%;
+  font-family: var(--font-primary);
+  font-size: var(--font-size-medium);
+  font-weight: 400;
+  color: var(--form-input-text-color);
+}
+
+.col-form-label {
   margin-bottom: 0;
-  padding: 8px 15px 5px;
+  padding-top: 0.4375rem;
+  padding-bottom: 0.4375rem;
+  font-size: inherit;
+  line-height: 1.5;
+}
+
+/* A question revealed by an earlier answer */
+.conditional {
+  width: 100%;
+  padding-top: 1.5rem;
+  padding-left: 1.5rem;
+  border-left: 0.3125rem solid var(--color-accent);
+}
+
+/* Drupal checkboxes (localgov_base draws the box and tick) */
+.form-item input[type="checkbox"] + label {
+  position: relative;
+  margin-inline-start: 0;
+  padding: 0.5625rem 0.9375rem 0.625rem 3.438rem;
+  font-family: var(--font-primary);
+  font-size: var(--font-size-small);
+  font-weight: 400;
+}
+
+@media (width >= 48rem) {
+  .form-item input[type="checkbox"] + label {
+    font-size: var(--font-size-larger);
+  }
+}
+
+.form-item input[type="checkbox"] + label::after {
+  color: var(--color-green);
+}
+
+/*
+ * Design system checkboxes and radios:
+ * <label class="custom-input"><input type="checkbox"><span class="checkmark"></span></label>
+ */
+.custom-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding-left: 3.125rem;
   cursor: pointer;
-  touch-action: manipulation;
+  user-select: none;
 }
 
-.webform-type-radios .form-item [type="radio"] + label::before {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 40px;
-  height: 40px;
-  border: 2px solid var(--radio-select-outline-color);
-  border-radius: 50%;
-  content: "";
-  background: transparent;
+/* label.custom-input beats .form-group > label */
+label.custom-input {
+  font-size: var(--font-size-small);
+  font-weight: 400;
 }
 
-.webform-type-radios .form-item [type="radio"] + label::after {
+.custom-input input {
   position: absolute;
-  top: 10px;
-  left: 10px;
   width: 0;
   height: 0;
-  border: 10px solid currentcolor;
-  border-radius: 50%;
-  content: "";
+  cursor: pointer;
   opacity: 0;
-  background: currentcolor;
 }
 
-.webform-type-radios .form-item [type="radio"]:focus + label::before {
-  box-shadow: 0 0 0 4px var(--radio-select-focus-color);
-}
-
-.webform-type-radios .form-item input:checked + label::after {
-  opacity: 1;
-}
-
-.webform-type-radios .form-item:last-child,
-.webform-type-radios .form-item:last-of-type {
-  margin-bottom: 0;
-}
-
-
-/* single checkboxes like terms of service */
-
-.js-form-type-checkbox input[type="checkbox"] {
-  position: absolute;
-  z-index: 1;
-  top: -2px;
-  left: -2px;
-  width: 44px;
-  height: 44px;
+.custom-input span {
   margin: 0;
-  cursor: pointer;
-  opacity: 0;
 }
 
-.js-form-type-checkbox input[type="checkbox"] + label {
-  display: inline-block;
-  margin-left: 40px;
-  padding: 8px 15px 5px;
-  cursor: pointer;
-  touch-action: manipulation;
-}
-
-.js-form-type-checkbox.form-item--error input[type="checkbox"] + label::before {
-  position: absolute;
-  top: 40px;
-  left: 20px;
-  box-sizing: border-box;
-  width: 40px;
-  height: 40px;
-  content: "";
-  border: 2px solid #ae1100;
-  background: transparent;
-}
-
-.js-form-type-checkbox input[type="checkbox"] + label::before {
+.checkmark,
+.radiomark,
+.eu-cookie-compliance-categories--on input,
+.eu-cookie-compliance-categories--off input {
   position: absolute;
   top: 0;
   left: 0;
-  box-sizing: border-box;
-  width: 40px;
-  height: 40px;
-  content: "";
-  border: 2px solid #121212;
-  background: transparent;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0;
+  border: 0.125rem solid var(--color-black);
+  background-color: var(--color-white);
 }
 
-.js-form-type-checkbox input[type="checkbox"] + label::after {
+.radiomark,
+.eu-cookie-compliance-categories--on input,
+.eu-cookie-compliance-categories--off input {
+  border-radius: 50%;
+}
+
+.custom-input:hover input ~ .checkmark,
+.custom-input:hover input ~ .radiomark {
+  border-color: var(--color-focus);
+}
+
+.custom-input input:focus + .checkmark,
+.custom-input input:focus + .radiomark {
+  z-index: 999;
+  outline: 0.1875rem solid var(--color-focus);
+}
+
+.checkmark::after,
+.radiomark::after {
   position: absolute;
-  top: 11px;
-  left: 9px;
-  box-sizing: border-box;
-  width: 23px;
-  height: 12px;
+  display: none;
   content: "";
-  transform: rotate(-45deg);
-  opacity: 0;
-  border: solid;
-  border-width: 0 0 5px 5px;
-  border-top-color: transparent;
-  background: transparent;
 }
 
-.js-form-type-checkbox.form-item--error input[type="checkbox"] + label::after {
-  position: absolute;
-  top: 51px;
-  left: 29px;
-  box-sizing: border-box;
-  width: 23px;
-  height: 12px;
-  content: "";
-  transform: rotate(-45deg);
-  opacity: 0;
-  border: solid;
-  border-width: 0 0 5px 5px;
-  border-top-color: transparent;
-  background: transparent;
+.custom-input input:checked ~ .checkmark::after,
+.custom-input input:checked ~ .radiomark::after {
+  display: block;
 }
 
-.js-form-type-checkbox input[type="checkbox"]:focus + label:before {
-  border-width: 4px;
-  box-shadow: 0 0 0 3px var(--checkbox-select-focus-color);
+.custom-input .checkmark::after {
+  top: 0.375rem;
+  left: 0.8125rem;
+  width: 0.75rem;
+  height: 1.25rem;
+  transform: rotate(45deg);
+  border: solid var(--color-green);
+  border-width: 0 0.3125rem 0.3125rem 0;
 }
 
-.js-form-type-checkbox input[type="checkbox"]:hover + label,
-.js-form-type-checkbox input[type="checkbox"]:focus + label {
-  text-decoration: underline;
-}
-
-.js-form-type-checkbox input[type="checkbox"]:checked + label:after {
-  opacity: 1;
+.custom-input .radiomark::after {
+  top: 0.75rem;
+  left: 0.75rem;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 50%;
+  background: var(--color-black);
 }
 
 button:focus {
   text-decoration: none;
 }
-

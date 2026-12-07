@@ -16,6 +16,7 @@
 
 .lgd-header .lgd-region--search input {
   min-width: 155px;
+  border: 0.06rem solid var(--header-search-input-border-color) !important; /* override .form-item input */
 }
 
 /* google_cse 5.x no_watermark.css sets "background: unset !important" on
