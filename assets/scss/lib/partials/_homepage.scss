@@ -214,12 +214,6 @@
     }
   }
 
-  .featured-subsite__img {
-    img {
-      @extend .img-fluid;
-    }
-  }
-
   .email-subscription-panel__form {
     .form-inline {
       label {
