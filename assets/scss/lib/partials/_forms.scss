@@ -47,31 +47,6 @@
   padding: 3rem;
 }
 
-.button {
-  @extend .btn;
-  @include rem(height, 50);
-  @include rem(margin, 15, 15, 15, 0);
-
-  border: 0 !important; // override base settings for things like action buttons
-  padding: 0 .9375rem !important;
-  font-family: $font-family-secondary;
-  font-size: $font-size-ex-ex-lg;
-
-  &.button--primary,
-  &.button-action {
-    @extend .btn-primary;
-  }
-
-  &.button-action {
-    border-radius: 0;
-    padding-top: 0.75rem !important;
-  }
-
-  &.webform-button--preview {
-    @extend .btn-carbon;
-  }
-}
-
 .webform-submission-form {
   fieldset,
   .fieldgroup {
@@ -534,8 +509,6 @@ ul.thumbnails.image_picker_selector li .thumbnail {
     font-weight: $font-bold;
     text-decoration: none;
 
-    @extend .btn;
-
     &:hover,
     &:focus {
       color: $white;
@@ -547,22 +520,11 @@ ul.thumbnails.image_picker_selector li .thumbnail {
     border: 0 !important;
     border-radius: 0;
 
-    @extend .btn;
-    @extend .btn-secondary;
-
     &:hover,
     &:focus {
       background-color: $indigo;
     }
   }
-}
-
-.link-button {
-  background: none;
-  color: $carbon;
-  text-decoration: underline;
-  border: 0;
-  padding: 1rem 0;
 }
 
 .js-form-wrapper summary {

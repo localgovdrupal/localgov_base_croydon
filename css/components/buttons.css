@@ -1,0 +1,301 @@
+/**
+ * @file
+ * Buttons.
+ *
+ * Templates and editor content use Bootstrap 4 button class names
+ * ("btn btn-primary", "btn btn-start"), so this file styles those names
+ * directly. Drupal's .button (form actions) shares the same look.
+ *
+ * Each variant only sets the --btn-* properties. The start button
+ * (.btn-start) is styled by localgov_base from the --btn-start-* tokens in
+ * css/base/variables.css; only Croydon's extras are here.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's button styles used to load, so area-specific overrides there
+ * still apply.
+ */
+
+/* Base */
+.btn,
+.button,
+.address-actions .address-searchbutton,
+.address-actions .js-reset-address,
+.eu-cookie-compliance-save-preferences-button,
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link {
+  --btn-color: var(--color-black);
+  --btn-bg: transparent;
+  --btn-border: transparent;
+  --btn-color-hover: var(--btn-color);
+  --btn-bg-hover: var(--btn-bg);
+  --btn-border-hover: var(--btn-border);
+
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-largest);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  color: var(--btn-color);
+  border: var(--border-width) solid var(--btn-border);
+  border-radius: 0;
+  background-color: var(--btn-bg);
+  user-select: none;
+}
+
+.btn:hover,
+.button:hover,
+.address-actions .address-searchbutton:hover,
+.address-actions .js-reset-address:hover,
+.eu-cookie-compliance-save-preferences-button:hover,
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link:hover,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link:hover {
+  text-decoration: none;
+  color: var(--btn-color-hover);
+}
+
+.btn:focus,
+.button:focus {
+  outline: 0.1875rem solid var(--color-focus);
+  box-shadow: none;
+}
+
+.btn:disabled,
+.btn.disabled,
+.button:disabled {
+  opacity: 0.65;
+}
+
+.btn i {
+  padding-right: 0.5rem;
+}
+
+/* Sizes (Drupal .button padding below takes precedence) */
+.btn-lg {
+  padding: 0.5rem 1rem;
+}
+
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+}
+
+/* Drupal form action buttons (input.button matches localgov_base's input[type="submit"]) */
+.button,
+input.button {
+  height: 3.125rem;
+  margin: 0.9375rem 0.9375rem 0.9375rem 0;
+  padding: 0 0.9375rem;
+  border: 0;
+}
+
+.button.button-action {
+  padding-top: 0.75rem;
+}
+
+/* Variants */
+.btn-primary,
+.button.button--primary,
+.button.button-action,
+.eu-cookie-compliance-save-preferences-button,
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link {
+  --btn-color: var(--color-white);
+  --btn-bg: var(--color-accent);
+  --btn-border: var(--color-accent);
+  --btn-bg-hover: var(--button-bg-color-hover);
+  --btn-border-hover: var(--button-bg-color-hover);
+}
+
+.btn-primary:focus {
+  background-color: var(--btn-bg);
+}
+
+.btn-secondary,
+.btn-carbon,
+.button.webform-button--preview,
+.address-actions .js-reset-address {
+  --btn-color: var(--color-white);
+  --btn-bg: var(--color-black);
+  --btn-border: var(--color-black);
+  --btn-bg-hover: color-mix(in srgb, var(--btn-bg) 85%, black);
+  --btn-border-hover: var(--btn-bg-hover);
+}
+
+.btn-success {
+  --btn-color: var(--color-white);
+  --btn-bg: var(--color-success);
+  --btn-border: var(--color-success);
+  --btn-bg-hover: color-mix(in srgb, var(--btn-bg) 85%, black);
+  --btn-border-hover: var(--btn-bg-hover);
+}
+
+.btn-danger {
+  --btn-color: var(--color-white);
+  --btn-bg: var(--color-danger);
+  --btn-border: var(--color-danger);
+  --btn-bg-hover: color-mix(in srgb, var(--btn-bg) 85%, black);
+  --btn-border-hover: var(--btn-bg-hover);
+}
+
+.btn-green {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-green);
+  --btn-border: var(--color-green);
+  --btn-color-hover: var(--color-white);
+  --btn-bg-hover: color-mix(in srgb, var(--btn-bg) 85%, black);
+  --btn-border-hover: var(--btn-bg-hover);
+}
+
+.btn-link {
+  --btn-color: var(--color-link);
+  --btn-color-hover: var(--color-link-focus);
+
+  font-weight: 400;
+}
+
+.btn-link:hover,
+.btn-link:focus {
+  text-decoration: underline;
+}
+
+/* Coloured variants change background on hover */
+.btn-primary:hover,
+.button.button--primary:hover,
+.button.button-action:hover,
+.eu-cookie-compliance-save-preferences-button:hover,
+.page-node-type-localgov-subsites-overview .layout--twocol .call-out-box .call-out-box__link:hover,
+.page-node-type-localgov-subsites-page .layout--twocol .call-out-box .call-out-box__link:hover,
+.btn-secondary:hover,
+.btn-carbon:hover,
+.button.webform-button--preview:hover,
+.address-actions .js-reset-address:hover,
+.btn-success:hover,
+.btn-danger:hover,
+.btn-green:hover,
+.btn.icon-search:hover {
+  border-color: var(--btn-border-hover);
+  background-color: var(--btn-bg-hover);
+}
+
+/* Header search button */
+.btn.icon-search {
+  --btn-color: var(--color-white);
+  --btn-bg: var(--color-indigo);
+  --btn-bg-hover: var(--color-green);
+
+  width: auto;
+}
+
+.btn.icon-search:hover .fa {
+  color: var(--color-white);
+}
+
+@media (width >= 62rem) {
+  .btn.icon-search {
+    font-size: var(--font-size-small);
+  }
+}
+
+/* Start button extras: icon pushed to the far end */
+.btn.btn-start {
+  line-height: inherit;
+}
+
+.btn.btn-start::after {
+  margin-top: 0.125rem;
+  margin-inline-start: auto;
+  font-family: var(--font-awesome);
+  font-weight: 900;
+}
+
+.btn.btn-start:hover::after {
+  color: var(--color-white);
+}
+
+/* External link icon on a start button */
+.btn.btn-start.external-link {
+  position: relative;
+}
+
+.btn.btn-start.external-link::after {
+  position: absolute;
+  top: 0.9375rem;
+  right: 0.625rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0;
+  font-size: 1rem;
+  text-decoration: none;
+  background-color: var(--color-black);
+}
+
+.btn.btn-start.external-link:hover::after,
+.btn.btn-start.external-link:focus::after {
+  background-color: var(--color-white);
+}
+
+/*
+ * Link button: a bold underlined text link with a chevron, used for
+ * secondary form actions such as "Enter address manually".
+ */
+.link-button,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 1rem 0;
+  font-size: var(--font-size-medium);
+  font-weight: 700;
+  line-height: 1.375rem;
+  text-decoration: underline;
+  color: var(--color-black);
+  border: 0;
+  background: none;
+}
+
+.link-button::after,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button::after {
+  display: flex;
+  align-items: center;
+  margin-top: 0.125rem;
+  content: "\f054";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-larger);
+  font-weight: 900;
+}
+
+.link-button:hover,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:hover {
+  text-decoration: none;
+  color: var(--color-black);
+  background: var(--color-yellow);
+}
+
+.link-button:focus,
+.localgov-alert-banner-full .localgov-alert-banner-full--centered .localgov-alert-banner-full--content .localgov-alert-banner-full--text button:focus {
+  outline: 0.1875rem solid var(--color-focus);
+  outline-offset: -0.1875rem;
+}
+
+.link-button:not(:last-child) {
+  margin-bottom: 1.25rem;
+}
+
+@media (width >= 36rem) {
+  .link-button:not(:last-child) {
+    margin-bottom: 0;
+  }
+}
+
+.link-button.manual-address {
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.link-button.manual-address::after {
+  display: none;
+}

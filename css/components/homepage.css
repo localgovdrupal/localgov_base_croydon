@@ -970,19 +970,6 @@ main a[href^="mailto:"] {
   top: .6875rem;
 }
 
-.btn {
-  border-radius: 0;
-}
-
-.btn-primary:not(:disabled, .disabled).active:focus,
-.btn-primary:not(:disabled, .disabled):active:focus {
-  box-shadow: none;
-}
-
-.btn-primary:focus {
-  background-color: var(--color-accent);
-}
-
 .node--localgov_step_by_step_overview .sidebar {
   display: none;
 }

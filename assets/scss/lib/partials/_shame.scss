@@ -74,17 +74,6 @@ main a[href^="mailto:"],
   @include rem(top, 11);
 }
 
-// .btn remove rounded corners tmp until fix goes into base
-.btn {
-  border-radius: 0;
-}
-
-// need to add these into buttons.scss in localgov theme
-.btn-primary:not(:disabled, .disabled).active:focus,
-.btn-primary:not(:disabled, .disabled):active:focus {
-  box-shadow: none; // bs override
-}
-
 // temp remove related links sidebar on step by step overview - remove this when a perm solution is found
 .page-node-type-localgov-step-by-step-overview {
   .sidebar {
