@@ -1,0 +1,53 @@
+/**
+ * @file
+ * Badges.
+ *
+ * Small status labels, such as the design system's component status
+ * ("badge badge-green"). Editor content uses Bootstrap 4's class names, so
+ * this file styles those names directly. Each colour only sets --badge-*.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's badge styles used to load, so area-specific overrides there
+ * still apply.
+ */
+
+.badge {
+  display: inline-block;
+  padding: 0.25em 0.4em;
+  font-size: 75%;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  color: var(--badge-color, inherit);
+  border-radius: 0.25rem;
+  background-color: var(--badge-bg, transparent);
+}
+
+.badge:empty {
+  display: none;
+}
+
+.badge-primary,
+.badge-secondary,
+.badge-red {
+  --badge-color: var(--color-white);
+}
+
+.badge-primary {
+  --badge-bg: var(--color-accent);
+}
+
+.badge-secondary {
+  --badge-bg: var(--color-black);
+}
+
+.badge-red {
+  --badge-bg: var(--color-red);
+}
+
+.badge-green {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-green);
+}
