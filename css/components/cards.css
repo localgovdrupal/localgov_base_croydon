@@ -1,0 +1,52 @@
+/**
+ * @file
+ * Cards.
+ *
+ * A bordered box with an optional header, used in editor content (for
+ * example the design system's expandable sections: "card" with
+ * "card-header" and "card-body"). Editor content uses Bootstrap 4's class
+ * names, so this file styles those names directly.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's card styles used to load, so area-specific overrides there
+ * still apply.
+ */
+
+.card {
+  --card-border-color: rgb(0 0 0 / 12.5%);
+  --card-border-radius: 0.25rem;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: break-word;
+  border: var(--border-width) solid var(--card-border-color);
+  border-radius: var(--card-border-radius);
+  background-color: var(--color-white);
+  background-clip: border-box;
+}
+
+.card-header {
+  margin-bottom: 0;
+  padding: 0.75rem 1.25rem;
+  border-bottom: var(--border-width) solid var(--card-border-color);
+  background-color: rgb(0 0 0 / 3%);
+}
+
+.card-header:first-child {
+  border-radius: calc(var(--card-border-radius) - var(--border-width)) calc(var(--card-border-radius) - var(--border-width)) 0 0;
+}
+
+.card-body {
+  flex: 1 1 auto;
+  padding: 1.25rem;
+}
+
+.card-title {
+  margin-bottom: 0.75rem;
+}
+
+.card-text:last-child {
+  margin-bottom: 0;
+}

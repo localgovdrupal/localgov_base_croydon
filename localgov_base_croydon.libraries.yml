@@ -16,9 +16,10 @@ base:
     theme:
       assets/css/font-face.css: {}
       css/components/base.css: { weight: 200 }
-      # Load where Bootstrap's button, form, table and badge styles used to be: keep before main.css.
+      # Load where Bootstrap's button, form, table, badge and card styles used to be: keep before main.css.
       css/components/badges.css: {}
       css/components/buttons.css: {}
+      css/components/cards.css: {}
       css/components/form-items.css: {}
       css/components/tables.css: {}
       assets/css/lib/main.css: {}
