@@ -257,8 +257,8 @@ body {
 
   /* Documents */
   --table-border: var(--border);
-  --table-padding: var(--spacing);
-  --table-bg-color: var(--color-grey-light);
+  --table-padding: 0.75rem;
+  --table-bg-color: var(--color-white);
 
   /* Tabs */
   --tabs-border: var(--border);

@@ -1,0 +1,64 @@
+/**
+ * @file
+ * Tables.
+ *
+ * localgov_base styles tables from the --table-* tokens in
+ * css/base/variables.css (white header cells with thin side borders). This
+ * file adds Croydon's look: a rule under each row instead of cell borders,
+ * a larger header row and smaller cell text. It applies to every table,
+ * because tables in editor content often have no class. Editors also add
+ * Bootstrap 4's .table (nothing extra needed) and .thead-light.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's table styles used to load, so area-specific overrides there
+ * still apply.
+ */
+
+table {
+  margin-bottom: 2rem;
+  color: var(--color-black);
+  border: 0;
+}
+
+table tr {
+  border-bottom: var(--border-width) solid var(--color-grey-strong);
+}
+
+table th {
+  vertical-align: top;
+  border-top: 0;
+}
+
+table td {
+  font-size: var(--font-size-small);
+  vertical-align: middle;
+  border: 0;
+}
+
+/* Line the first column up with the text around the table */
+table tr > :first-child {
+  padding-left: 0;
+}
+
+table thead th {
+  font-size: var(--font-size-larger);
+  vertical-align: bottom;
+  border-bottom: var(--border-width) solid var(--color-grey-strong);
+}
+
+table .thead-light th {
+  border-color: var(--color-gray);
+  border-bottom-color: var(--color-black);
+}
+
+/* table > caption beats Bootstrap's reboot in main.css */
+table > caption {
+  color: var(--color-black);
+}
+
+/* Wide tables scroll sideways inside this wrapper */
+.table-responsive {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+}

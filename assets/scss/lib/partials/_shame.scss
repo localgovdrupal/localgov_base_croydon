@@ -1,13 +1,5 @@
 // Shame file - home for hacks, rule breakers and overrides for BS
 
-// Apply BS '.table' class to all tables. This is here because
-// we cant yet guarantee a table added as content will have a class
-// of '.table'
-
-table {
-  @extend .table;
-}
-
 // The BS '.img-fluid' class alone doesnt set an image to go oversized when responding
 .img-fluid {
   width: 100%;
