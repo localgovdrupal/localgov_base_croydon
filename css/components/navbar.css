@@ -1,0 +1,130 @@
+/**
+ * @file
+ * Navbar.
+ *
+ * The design system menu (templates/navigation/menu--design-system.html.twig,
+ * with the block classes "navbar navbar-expand-md navbar-light") and the
+ * design system's header pattern examples use Bootstrap 4's navbar class
+ * names, so this file styles those names directly. The menu's own look is
+ * in the design system styles; this is the layout underneath it: a bar that
+ * collapses behind a toggle button below 48rem.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's nav and navbar styles used to load, so area-specific overrides
+ * there still apply.
+ */
+
+.nav-link {
+  display: block;
+  padding: 0.5rem 1rem;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.navbar-brand:hover,
+.navbar-brand:focus,
+.navbar-toggler:hover,
+.navbar-toggler:focus {
+  text-decoration: none;
+}
+
+.navbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand {
+  display: inline-block;
+  margin-right: 1rem;
+  padding-top: 0.3125rem;
+  padding-bottom: 0.3125rem;
+  white-space: nowrap;
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.navbar-nav .nav-link {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.navbar-collapse {
+  flex-basis: 100%;
+  flex-grow: 1;
+  align-items: center;
+}
+
+.navbar-toggler {
+  padding: 0.25rem 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  border: var(--border-width) solid transparent;
+  border-radius: 0.25rem;
+  background-color: transparent;
+}
+
+.navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  content: "";
+  background: no-repeat center center;
+  background-size: 100% 100%;
+}
+
+/* Wide screens: the links sit in a row and the toggle button hides */
+@media (width >= 48rem) {
+  .navbar-expand-md {
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+  }
+
+  .navbar-expand-md .navbar-nav {
+    flex-direction: row;
+  }
+
+  .navbar-expand-md .navbar-collapse {
+    display: flex !important; /* override .collapse:not(.show) */
+    flex-basis: auto;
+  }
+
+  .navbar-expand-md .navbar-toggler {
+    display: none;
+  }
+}
+
+/* Dark text for a light background */
+.navbar-light .navbar-brand,
+.navbar-light .navbar-brand:hover,
+.navbar-light .navbar-brand:focus {
+  color: rgb(0 0 0 / 90%);
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: rgb(0 0 0 / 50%);
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus {
+  color: rgb(0 0 0 / 70%);
+}
+
+.navbar-light .navbar-toggler {
+  color: rgb(0 0 0 / 50%);
+  border-color: rgb(0 0 0 / 10%);
+}
+
+.navbar-light .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(0, 0, 0, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
