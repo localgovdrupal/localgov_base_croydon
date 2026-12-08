@@ -134,17 +134,10 @@ legend {
   max-width: 100%;
   margin-bottom: 0.5rem;
   padding: 0;
-  font-size: 1.5rem;
+  font-size: var(--font-size-h4);
   line-height: inherit;
   white-space: normal;
   color: inherit;
-}
-
-@media (width <= 75rem) {
-  legend {
-    /* stylelint-disable-next-line unit-allowed-list -- keeps the legacy fluid size */
-    font-size: calc(1.275rem + 0.3vw);
-  }
 }
 
 input,
@@ -193,11 +186,4 @@ textarea {
   font-size: 3.5rem;
   font-weight: 300;
   line-height: 1.2;
-}
-
-@media (width <= 75rem) {
-  .display-4 {
-    /* stylelint-disable-next-line unit-allowed-list -- keeps the legacy fluid size */
-    font-size: calc(1.475rem + 2.7vw);
-  }
 }
