@@ -1,0 +1,29 @@
+/**
+ * @file
+ * Collapse.
+ *
+ * Show and hide styles for js/bootstrap.min.js's collapse plugin, used by
+ * the design system menu toggle and by expandable sections in editor
+ * content (data-bs-toggle="collapse"). The script adds .show when open and
+ * .collapsing while it animates the height.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's transition styles used to load.
+ */
+
+.collapse:not(.show) {
+  display: none;
+}
+
+.collapsing {
+  position: relative;
+  height: 0;
+  overflow: hidden;
+  transition: height 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collapsing {
+    transition: none;
+  }
+}

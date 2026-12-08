@@ -51,8 +51,12 @@ table .thead-light th {
   border-bottom-color: var(--color-black);
 }
 
-/* table > caption beats Bootstrap's reboot in main.css */
+/* Captions sit under the table */
 table > caption {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  text-align: left;
+  caption-side: bottom;
   color: var(--color-black);
 }
 

@@ -89,7 +89,7 @@
     }
 
     .form-submit {
-      background-color: var(--success);
+      background-color: var(--color-success);
       font-size: $h5-font-size;
 
       &:hover,
@@ -474,7 +474,11 @@
 
 .field--name-localgov-directory-opening-times { // opening times require independent styling
   .field__label {
-    @extend .h3;
+    margin-bottom: $headings-margin-bottom;
+    font-family: $headings-font-family;
+    font-weight: $headings-font-weight;
+    line-height: $headings-line-height;
+    @include font-size($h3-font-size);
     @include rem(margin-bottom, 24);
   }
 }

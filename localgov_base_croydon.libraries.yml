@@ -16,10 +16,12 @@ base:
     theme:
       assets/css/font-face.css: {}
       css/components/base.css: { weight: 200 }
-      # Load where Bootstrap's button, form, table, badge, card and navbar styles used to be: keep before main.css.
+      # Load where Bootstrap's reboot and component styles used to be: keep before main.css.
+      css/base/elements.css: {}
       css/components/badges.css: {}
       css/components/buttons.css: {}
       css/components/cards.css: {}
+      css/components/collapse.css: {}
       css/components/form-items.css: {}
       css/components/navbar.css: {}
       css/components/tables.css: {}

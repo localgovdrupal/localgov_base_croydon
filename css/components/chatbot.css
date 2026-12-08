@@ -110,7 +110,7 @@
 
 .js-chatbot__min-button:hover {
   background-color: initial !important;
-  color: var(--carbon) !important;
+  color: var(--color-black) !important;
   text-decoration: underline;
   outline: none;
 }
@@ -217,7 +217,7 @@ h2.chatbot__heading {
   margin: 0;
   color: var(--color-black, #000);
   text-align: center;
-  background-color: var(--purple-tint, #f8eef8);
+  background-color: var(--color-purple-tint);
   border-bottom: 2px var(--border-style, solid) var(--border-color-dark, #333);
 }
 
@@ -248,7 +248,7 @@ h2.chatbot__heading {
 .webchat__send-box {
   flex-shrink: 0;
   padding: 1rem;
-  background-color: var(--purple-tint, #f8eef8);
+  background-color: var(--color-purple-tint);
   border-top: 2px var(--border-style, solid) var(--border-color-dark, #333);
   position: relative;
 }
@@ -302,7 +302,7 @@ form.webchat__send-box-text-box {
 }
 
 .webchat__send-box-text-box__input {
-  background-color: var(--white) !important;
+  background-color: var(--color-white) !important;
 }
 
 .webchat__activity-status span {
@@ -396,7 +396,7 @@ a.webchat__render-markdown__pure-identifier {
   injected CSS-in-JS — !important on the real class names is required.
  */
 .webchat__send-box__button {
-  background-color: var(--color-success, var(--success, #338800)) !important;
+  background-color: var(--color-success) !important;
   color: var(--color-white, #fff) !important;
   padding: 8px 16px !important;
   cursor: pointer;
@@ -412,7 +412,7 @@ a.webchat__render-markdown__pure-identifier {
 }
 
 .webchat__send-box__button .webchat__icon-button__shade {
-  background-color: var(--color-success, var(--success, #338800)) !important;
+  background-color: var(--color-success) !important;
   border-radius: 0 !important;
   inset: 0 !important;
 }
@@ -423,7 +423,7 @@ a.webchat__render-markdown__pure-identifier {
 
 .webchat__send-box__button:focus .webchat__icon-button__shade,
 .webchat__send-box__button:active .webchat__icon-button__shade {
-  background-color: var(--color-focus, var(--yellow, #ffbb00)) !important;
+  background-color: var(--color-focus) !important;
 }
 
 .webchat__send-box__button:disabled .webchat__icon-button__shade,
@@ -457,12 +457,12 @@ a.webchat__render-markdown__pure-identifier {
 
 .webchat__send-box__button:focus,
 .webchat__send-box__button:active {
-  background-color: var(--color-focus, var(--yellow, #ffbb00)) !important;
+  background-color: var(--color-focus) !important;
 }
 
 .webchat__send-box__button:focus::before,
 .webchat__send-box__button:active::before {
-  color: var(--carbon, #121212) !important;
+  color: var(--color-black) !important;
 }
 
 .webchat__send-box__button:disabled,
