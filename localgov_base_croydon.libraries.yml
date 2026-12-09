@@ -25,6 +25,8 @@ base:
       css/components/form-items.css: {}
       css/components/navbar.css: {}
       css/components/tables.css: {}
+      css/layout/columns.css: {}
+      css/layout/utilities.css: {}
       assets/css/lib/main.css: {}
       css/components/box-links.css: { weight: 200 }
       css/components/menu-main.css: { weight: 200 }

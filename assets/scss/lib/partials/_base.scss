@@ -306,14 +306,6 @@ main i {
   }
 }
 
-.pull-left {
-  @extend .float-left; // bs class
-}
-
-.pull-right {
-  @extend .float-right; // bs class
-}
-
 // reveal using flex rather than block
 .flex-reveal {
   display: flex !important;

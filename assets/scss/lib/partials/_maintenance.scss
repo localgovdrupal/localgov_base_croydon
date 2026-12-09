@@ -20,7 +20,12 @@
   }
 
   main {
-    @extend .col-10;
+    position: relative;
+    flex: 0 0 83.3333333333%;
+    width: 100%;
+    max-width: 83.3333333333%;
+    padding-right: 0.9375rem;
+    padding-left: 0.9375rem;
 
     margin: auto;
 

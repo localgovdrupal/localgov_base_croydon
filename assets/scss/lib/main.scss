@@ -15,11 +15,6 @@
 // Import council theme settings
 @import 'variables-croydon';
 
-// Optional
-
-@import '../../../node_modules/bootstrap/scss/grid';
-@import '../../../node_modules/bootstrap/scss/utilities';
-
 // Import local partials
 @import 'partials/account';
 @import 'partials/accordion';

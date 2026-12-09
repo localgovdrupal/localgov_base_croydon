@@ -1,0 +1,215 @@
+/**
+ * @file
+ * Columns.
+ *
+ * Bootstrap 4's grid class names (.row, .col-*, .container), which editor
+ * content (for example "btn btn-start col-sm-3" links and two-column
+ * layouts), templates and block settings still use. Only the classes in
+ * use are kept; new layouts should use localgov_base's .lgd-row grid
+ * (css/layout/grid.css) instead.
+ *
+ * Breakpoints: sm 36rem, md 48rem, lg 62rem, xl 75rem.
+ *
+ * This file loads before the legacy assets/css/lib/main.css, in the place
+ * Bootstrap's grid used to load, so the theme's overrides there still
+ * apply.
+ */
+
+.container,
+.container-fluid {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 0.9375rem;
+  padding-left: 0.9375rem;
+}
+
+@media (width >= 36rem) {
+  .container {
+    max-width: 33.75rem;
+  }
+}
+
+@media (width >= 48rem) {
+  .container {
+    max-width: 45rem;
+  }
+}
+
+@media (width >= 62rem) {
+  .container {
+    max-width: 60rem;
+  }
+}
+
+@media (width >= 75rem) {
+  .container {
+    max-width: 71.25rem;
+  }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -0.9375rem;
+  margin-left: -0.9375rem;
+}
+
+.col,
+.col-2,
+.col-3,
+.col-4,
+.col-6,
+.col-8,
+.col-9,
+.col-10,
+.col-12,
+.col-sm-2,
+.col-sm-3,
+.col-sm-4,
+.col-sm-5,
+.col-sm-6,
+.col-sm-8,
+.col-sm-12,
+.col-md-3,
+.col-md-4,
+.col-md-6,
+.col-md-8,
+.col-md-9,
+.col-lg-2,
+.col-lg-10 {
+  position: relative;
+  width: 100%;
+  padding-right: 0.9375rem;
+  padding-left: 0.9375rem;
+}
+
+.col {
+  flex-basis: 0;
+  flex-grow: 1;
+  max-width: 100%;
+}
+
+.col-2 {
+  flex: 0 0 calc(100% / 6);
+  max-width: calc(100% / 6);
+}
+
+.col-3 {
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+.col-4 {
+  flex: 0 0 calc(100% / 3);
+  max-width: calc(100% / 3);
+}
+
+.col-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+.col-8 {
+  flex: 0 0 calc(100% * 2 / 3);
+  max-width: calc(100% * 2 / 3);
+}
+
+.col-9 {
+  flex: 0 0 75%;
+  max-width: 75%;
+}
+
+.col-10 {
+  flex: 0 0 calc(100% * 5 / 6);
+  max-width: calc(100% * 5 / 6);
+}
+
+.col-12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+@media (width >= 36rem) {
+  .col-sm-2 {
+    flex: 0 0 calc(100% / 6);
+    max-width: calc(100% / 6);
+  }
+
+  .col-sm-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .col-sm-4 {
+    flex: 0 0 calc(100% / 3);
+    max-width: calc(100% / 3);
+  }
+
+  .col-sm-5 {
+    flex: 0 0 calc(100% * 5 / 12);
+    max-width: calc(100% * 5 / 12);
+  }
+
+  .col-sm-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .col-sm-8 {
+    flex: 0 0 calc(100% * 2 / 3);
+    max-width: calc(100% * 2 / 3);
+  }
+
+  .col-sm-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+@media (width >= 48rem) {
+  .col-md-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .col-md-4 {
+    flex: 0 0 calc(100% / 3);
+    max-width: calc(100% / 3);
+  }
+
+  .col-md-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .col-md-8 {
+    flex: 0 0 calc(100% * 2 / 3);
+    max-width: calc(100% * 2 / 3);
+  }
+
+  .col-md-9 {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+
+  .order-md-1 {
+    order: 1;
+  }
+
+  .order-md-2 {
+    order: 2;
+  }
+}
+
+@media (width >= 62rem) {
+  .col-lg-2 {
+    flex: 0 0 calc(100% / 6);
+    max-width: calc(100% / 6);
+  }
+
+  .col-lg-10 {
+    flex: 0 0 calc(100% * 5 / 6);
+    max-width: calc(100% * 5 / 6);
+  }
+}

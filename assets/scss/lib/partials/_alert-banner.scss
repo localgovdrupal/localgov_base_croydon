@@ -82,7 +82,10 @@
       }
 
       .localgov-alert-banner-full--content {
-        @extend .row;
+        display: flex;
+        flex-wrap: wrap;
+        margin-right: -0.9375rem;
+        margin-left: -0.9375rem;
         @include rem(padding, 15);
 
         .localgov-alert-banner-full--text {

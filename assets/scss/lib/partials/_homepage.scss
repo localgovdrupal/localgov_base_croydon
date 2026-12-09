@@ -359,9 +359,11 @@
     max-width: 60%;
   }
 
+  position: relative;
+  flex: 0 0 66.6666666667%;
+  width: 100%;
   @include rem(padding, 15);
   @include rem(line-height, 22);
-  @extend .col-8;
 
   &:after {
     display: flex;
