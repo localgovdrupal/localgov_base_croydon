@@ -1,0 +1,604 @@
+/**
+ * @file
+ * Subsites: standard subsites (overview and pages) and "subsite extra"
+ * campaign sites, plus their colour themes.
+ *
+ * The front page is a subsite overview, so the overview rules apply there
+ * too.
+ */
+
+/*
+ * Subsite extra colour themes.
+ * localgov_subsites_extras adds .subsite-extra--color-theme_a to _h to the
+ * body. Each theme sets the accent used by the rules further down.
+ */
+.subsite-extra {
+  --subsite-accent: var(--color-accent);
+  --subsite-accent-dark: rgb(85 0 85);
+}
+
+.subsite-extra--color-theme_b {
+  --subsite-accent: rgb(56 58 121);
+  --subsite-accent-dark: rgb(40 41 86);
+}
+
+.subsite-extra--color-theme_c {
+  --subsite-accent: rgb(199 80 0);
+  --subsite-accent-dark: rgb(148 59 0);
+}
+
+.subsite-extra--color-theme_d {
+  --subsite-accent: rgb(91 0 22);
+  --subsite-accent-dark: rgb(40 0 10);
+}
+
+.subsite-extra--color-theme_e {
+  --subsite-accent: var(--color-teal);
+  --subsite-accent-dark: rgb(0 48 48);
+}
+
+.subsite-extra--color-theme_f {
+  --subsite-accent: rgb(25 78 0);
+  --subsite-accent-dark: rgb(9 27 0);
+}
+
+.subsite-extra--color-theme_g {
+  --subsite-accent: rgb(167 35 17);
+  --subsite-accent-dark: rgb(121 25 12);
+}
+
+.subsite-extra--color-theme_h {
+  --subsite-accent: rgb(34 33 35);
+  --subsite-accent-dark: rgb(9 8 9);
+}
+
+/*
+ * Page layout.
+ * Subsite navigation is placed in sidebar_second (see block config). Put the
+ * nav before the content at every width (the DOM order is content, then
+ * sidebar), and pin the columns on wide screens.
+ */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .sidebar--second {
+  order: 1;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .lgd-row__two-thirds {
+  order: 2;
+}
+
+@media screen and (width >= 60rem) {
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .sidebar--second {
+    grid-column: 1 / span 4;
+  }
+
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second .menu) > .lgd-row__two-thirds {
+    grid-column: 5 / span 8;
+  }
+
+  /* Subsite extra pages with no section nav: two-thirds content on the left,
+     an empty one-third sidebar on the right. */
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second):not(:has(.sidebar--second .menu)) > .lgd-row__two-thirds {
+    grid-column: 1 / span 8;
+    order: 1;
+  }
+
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:not(:has(.sidebar--first)):has(.sidebar--second):not(:has(.sidebar--second .menu)) > .sidebar--second {
+    grid-column: 9 / span 4;
+    order: 2;
+  }
+
+  /* Fallback if the navigation is ever moved to sidebar_first. */
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:has(.sidebar--first):not(:has(.sidebar--second)) > .sidebar--first {
+    grid-column: 1 / span 4;
+  }
+
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .lgd-container > .lgd-row:has(.sidebar--first):not(:has(.sidebar--second)) > .lgd-row__two-thirds {
+    grid-column: 5 / span 8;
+  }
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main {
+  margin-top: .625rem;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .block-system-main-block .container-fluid {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+/* Inset the sidebar to match the breadcrumb and content, so the nav doesn't
+   sit flush to the screen edge below the container width. */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar {
+  margin-top: 0;
+  padding-right: .9375rem;
+  padding-left: var(--spacing-padding-horizontal);
+}
+
+/*
+ * Subsite navigation (sidebar).
+ * On phones the list is an accordion: js/main.js toggles .menu-shown on the
+ * heading and .menu-item--show on the items.
+ */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation {
+  margin-bottom: 1.5rem;
+  padding: 0;
+  overflow: auto;
+  color: var(--color-white);
+  background-color: var(--color-accent);
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3 {
+  position: relative;
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+  border-left: 0;
+  color: var(--color-white);
+}
+
+/* Below the section landing page, the heading links back to it. */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3 a {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3 a:hover,
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3 a:focus {
+  color: var(--color-black);
+  text-decoration: none;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3::after {
+  position: absolute;
+  right: 1rem;
+  margin: auto 0;
+  color: var(--color-white);
+  font-family: var(--font-awesome);
+  font-size: 1.25rem;
+  font-weight: 900;
+  content: "\f078";
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3.menu-shown::after {
+  content: "\f077";
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item {
+  display: none;
+  padding: 0;
+  background: var(--color-white);
+}
+
+@media (width >= 48rem) {
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu h3::after {
+    display: none;
+  }
+
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item {
+    display: grid;
+  }
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item--show {
+  display: grid;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item a {
+  padding: .75rem 1.5rem;
+  border-left: .1875rem solid var(--color-grey-light);
+  color: var(--color-accent);
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item a:hover {
+  border-left: .1875rem solid var(--color-accent);
+  color: var(--color-black);
+  text-decoration: none;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item .is-active {
+  border-left: .1875rem solid var(--color-accent);
+  color: var(--color-black);
+  font-weight: 700;
+  text-decoration: none;
+  background-color: var(--color-grey-light);
+}
+
+/* The current page is a plain <span>, styled like the active link. */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .menu .menu-item span {
+  display: block;
+  padding: .75rem 1.5rem;
+}
+
+/* Standard subsites list every parent page and expand the active parent into
+   a grey "drawer" holding its children. */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail {
+  background-color: var(--color-grey-light);
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a {
+  border-left-color: var(--color-accent);
+  color: var(--color-black);
+  font-weight: 700;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:hover,
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail > a:focus {
+  color: var(--color-black);
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item {
+  background-color: transparent;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > :is(a, span) {
+  position: relative;
+  padding-left: 2.75rem;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .sidebar .block-localgov-subsite-navigation .subsite-nav--standard .menu-item--active-trail .menu .menu-item > :is(a, span)::before {
+  position: absolute;
+  left: 1.5rem;
+  content: "\2014";
+}
+
+/*
+ * Page content.
+ */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .layout--twocol h2 {
+  margin-top: 0 !important;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .layout--twocol .call-out-box {
+  background-color: var(--color-purple-tint);
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .layout--twocol .call-out-box h3 {
+  margin-top: 0;
+}
+
+/* Column spacing comes from the page-section grid gap, so the regions have no
+   padding of their own. */
+.page-node-type-localgov-subsites-page .paragraph--type--page-section .layout--twocol :is(.layout__region--first, .layout__region--second) {
+  display: block;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+/* Summary items are styled like body paragraphs, with a rule between them. */
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .localgov-subsites-summary > div {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: .0625rem solid rgb(222 226 230);
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) main .localgov-subsites-summary > div {
+  width: 100%;
+  padding-right: 1.5rem;
+}
+
+:is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .block-system-main-block .localgov-subsites-summary > div {
+  font-size: var(--font-size-medium);
+}
+
+@media (width >= 62rem) {
+  :is(.page-node-type-localgov-subsites-overview, .page-node-type-localgov-subsites-page) .block-system-main-block .localgov-subsites-summary > div {
+    font-size: var(--font-size-large);
+  }
+}
+
+/* Media with text, media on top (used across subsite pages). */
+.media-with-text--media-top {
+  margin-bottom: 0;
+}
+
+.media-with-text--media-top img {
+  padding-right: 0 !important;
+}
+
+.media-with-text--media-top .media-with-text__link {
+  padding-right: 1.25rem;
+  font-size: var(--font-size-medium);
+}
+
+@media (width >= 48rem) {
+  .media-with-text--media-top .media-with-text__link {
+    font-size: var(--font-size-large);
+  }
+}
+
+.media-with-text--media-top .media-with-text__link.external-link:hover::after,
+.media-with-text--media-top .media-with-text__link.external-link:focus::after {
+  background-color: var(--color-black);
+}
+
+/*
+ * Subsite extra: header.
+ * The header is light grey, so the logo, menu and toggles turn black.
+ */
+.subsite-extra .lgd-header {
+  background: rgb(239 240 244);
+}
+
+.subsite-extra .lgd-header .branding__logo img,
+.subsite-extra .lgd-header .menu--main .menu-item:last-child a::after {
+  filter: brightness(0);
+}
+
+.subsite-extra .lgd-header .menu--main > .menu-item a,
+.subsite-extra .lgd-header .lgd-header__toggle span {
+  color: rgb(0 0 0);
+}
+
+/* Mobile menu button: a dark outline instead of the global white one, and
+   white icon lines on hover, focus and when open. */
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary {
+  outline-color: var(--color-black);
+}
+
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:hover,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:focus,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:active {
+  outline-color: var(--color-black) !important;
+}
+
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:is(:hover, :focus, :active, .lgd-header__toggle--active) .lgd-header__toggle-icon,
+.subsite-extra .lgd-header .lgd-header__toggles .lgd-header__toggle--primary:is(:hover, :focus, :active, .lgd-header__toggle--active) .lgd-header__toggle-icon::after {
+  color: var(--color-white);
+}
+
+/* Alert banners are hidden on subsite extra pages. */
+.subsite-extra .js-localgov-alert-banner {
+  display: none;
+}
+
+.subsite-extra .lgd-region__inner--banner {
+  position: relative;
+}
+
+/*
+ * Subsite extra: section menu, under the header.
+ */
+
+/* Below the content container width, inset the title and menu to match the
+   page content. */
+@media screen and (width < 73.125rem) {
+  .subsite-extra .subsites-extra--submenu .lgd-container {
+    padding-inline: var(--spacing-padding-horizontal);
+  }
+}
+
+.subsite-extra .lgd-region--banner .subsites-extra--submenu {
+  background-color: var(--subsite-accent);
+}
+
+.subsite-extra .lgd-region--banner .subsites-extra--submenu h2 {
+  color: var(--color-white);
+}
+
+.subsite-extra .navigation--subsites {
+  padding-bottom: 0;
+}
+
+.subsite-extra .navigation--subsites h2 {
+  margin: 1.5rem 0;
+}
+
+.subsite-extra .navigation--subsites a {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+/* "Menu" button on phones; js/main.js toggles .subsite-extra-menu-arrow. */
+.subsite-extra .navigation--subsites .subsite-extra__header-toggle-button {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  justify-content: center;
+  padding: .375rem 1rem;
+  border: .0625rem solid var(--color-white);
+  color: var(--color-white);
+  font-weight: 700;
+  background-color: transparent;
+}
+
+.subsite-extra .navigation--subsites .subsite-extra__header-toggle-button::after {
+  display: block;
+  font-family: var(--font-awesome);
+  content: "\f077";
+}
+
+.subsite-extra .navigation--subsites .subsite-extra__header-toggle-button.subsite-extra-menu-arrow::after {
+  font-family: var(--font-awesome);
+  content: "\f078";
+}
+
+@media screen and (width >= 48rem) {
+  .subsite-extra .navigation--subsites .subsite-extra__header-toggle-button {
+    display: none;
+  }
+}
+
+.subsite-extra .navigation--subsites .subsite-extra__title {
+  margin-bottom: 1rem;
+}
+
+.subsite-extra .navigation--subsites .subsite-extra__title a:focus {
+  color: var(--color-black);
+}
+
+/* The yellow background is for focus only: on hover, show a white underline. */
+.subsite-extra .navigation--subsites .subsite-extra__title a:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+  text-decoration-color: var(--color-white);
+  background: transparent;
+  box-shadow: none;
+}
+
+.subsite-extra .navigation--subsites .subsite-extra__header {
+  display: block;
+}
+
+.subsite-extra .navigation--subsites .menu {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.subsite-extra .navigation--subsites .menu > .menu-item {
+  line-height: 1.2;
+}
+
+@media screen and (width <= 48rem) {
+  .subsite-extra .navigation--subsites .subsite-extra__header {
+    padding-bottom: 1rem;
+  }
+
+  .subsite-extra .navigation--subsites .menu {
+    flex-direction: column;
+    padding-bottom: 1rem;
+  }
+
+  .subsite-extra .navigation--subsites .menu > .menu-item {
+    margin-bottom: .625rem;
+  }
+}
+
+@media screen and (width >= 48rem) {
+  .subsite-extra .navigation--subsites .menu > .menu-item:last-of-type a {
+    border-right: .0625rem solid var(--color-white);
+  }
+}
+
+.subsite-extra .navigation--subsites .menu > .menu-item a {
+  display: block;
+  position: relative;
+  height: 100%;
+  padding: .5rem 1rem;
+  border-left: .0625rem solid var(--color-white);
+  color: var(--color-white);
+  font-size: var(--font-size-larger);
+  font-weight: 700;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+.subsite-extra .navigation--subsites .menu > .menu-item a:hover,
+.subsite-extra .navigation--subsites .menu > .menu-item a:focus {
+  text-decoration: underline;
+  box-shadow: none;
+}
+
+/* The active section is a white "tab" in the theme's accent colour. It keys
+   off the active trail so it stays highlighted on the section's child pages. */
+.subsite-extra .navigation--subsites .menu > .menu-item.menu-item--active-trail > a {
+  border-left-color: var(--color-white);
+  color: var(--subsite-accent);
+  background-color: var(--color-white);
+}
+
+.subsite-extra .navigation--subsites .menu > .menu-item.menu-item--active-trail > a:hover,
+.subsite-extra .navigation--subsites .menu > .menu-item.menu-item--active-trail > a:focus {
+  text-decoration: none;
+  background-color: var(--color-white);
+}
+
+/*
+ * Subsite extra: banner.
+ */
+.subsite-extra :is(.view-cds-subsites-extra-banner, .block-localgov-subsite-banner) .banner--primary .field--name-localgov-image {
+  position: static;
+  max-width: var(--width-container);
+  margin-right: auto;
+  margin-left: auto;
+  overflow: hidden;
+  border-bottom-right-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+}
+
+.subsite-extra :is(.view-cds-subsites-extra-banner, .block-localgov-subsite-banner) .banner--primary .field--name-localgov-image img {
+  width: 100%;
+  min-height: 23.75rem;
+  border-bottom: .375rem solid var(--subsite-accent);
+  border-left: .625rem solid var(--subsite-accent);
+  border-bottom-left-radius: 1.875rem;
+  object-fit: cover;
+}
+
+.subsite-extra :is(.view-cds-subsites-extra-banner, .block-localgov-subsite-banner) .banner--primary .banner__content {
+  position: relative;
+  max-width: 40rem;
+  margin: -2.5rem auto 0;
+  padding: 1.5rem;
+  border-radius: .625rem;
+  color: var(--color-white);
+  background-color: var(--subsite-accent);
+}
+
+.subsite-extra :is(.view-cds-subsites-extra-banner, .block-localgov-subsite-banner) .banner--primary .banner__content p {
+  color: var(--color-white);
+}
+
+.subsite-extra :is(.view-cds-subsites-extra-banner, .block-localgov-subsite-banner) .banner--primary .banner__content .field--name-localgov-title {
+  padding: 0;
+  background: none;
+}
+
+.subsite-extra :is(.view-cds-subsites-extra-banner, .block-localgov-subsite-banner) .banner--primary .banner__content .field--name-localgov-subsites-banner-text {
+  padding: 0;
+  font-size: var(--font-size-large);
+}
+
+/*
+ * Subsite extra: editor content in the theme's accent colour.
+ */
+.subsite-extra .region-content p a,
+.subsite-extra .region-content .download-list a,
+.subsite-extra .region-content :is(h2, h3) a {
+  color: var(--subsite-accent);
+}
+
+.subsite-extra .region-content p a::before,
+.subsite-extra .region-content p a::after {
+  background-color: var(--subsite-accent);
+}
+
+/* The alert CSS sets this border with !important. */
+.subsite-extra .region-content p.alert-info {
+  border-color: var(--subsite-accent) !important;
+  color: var(--subsite-accent);
+}
+
+.subsite-extra .region-content p.cta-link,
+.subsite-extra .region-content p.cta-link::before,
+.subsite-extra .region-content p.cta-link::after {
+  color: var(--subsite-accent);
+}
+
+.subsite-extra .region-content p.contact-details {
+  border-left: .125rem solid var(--subsite-accent);
+}
+
+.subsite-extra .region-content .btn.btn-start {
+  color: var(--color-white);
+  background-color: var(--subsite-accent);
+}
+
+.subsite-extra .region-content .btn.btn-start:hover,
+.subsite-extra .region-content .btn.btn-start:focus {
+  background-color: var(--subsite-accent-dark);
+}
+
+/* bg-light and bg-purple-tint set their background with !important. */
+.subsite-extra .region-content .pull-quote:is(.bg-light, .bg-purple-tint) {
+  border-left: .3125rem solid var(--subsite-accent);
+  background: none !important;
+}
