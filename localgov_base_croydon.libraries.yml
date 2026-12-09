@@ -57,6 +57,11 @@ footer:
     theme:
       css/components/footer.css: { weight: 200 }
 
+directories:
+  css:
+    theme:
+      css/components/directories.css: { weight: 200 }
+
 alert:
   css:
     theme:

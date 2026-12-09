@@ -1,0 +1,546 @@
+/**
+ * @file
+ * Directories.
+ *
+ * Croydon's directory styles on top of localgov_base's: the channel search
+ * box and facet filters, the listing teasers, the contact details with
+ * icons on venue and directory pages, and the two-column definition list
+ * used by the tenancy office directory pages (cds_definition_list view
+ * mode). Loaded on every page, because the search block, the facets and the
+ * definition list also appear outside the directory node types that
+ * localgov_base attaches its directory styles to.
+ */
+
+/* -- Channel search box -- */
+
+.block-localgov-directories {
+  padding-top: 0 !important; /* override base */
+}
+
+.facet-inactive.block-facet-blocklocalgov-directories-facets,
+.block-localgov-directories-channel-search-block {
+  margin-top: 0 !important; /* override base */
+  padding: 0 !important; /* override base */
+}
+
+.block-localgov-directories-channel-search-block form {
+  padding: var(--spacing);
+  background-color: var(--color-grey-light);
+}
+
+.block-localgov-directories-channel-search-block form .form-text {
+  font-size: var(--font-size-medium);
+}
+
+.block-localgov-directories-channel-search-block form label {
+  margin-bottom: 0;
+  font-size: var(--font-size-h4);
+  font-weight: 700;
+}
+
+.block-localgov-directories-channel-search-block form .form-submit {
+  position: relative;
+  width: 100%;
+  font-size: var(--font-size-largest);
+  font-weight: 700;
+  text-align: left;
+}
+
+.block-localgov-directories-channel-search-block form .form-submit::after {
+  position: absolute;
+  top: 0.6875rem;
+  right: 1rem;
+  display: block;
+  content: "\f002";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-largest);
+  font-weight: 900;
+  color: var(--color-white);
+}
+
+/* The search words, repeated above the results */
+.directory-search-string {
+  font-weight: bold;
+  color: var(--color-green);
+}
+
+/* -- Facet filters -- */
+
+.block-facets-form {
+  padding: 0 !important; /* override base */
+}
+
+@media (width < 48rem) {
+  .block-facets-form .facets-form {
+    display: none;
+  }
+}
+
+/* "Reset" link */
+.block-facets-form .facets-form a.button {
+  position: absolute;
+  right: 0;
+  display: inline-block;
+  height: auto;
+  margin: 0 0 0.625rem;
+  padding: 0 !important; /* override button padding */
+  cursor: pointer;
+  font-size: var(--font-size-small);
+  font-weight: 900;
+  text-decoration: underline;
+  color: var(--color-blue);
+  border-color: transparent;
+}
+
+.block-facets-form .facets-form a.button:hover,
+.block-facets-form .facets-form a.button:focus {
+  text-decoration: none;
+  color: var(--color-black);
+}
+
+.block-facets-form .facets-form a.button::before {
+  display: inline-block;
+  margin-right: 0.3125rem;
+  content: "\f0e2";
+  font-family: var(--font-awesome);
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 900;
+  line-height: 1.3;
+  text-align: center;
+  text-rendering: auto;
+  color: var(--color-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+.block-facets-form .facets-form .form-submit {
+  font-size: var(--font-size-largest);
+  background-color: var(--color-success);
+}
+
+.block-facets-form .facets-form .form-submit:hover,
+.block-facets-form .facets-form .form-submit:focus {
+  text-decoration: none;
+  background-color: var(--color-black);
+}
+
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox {
+  padding: var(--spacing) 0;
+  background-color: rgb(173 82 173 / 10%);
+}
+
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox .facet-group__title {
+  padding: 0 0 0 var(--spacing);
+}
+
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox .facet-filter-checkboxes {
+  width: auto;
+  margin: var(--spacing) var(--spacing) 0 var(--spacing);
+  padding: var(--spacing) 0 0 var(--spacing);
+  background: var(--color-white);
+}
+
+.block-facets-form .facets-form .facets-widget--facets-form-checkbox .facet-filter-checkboxes .form-item {
+  margin-bottom: 0;
+}
+
+/* Facet checkboxes (also Drupal's .form-checkboxes elsewhere) */
+.form-checkboxes > div {
+  position: relative;
+}
+
+.form-checkboxes input[type="checkbox"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-bottom: 0;
+  opacity: 0;
+}
+
+.form-checkboxes label {
+  display: inline-block;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 0.3125rem;
+  padding-left: 1.875rem;
+}
+
+.form-checkboxes label > span {
+  display: inline-block;
+}
+
+.form-checkboxes label::before {
+  position: absolute;
+  top: 0.1875rem;
+  left: 0;
+  display: inline-block;
+  width: 1.125rem;
+  height: 1.125rem;
+  content: "";
+  font-family: var(--font-awesome);
+  font-size: 0.9375rem;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 900;
+  line-height: 1.3;
+  text-align: center;
+  text-rendering: auto;
+  border: 0.0625rem solid var(--color-grey-light);
+  -webkit-font-smoothing: antialiased;
+}
+
+.facet-result-item {
+  display: flex;
+}
+
+span.facet-item__count {
+  display: contents;
+}
+
+/* "Clear" item: a cross on the right instead of a checkbox */
+li.facet-item.facets-reset label div.facet-result-item span.facet-item__count {
+  display: none;
+}
+
+li.facet-item.facets-reset label div.facet-result-item span.facet-item__value {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  font-weight: 900;
+}
+
+.facet-item.facets-reset input[type="checkbox"] + label {
+  position: relative;
+  float: right;
+  width: 43% !important; /* override the checkbox label width */
+  text-decoration: none;
+}
+
+@media (width >= 62rem) {
+  .facet-item.facets-reset input[type="checkbox"] + label {
+    width: 42% !important; /* override the checkbox label width */
+  }
+}
+
+li.facet-item.facets-reset input[type="checkbox"] + label::before {
+  display: inline-block;
+  width: 1.2rem;
+  margin: 0 0.625rem 0 0;
+  padding: 0.313rem 0.625rem 0.625rem 0.825rem;
+  content: "\f2f9";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-large);
+  font-weight: 900;
+  color: var(--color-black);
+  border-color: transparent;
+}
+
+li.facet-item.facets-reset input[type="checkbox"]:checked + label::before {
+  content: "";
+}
+
+/* "Hide filters" / "Show filters" toggle (main.js) */
+.facet-filter-visibility {
+  display: inline-block;
+  margin: 0 0 0.625rem;
+  cursor: pointer;
+  font-size: var(--font-size-small);
+  font-weight: 900;
+  text-decoration: underline;
+  color: var(--color-blue);
+  border-color: transparent;
+}
+
+.facets-reset .facet-result-item:hover,
+.facet-filter-visibility:hover {
+  text-decoration: none;
+  color: var(--color-link-focus);
+  background-color: var(--color-focus);
+}
+
+.facet-filter-visibility::before {
+  display: inline-block;
+  padding: 0 0.3rem 0 0;
+  content: "\f070";
+  font-family: var(--font-awesome);
+}
+
+.facet-filter-visibility--hide-filter::before {
+  display: inline-block;
+  padding: 0 0.3rem 0 0;
+  content: "\f06e" !important; /* override .facet-filter-visibility::before */
+  font-family: var(--font-awesome);
+}
+
+/* -- Listing teasers -- */
+
+.view-localgov-directory-channel .lgd-teaser {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 1.5625rem;
+  padding-bottom: 1.5625rem;
+  border-bottom: 0.063rem solid var(--color-gray);
+}
+
+.view-localgov-directory-channel .lgd-teaser h2 {
+  margin: 0 0 0.875rem;
+  font-size: var(--font-size-medium);
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+
+.view-localgov-directory-channel .lgd-teaser .field--type-text-with-summary {
+  margin-bottom: 0.75rem;
+  font-size: var(--font-size-large);
+}
+
+/* Address, phone and distance lines with icons */
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item,
+.field-content.views-field.views-field-localgov-location-distance,
+.field.field--name-localgov-directory-phone.field--type-telephone.field--label-hidden.field__item {
+  font-size: var(--font-size-large);
+}
+
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item p.address {
+  margin: 0;
+  padding: 0;
+}
+
+.field.field--name-postal-address.field--type-address.field--label-hidden.field__item p.address::before,
+.field.field--name-localgov-directory-phone.field--type-telephone.field--label-hidden.field__item::before,
+.field-content.views-field.views-field-localgov-location-distance::before {
+  display: inline-block;
+  width: 1.2rem;
+  margin: 0 0.6235rem 0 0;
+  padding: 0;
+  content: "\f3c5";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-large);
+  font-weight: 900;
+  color: var(--color-black);
+}
+
+.field.field--name-localgov-directory-phone.field--type-telephone.field--label-hidden.field__item::before {
+  content: "\f095" !important; /* override the address icon */
+}
+
+.field-content.views-field.views-field-localgov-location-distance::before {
+  content: "\f018" !important; /* override the address icon */
+}
+
+/* -- Contact details on directory pages, with icons -- */
+
+.directory-contact > div {
+  margin-bottom: 0.625rem;
+}
+
+.directory-contact a {
+  position: relative;
+  align-self: flex-start;
+  margin-left: 1.875rem;
+  font-size: var(--font-size-large);
+}
+
+.directory-contact a::before {
+  position: absolute;
+  left: -1.875rem;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-large);
+  font-weight: 900;
+  color: var(--color-black);
+}
+
+.directory-contact .field--label-above a,
+.directory-contact .field--label-hidden a {
+  margin-left: 0;
+}
+
+.directory-contact .contact-urls a::before,
+.directory-contact .contact-urls a.contact-website::before,
+.directory-contact .contact-urls a.contact-inspection-report::before {
+  content: "\f0c1";
+}
+
+.directory-contact .contact-urls a.contact-facebook::before {
+  content: "\f39e";
+  font-family: var(--font-awesome-brands);
+}
+
+.directory-contact .contact-urls a.contact-twitter::before {
+  content: "\f099";
+  font-family: var(--font-awesome-brands);
+}
+
+.directory-contact .contact-urls a.contact-instagram::before {
+  content: "\f16d";
+  font-family: var(--font-awesome-brands);
+}
+
+.directory-contact .contact-phone a::before {
+  content: "\f095";
+}
+
+.directory-contact .contact-email a::before {
+  content: "\f0e0";
+}
+
+.directory-contact .contact-instagram a::before {
+  content: "\f16d";
+}
+
+.directory-contact .contact-twitter a::before {
+  content: "\f099";
+}
+
+.directory-contact .contact-facebook a::before {
+  content: "\f39e";
+}
+
+.directory-contact .contact-address {
+  margin-left: 1.875rem;
+}
+
+.directory-contact .contact-address .address {
+  position: relative;
+}
+
+.directory-contact .contact-address .address br {
+  display: none;
+}
+
+.directory-contact .contact-address .address::before {
+  position: absolute;
+  left: -1.875rem;
+  margin: 0;
+  padding: 0;
+  content: "\f3c5";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-large);
+  font-weight: 900;
+  color: var(--color-black);
+}
+
+.directory-contact .leaflet-container {
+  margin-bottom: 2rem;
+}
+
+.directory-contact .leaflet-container a {
+  margin-left: 0;
+}
+
+/* Map attribution */
+.leaflet-control-container a {
+  font-size: 0.6875rem;
+}
+
+.leaflet-control-container a.external-link::after {
+  display: none;
+}
+
+/* -- Directory page fields -- */
+
+.field--name-localgov-directory-opening-times .field__label {
+  margin-bottom: 1.5rem;
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-h3);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.field--name-localgov-directory-job-title,
+.field--name-localgov-directory-name {
+  font-size: var(--font-size-large);
+}
+
+.field--name-localgov-directory-job-title .field__label,
+.field--name-localgov-directory-name .field__label {
+  font-weight: 700;
+}
+
+/* -- Definition list (tenancy office directory pages) -- */
+
+.node--view-mode-cds-definition-list dl {
+  display: table;
+  width: 100%;
+  margin-bottom: 1.875rem;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.node--view-mode-cds-definition-list dl .definition-list--row {
+  display: table-row;
+  border-bottom: 0.06rem solid var(--color-gray);
+}
+
+main .node--view-mode-cds-definition-list dl dt,
+main .node--view-mode-cds-definition-list dl dd {
+  width: 100%;
+  padding-right: 1.5rem;
+}
+
+.node--view-mode-cds-definition-list dl dt {
+  width: 100%;
+  padding-top: 0.9375rem;
+  font-weight: 700;
+}
+
+.node--view-mode-cds-definition-list dl dd {
+  width: 100%;
+  padding-right: 0;
+}
+
+.node--view-mode-cds-definition-list dl .definition-list--row.field--type-datetime > dd {
+  display: inline-block;
+  padding: 0;
+}
+
+@media (width >= 36rem) {
+  .node--view-mode-cds-definition-list dl dt,
+  .node--view-mode-cds-definition-list dl dd {
+    display: table-cell;
+    padding-top: 0.625rem;
+    padding-right: 1.25rem;
+    padding-bottom: 0.625rem;
+  }
+
+  .node--view-mode-cds-definition-list dl dt {
+    width: 40%;
+  }
+
+  .node--view-mode-cds-definition-list dl dd {
+    width: 60%;
+  }
+}
+
+.block-system-main-block .node--view-mode-cds-definition-list dl dt,
+.block-system-main-block .node--view-mode-cds-definition-list dl dd {
+  font-size: var(--font-size-medium);
+}
+
+@media (width >= 62rem) {
+  .block-system-main-block .node--view-mode-cds-definition-list dl dt,
+  .block-system-main-block .node--view-mode-cds-definition-list dl dd {
+    font-size: var(--font-size-large);
+  }
+}
+
+.node--view-mode-cds-definition-list dl .localgov_location_original {
+  display: table-caption;
+  caption-side: bottom;
+}
+
+.node--view-mode-cds-definition-list dl .localgov_location_original .field__label,
+.node--view-mode-cds-definition-list dl .localgov_location_original .contact-address,
+.node--view-mode-cds-definition-list dl .localgov_location_copy .field--name-location {
+  display: none;
+}
+
+.node--view-mode-cds-definition-list dl .localgov_location_original .field__item {
+  display: block;
+  width: 100%;
+  padding: 0;
+}

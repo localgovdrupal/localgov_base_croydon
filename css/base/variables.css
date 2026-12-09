@@ -79,6 +79,7 @@ body {
   --font-primary: 'Source Sans Pro', arial, helvetica, sans-serif;
   --font-secondary: 'Fiendstar W01 Bold', 'Source Sans Pro', arial, helvetica, sans-serif;
   --font-awesome: 'Font Awesome\ 6 Pro';
+  --font-awesome-brands: 'Font Awesome\ 6 Brands';
 
   /*
     Font sizes based on vertical rhythm of:
