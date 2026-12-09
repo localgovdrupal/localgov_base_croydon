@@ -10,6 +10,7 @@ libraries:
   - localgov_base_croydon/footer
   - localgov_base_croydon/directories
   - localgov_base_croydon/subsites
+  - localgov_base_croydon/design-system
   - localgov_base_croydon/header
   - localgov_base_croydon/guide-nav
   - localgov_base_croydon/homepage

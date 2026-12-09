@@ -67,6 +67,11 @@ subsites:
     theme:
       css/components/subsites.css: { weight: 200 }
 
+design-system:
+  css:
+    theme:
+      css/components/design-system.css: { weight: 200 }
+
 alert:
   css:
     theme:

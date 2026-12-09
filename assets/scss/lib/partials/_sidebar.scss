@@ -35,3 +35,16 @@
     }
   }
 }
+
+// Sidebar column (was Bootstrap col-md-4).
+.sidebar--first {
+  position: relative;
+  width: 100%;
+  padding-right: 0.9375rem;
+  padding-left: 0.9375rem;
+
+  @include media-breakpoint-up(md) {
+    flex: 0 0 calc(100% / 3);
+    max-width: calc(100% / 3);
+  }
+}
