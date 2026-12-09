@@ -52,6 +52,11 @@ header:
     theme:
       css/components/header.css: { weight: 200 }
 
+footer:
+  css:
+    theme:
+      css/components/footer.css: { weight: 200 }
+
 alert:
   css:
     theme:

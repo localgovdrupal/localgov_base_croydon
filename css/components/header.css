@@ -1,5 +1,250 @@
-/* -- Services button -- */
+/**
+ * @file
+ * Header.
+ *
+ * Croydon's header on top of localgov_base: the logo, the "Services" and
+ * mobile menu buttons, the search box, the main menu with "My Account" at
+ * the end, and the menus that open on small screens (header.js adds the
+ * --active classes).
+ */
 
+.lgd-header__inner {
+  justify-content: start;
+}
+
+@media (width >= 62rem) {
+  .lgd-header__inner {
+    justify-content: flex-start !important; /* override base */
+  }
+}
+
+.lgd-header .region-header {
+  display: flex;
+  flex: auto;
+}
+
+@media (width >= 62rem) {
+  .lgd-header .region-header {
+    display: block;
+    flex: none;
+  }
+}
+
+/* -- Buttons -- */
+
+.lgd-header__toggles {
+  margin-bottom: 0;
+}
+
+/* "Services" */
+.lgd-header__toggles .lgd-header__toggle--secondary {
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-large);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.lgd-header__toggles .lgd-header__toggle--secondary:hover,
+.lgd-header__toggles .lgd-header__toggle--secondary:focus {
+  text-decoration: none;
+  color: var(--color-black);
+  background-color: var(--color-white);
+}
+
+.lgd-header__toggles .lgd-header__toggle--secondary .lgd-header__toggle-icon::after {
+  content: "\f054";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size);
+  font-weight: 900;
+}
+
+/* Mobile menu: an icon-only square button */
+.lgd-header__toggles .lgd-header__toggle--primary,
+.lgd-header__toggles .lgd-header__toggle--primary:hover,
+.lgd-header__toggles .lgd-header__toggle--primary:focus {
+  width: 2.375rem;
+  height: 2.375rem;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  outline: 0.2rem solid var(--color-white);
+}
+
+.lgd-header__toggles .lgd-header__toggle--primary:hover,
+.lgd-header__toggles .lgd-header__toggle--primary:focus {
+  outline: 0.2rem solid var(--color-white) !important; /* override the focus outline for buttons */
+  outline-offset: 0;
+}
+
+.lgd-header__toggles .lgd-header__toggle--primary .lgd-header__toggle-text {
+  display: none;
+}
+
+.lgd-header__toggles .lgd-header__toggle--primary .lgd-header__toggle-icon::after {
+  margin-left: 0.125rem;
+  content: "\f0c9";
+  transition: none;
+  transform: none;
+  font-family: var(--font-awesome);
+  font-size: var(--font-size-medium);
+}
+
+.lgd-header__toggles .lgd-header__toggle--primary.lgd-header__toggle--active .lgd-header__toggle-icon::after {
+  margin-left: 0.1875rem;
+  content: "\f00d";
+  font-size: var(--font-size-largest);
+}
+
+/* -- Search, menus -- */
+
+.lgd-header .lgd-region--search {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  order: 1;
+  width: 100%;
+  margin: 0 1rem;
+}
+
+@media (width >= 62rem) {
+  .lgd-header .lgd-region--search {
+    position: initial;
+    top: auto;
+    display: flex;
+    order: 2;
+    width: auto;
+    margin-left: auto;
+  }
+}
+
+.lgd-header .lgd-region--search.lgd-header__nav--active {
+  display: flex;
+}
+
+.lgd-header .lgd-region--search .form-item {
+  margin-bottom: 0;
+}
+
+.lgd-header .lgd-region--search .form-actions {
+  margin-top: 0;
+}
+
+.lgd-header__nav--active .lgd-region__inner--search,
+.lgd-header__nav--active .lgd-region__inner--search .js-form-type-search {
+  width: 100%;
+}
+
+.lgd-header__nav--active .lgd-region__inner--search .js-form-type-search .form-search {
+  margin: 0.625rem 0;
+}
+
+.lgd-header__nav--primary {
+  flex: auto;
+  flex-direction: unset;
+  order: 3;
+  margin-top: 1rem;
+}
+
+@media (width >= 62rem) {
+  .lgd-header__nav--primary {
+    order: 1;
+    margin-top: 0;
+  }
+}
+
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu {
+  background-color: var(--color-accent);
+}
+
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:not(:last-child) a {
+  padding: 0;
+  text-decoration: none;
+  color: var(--color-white);
+}
+
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:not(:last-child) a:hover,
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:not(:last-child) a:focus {
+  color: rgb(0 0 0);
+}
+
+.lgd-header__nav--primary.lgd-header__nav--active .lgd-region--primary-menu .menu--main li:last-child a {
+  margin-left: 0;
+  padding: 0;
+}
+
+.lgd-header__nav--secondary {
+  overflow: auto;
+  order: 2;
+  max-height: 75vh;
+}
+
+@media (width >= 62rem) {
+  .lgd-header__nav--secondary {
+    height: auto;
+  }
+}
+
+/* The services menu's heading shows when the menu is open on small screens */
+.lgd-header__nav--secondary.lgd-header__nav--active h2.visually-hidden {
+  position: relative !important; /* override .visually-hidden */
+  display: inline;
+  overflow: visible;
+  width: auto;
+  font-size: var(--font-size-h2);
+  opacity: 1;
+}
+
+.lgd-header__nav--secondary.lgd-header__nav--active .menu--localgov-services-menu {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  padding-inline-start: 0;
+  list-style-type: none;
+}
+
+.lgd-header__nav--secondary.lgd-header__nav--active .menu--localgov-services-menu li a {
+  font-weight: 700;
+}
+
+/* "My Account", the last main menu item */
+.lgd-header .menu--main .menu-item:last-child {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.lgd-header .menu--main .menu-item:last-child a {
+  position: relative;
+  margin: 1rem;
+  padding: 0;
+  font-size: var(--font-size);
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--color-yellow);
+  border: 0;
+}
+
+.lgd-header .menu--main .menu-item:last-child a:hover,
+.lgd-header .menu--main .menu-item:last-child a:focus {
+  text-decoration: none;
+  color: var(--color-black);
+  border: 0;
+  background: var(--color-yellow);
+  box-shadow: none;
+}
+
+.lgd-header .menu--main .menu-item:last-child a::after {
+  position: absolute;
+  right: -1.25rem;
+  margin: 0;
+  padding: 0;
+  content: "\f007";
+  font-family: var(--font-awesome);
+  font-size: var(--font-size);
+  font-weight: 900;
+  color: var(--color-white);
+}
+
+/* -- Services button -- */
 
 .lgd-header__toggles .lgd-header__toggle--secondary.lgd-header__toggle--active,
 .lgd-header__toggles .lgd-header__toggle--secondary.lgd-header__toggle--active:hover,
@@ -9,13 +254,14 @@
 
 /* -- logo area -- */
 .lgd-header .lgd-region--header {
+  margin-right: 0;
   margin-left: var(--spacing);
 }
 
 /* -- Search -- */
 
 .lgd-header .lgd-region--search input {
-  min-width: 155px;
+  min-width: 9.6875rem;
   border: 0.06rem solid var(--header-search-input-border-color) !important; /* override .form-item input */
 }
 
@@ -74,15 +320,7 @@
   line-height: 1.75rem;
 }
 
-.lgd-header__nav--primary {
-  flex-direction: unset;
-}
-
 /* fix breakpoint issues caused by non variable breakpoints used in base file */
-
-.lgd-header .lgd-region--header {
-  margin-right: 0;
-}
 
 .branding__item--logo a {
   transition: none;
@@ -151,8 +389,8 @@
 
   .lgd-header__toggle--secondary {
     display: flex;
-    padding-top: 21px;
-    padding-bottom: 21px;
+    padding-top: 1.3125rem;
+    padding-bottom: 1.3125rem;
   }
 
   .lgd-header__toggle--secondary:hover,

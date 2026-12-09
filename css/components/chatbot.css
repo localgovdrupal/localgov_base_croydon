@@ -384,7 +384,8 @@ a.webchat__render-markdown__pure-identifier {
   color: #121212;
 }
 
-.lgd-footer__post-footer {
+/* .lgd-footer raises this above footer.css, whatever the load order */
+.lgd-footer .lgd-footer__post-footer {
   padding-top: clamp(1rem, 10vw, var(--section-spacing-vertical-post-footer));
   padding-bottom: 5rem;
 }

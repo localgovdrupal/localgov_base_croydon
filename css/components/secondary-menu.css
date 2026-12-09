@@ -1,9 +1,36 @@
+/**
+ * @file
+ * Secondary menu: the services list that opens from the header's
+ * "Services" button.
+ */
+
+.region-secondary-menu {
+  margin-top: 0;
+}
+
+@media (width >= 62rem) {
+  .region-secondary-menu {
+    margin-top: 1rem;
+  }
+}
+
 .lgd-region__inner--secondary-menu {
-  padding: var(--spacing);
+  padding: var(--spacing-large);
 }
 
 .lgd-region__inner--secondary-menu .block-menu > h2 {
   padding-left: 0;
+}
+
+.region-secondary-menu .menu-item {
+  margin-bottom: 0;
+  line-height: 1.25rem;
+}
+
+.region-secondary-menu .menu-item a {
+  font-size: var(--font-size-small);
+  line-height: 1.75rem;
+  text-decoration: none;
 }
 
 .region-secondary-menu .menu-item > a:hover,

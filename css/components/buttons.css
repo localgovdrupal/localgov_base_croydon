@@ -180,6 +180,14 @@ input.button {
   background-color: var(--btn-bg-hover);
 }
 
+/* Search buttons (input--submit.html.twig) */
+@media (width >= 62rem) {
+  .icon-search {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
 /* Header search button */
 .btn.icon-search {
   --btn-color: var(--color-white);

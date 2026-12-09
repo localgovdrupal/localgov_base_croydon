@@ -1,0 +1,156 @@
+/**
+ * @file
+ * Footer.
+ *
+ * Croydon's footer on top of localgov_base: white links and headings on
+ * the dark footer, the social media icons and contact list (both from the
+ * footer blocks' content), and the post-footer row with the logo, links
+ * and copyright line.
+ */
+
+.lgd-footer {
+  margin-top: 0;
+}
+
+.lgd-footer a {
+  color: var(--color-white);
+}
+
+/* Keep the site's link hover (dark text on yellow) */
+.lgd-footer a:hover,
+.lgd-footer a:focus {
+  color: var(--color-black);
+}
+
+.lgd-footer h2 {
+  margin-bottom: 1rem;
+  font-size: var(--font-size-h3);
+  color: var(--color-white);
+}
+
+/* Starts a new line in the footer's flex rows */
+.lgd-footer .flex-break {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Contact list */
+.lgd-footer .iconlist li strong {
+  font-size: 125%;
+}
+
+.lgd-footer .iconlist li i {
+  margin-top: 0;
+  margin-right: 0.75rem;
+}
+
+.lgd-footer .iconlist li i.fa-map-marker-alt {
+  width: 1rem;
+  font-size: var(--font-size-medium);
+}
+
+/* Social media icons */
+.lgd-footer .socials {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.lgd-footer .socials li {
+  display: inline-block;
+  margin-right: 0.625rem;
+}
+
+.lgd-footer .socials li a {
+  display: block;
+  padding: 0;
+  line-height: 0.9;
+  text-decoration: none;
+}
+
+.lgd-footer .socials li a i {
+  display: block;
+  padding-top: 0;
+  font-size: 2.1875rem;
+  line-height: 1.875rem;
+}
+
+.lgd-footer .socials li a:hover,
+.lgd-footer .socials li a:focus {
+  color: var(--color-white) !important; /* override the focus colour for links */
+  border-radius: 0.25rem;
+  background: transparent;
+  box-shadow: 0 0 0 0.2rem var(--color-yellow);
+}
+
+/* Post footer: logo, links and copyright */
+.lgd-footer__post-footer {
+  padding: var(--spacing);
+}
+
+.lgd-footer__post-footer img {
+  width: auto;
+  min-width: 6.25rem;
+  max-height: 6.25rem;
+}
+
+.lgd-footer__post-footer .lgd-row {
+  align-items: center;
+}
+
+.lgd-footer__post-footer .lgd-row nav {
+  margin-top: var(--spacing);
+  margin-bottom: var(--spacing);
+}
+
+.lgd-footer__post-footer .lgd-row nav ul {
+  margin-bottom: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+@media (width >= 48rem) {
+  .lgd-footer__post-footer .lgd-row nav ul li {
+    display: inline-block;
+  }
+}
+
+.lgd-footer__post-footer .lgd-row nav ul li a {
+  margin-right: 1.5rem;
+  font-size: var(--font-size);
+  font-weight: normal;
+  color: var(--color-accent);
+}
+
+.lgd-footer__post-footer .lgd-row nav ul li a:hover,
+.lgd-footer__post-footer .lgd-row nav ul li a:focus {
+  color: var(--color-black);
+}
+
+.lgd-footer__post-footer .lgd-footer__copyright p {
+  margin-bottom: 0;
+  margin-left: auto;
+  font-size: var(--font-size-smaller);
+}
+
+@media (width >= 48rem) {
+  .lgd-footer__post-footer .lgd-footer__copyright {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+/* Between 48rem and 62rem the post footer columns go full width */
+@media (48rem <= width <= 62rem) {
+  .lgd-footer__post-footer .lgd-row__one-quarter,
+  .lgd-footer__post-footer .lgd-row__one-half {
+    grid-column: span 12;
+    width: auto;
+  }
+
+  .lgd-footer__post-footer .lgd-footer__copyright p {
+    margin-right: auto;
+    margin-left: 0;
+  }
+}
