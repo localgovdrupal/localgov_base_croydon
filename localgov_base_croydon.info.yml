@@ -19,10 +19,10 @@ libraries:
   - localgov_base_croydon/secondary-menu
   - localgov_base_croydon/wysiwyg-styles
   - localgov_base_croydon/leaflet
-libraries-override:
+libraries-extend:
   localgov_base/header-js:
-    js:
-      js/header.js: js/header.js
+    - localgov_base_croydon/header-js
+libraries-override:
   localgov_base/grid:
     css:
       layout:

@@ -146,6 +146,10 @@ function localgov_base_croydon_audit_template_overrides(): array {
  * be hardcoded here.
  */
 function localgov_base_croydon_preprocess_html(array &$variables) {
+  // Croydon's header switches to the mobile menu below 992px, not
+  // localgov_base's default 768px. localgov_base's header.js reads this.
+  $variables['#attached']['drupalSettings']['localgov_base']['mobileBreakpointJS'] = 992;
+
   $node = \Drupal::routeMatch()->getParameter('node');
 
   if ($node instanceof \Drupal\node\NodeInterface && (int) $node->id() === 7907) {
