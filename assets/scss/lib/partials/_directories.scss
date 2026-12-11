@@ -147,6 +147,11 @@
       @include rem(line-height, 24);
     }
 
+    h3 a,
+    h3 a:visited {
+      color: $carbon; // neutral body copy colour rather than the purple teaser default
+    }
+
     .field--type-text-with-summary {
       font-size: $font-size-lg;
 
@@ -619,6 +624,11 @@ li.facet-item.facets-reset input[type="checkbox"]:checked + label:before {
     content: "\f06e" !important;
     padding: 0 0.3rem 0 0;
   }
+}
+
+// no show / hide filters toggle when the directory has no facets to filter by (e.g. search only)
+.block-facets-form:not(:has(.facets-widget)) .facet-filter-control {
+  display: none;
 }
 
 .facet-inactive.block-facet-blocklocalgov-directories-facets,
