@@ -3,6 +3,26 @@
  */
 
 (function ($, Drupal, once) {
+  // Bootstrap 5 only reads data-bs-* attributes. Copy the Bootstrap 4
+  // data-* attributes still used in templates and body content across so
+  // existing collapse and modal markup keeps working.
+  Drupal.behaviors.bootstrapDataAttributes = {
+    attach: function (context) {
+      once('bootstrapDataAttributes', '[data-toggle], [data-dismiss]', context).forEach(function (element) {
+        ['toggle', 'target', 'parent', 'dismiss'].forEach(function (name) {
+          if (element.hasAttribute('data-' + name) && !element.hasAttribute('data-bs-' + name)) {
+            element.setAttribute('data-bs-' + name, element.getAttribute('data-' + name));
+          }
+        });
+      });
+      once('bootstrapDataParent', '.collapse[data-parent]', context).forEach(function (element) {
+        if (!element.hasAttribute('data-bs-parent')) {
+          element.setAttribute('data-bs-parent', element.getAttribute('data-parent'));
+        }
+      });
+    }
+  };
+
   Drupal.behaviors.oneTimeLoad = {
     attach: function (context, settings) {
       once('oneTimeLoad', 'html', context).forEach( function (element) {
@@ -101,27 +121,6 @@
         $('.leaflet-recenter-map').on('click', function(e){
           $("a.leaflet-bar-part.leaflet-bar-part-single")[0].click();
         });
-
-        // handle mobile overlength guide navs set to toggle
-        $(".lgd-guide-nav__content").on('click', function(e) {
-          $(this).toggleClass("lgd-guide-nav__open");
-          $(".lgd-guide-nav").toggleClass("hidden");
-
-          e.preventDefault();
-        });
-
-        $(window).on( "resize", function() {
-          var windowWidth = $(window).width();
-              listLength = $('.lgd-guide-nav__list li').length;
-
-          if (windowWidth <= 768 && listLength > 5) {
-            $(".lgd-guide-nav").addClass("hidden");
-            $(".lgd-guide-nav__content").css("display", "block");
-          } else {
-            $(".lgd-guide-nav").removeClass("hidden");
-            $(".lgd-guide-nav__content").css("display", "none");
-          }
-        }).resize();
 
         // Highlight the "Latest version" menu item in the secondary menu.
         // This will set the background color of the link to red.
