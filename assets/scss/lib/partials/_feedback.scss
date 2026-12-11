@@ -103,14 +103,14 @@
 
 // "Is this page helpful?" bar (webform iframe embed block, class set via block_class) - full page width, flush with the footer
 // When the bar is the only block in the region, break the whole container out of its centred, padded width.
-.lgd-region--content-bottom > .lgd-container:has(.feedback-bar):not(:has(> .lgd-region__inner > :not(.feedback-bar))) {
+.lgd-region--content-bottom > .lgd-container:has(> .lgd-region__inner > .feedback-bar:only-child) {
   max-width: none;
   padding-inline: 0;
 }
 
 // When other blocks share the region (e.g. the step by step overview steps), keep the container for them and
 // break just the bar out to the region's full width (cqw is measured from the region, so no scrollbar overflow).
-.lgd-region--content-bottom:has(.feedback-bar):has(.lgd-region__inner > :not(.feedback-bar)) {
+.lgd-region--content-bottom:has(.lgd-region__inner > .feedback-bar:not(:only-child)) {
   container-type: inline-size;
 
   .feedback-bar {
