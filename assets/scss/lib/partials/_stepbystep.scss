@@ -25,9 +25,23 @@
 }
 
 .page-node-type-localgov-step-by-step-overview { // overview page specific
+  // keep the intro body and alert the same 2/3 width as the col-md-8 steps nav below
+  .node__restricted-width-section {
+    @include media-breakpoint-up(md) {
+      max-width: 66.6667%;
+    }
+  }
+
+  .summaries-control .step-master {
+    margin-left: 0 !important; // override hard coded module ml-2 class
+    padding-left: $spacer * .5;
+  }
+
   .step-list {
     .step {
       &__title {
+        width: auto; // let the module's left margin shrink it, rather than the global heading width: 100% pushing it off the edge
+
         a {
           display: inline; // override hard coded module setting
           font-size: $h4-font-size;

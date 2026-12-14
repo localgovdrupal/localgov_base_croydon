@@ -82,8 +82,9 @@ pre[class*="language-"] {
   }
 }
 
+// keep the collapsed menu until xl (navbar-expand-xl on the block) as the top level items spill off the page below ~1024px
 .design-system-menu--primary > .navbar-controls {
-  @include media-breakpoint-up(md) {
+  @include media-breakpoint-up(xl) {
     display: none;
   }
 }
@@ -237,8 +238,8 @@ pre[class*="language-"] {
   }
 }
 
-// Small devices (landscape phones, less than 768px)
-@media (max-width: 767.98px) {
+// Collapsed primary menu (less than 1200px, matching navbar-expand-xl)
+@include media-breakpoint-down(lg) {
   //DESIGN SYSTEM PRIMARY NAVIGATION TOP
 
   //Design system mobile menu  - Mobile menu wrapper
@@ -326,14 +327,14 @@ pre[class*="language-"] {
   }
 
   //Design system mobile menu  - Container
-  #design-system {
+  .design-system-menu--primary > .navbar-nav { // class not #design-system id, as Drupal suffixes the id (e.g. design-system--3)
     border: 0.625rem solid $primary;
     border-top: none;
     padding-bottom: 0.625rem;
   }
 
   //Design system mobile menu  - Make nested menu fill container
-  #design-system li {
+  .design-system-menu--primary > .navbar-nav li {
     width: 100%;
   }
 
@@ -358,7 +359,7 @@ pre[class*="language-"] {
   }
 
   //Design system mobile menu  - Sub menu titles
-  #design-system ul li span {
+  .design-system-menu--primary > .navbar-nav ul li span {
     font-family: $font-family-secondary;
     font-size: 1.1875rem;
     font-weight: 700;
@@ -370,7 +371,10 @@ pre[class*="language-"] {
     border-left: none;
     padding-left: 0;
   }
+}
 
+// Small devices (landscape phones, less than 768px)
+@media (max-width: 767.98px) {
   //Alpha, beta, live tags
   .ds-status {
     font-size: 1rem;
