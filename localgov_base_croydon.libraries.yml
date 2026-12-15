@@ -42,6 +42,13 @@ header:
     theme:
       css/components/header.css: { weight: 200 }
 
+header-js:
+  js:
+    js/header.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
 alert:
   css:
     theme:
